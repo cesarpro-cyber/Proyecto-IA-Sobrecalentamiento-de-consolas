@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagnóstico de sobrecalentamiento en consolas · Proyecto de curso</title>
+<style>
+  :root {
+    --papel: #F4F5F2;
+    --tinta: #1D2A2E;
+    --tenue: #56666B;
+    --filo: #D3D9D7;
+    --calor: #B4431E;
+    --frio: #2E6B73;
+    --blanco: #FFFFFF;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 1rem; }
+  body {
+    margin: 0;
+    background: var(--papel);
+    color: var(--tinta);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  .contenedor { max-width: 920px; margin: 0 auto; padding: 2.25rem 1.25rem 4rem; }
+
+  h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.2; margin: 0; }
+  h1 { font-size: clamp(1.75rem, 4vw, 2.4rem); letter-spacing: -0.01em; }
+  h2 { font-size: 1.5rem; display: flex; align-items: center; gap: .6rem; }
+  h3 { font-size: 1.15rem; margin: 1.5rem 0 .6rem; }
+  p { margin: .6rem 0; max-width: 68ch; }
+  .bajada { color: var(--tenue); font-size: 1.05rem; }
+  .nota { color: var(--tenue); font-size: .92rem; }
+
+  .cabecera { padding-bottom: 1.5rem; }
+  .cabecera .meta { color: var(--tenue); font-size: .92rem; margin-top: .4rem; }
+
+  section {
+    border-top: 1px solid var(--filo);
+    padding-top: 1.5rem;
+    margin-top: 2.25rem;
+  }
+  .paso {
+    display: inline-grid; place-items: center;
+    width: 1.9rem; height: 1.9rem; border-radius: 50%;
+    border: 1.5px solid var(--tinta);
+    font-family: var(--sans); font-size: .95rem; font-weight: 600;
+    flex: none;
+  }
+
+  button, .boton {
+    font: inherit; font-weight: 600;
+    background: var(--tinta); color: var(--blanco);
+    border: 1px solid var(--tinta); border-radius: 4px;
+    padding: .55rem 1rem; cursor: pointer;
+  }
+  button:hover:not(:disabled) { background: #2b3c42; }
+  button.secundario { background: transparent; color: var(--tinta); }
+  button.secundario:hover:not(:disabled) { background: var(--filo); }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+
+  input, select {
+    font: inherit; color: var(--tinta);
+    background: var(--blanco);
+    border: 1px solid #B9C2C0; border-radius: 4px;
+    padding: .45rem .55rem; min-width: 0; width: 100%;
+  }
+  input[type=file] { padding: .35rem; }
+  label { font-size: .92rem; color: var(--tenue); display: grid; gap: .25rem; }
+  :focus-visible { outline: 3px solid var(--frio); outline-offset: 2px; }
+
+  .controles {
+    display: flex; flex-wrap: wrap; gap: .9rem 1.1rem; align-items: end;
+    margin: 1rem 0;
+  }
+  .controles > label { min-width: 8rem; }
+  .controles .archivo { min-width: 14rem; flex: 1; }
+
+  .tabla-scroll { overflow-x: auto; margin: .75rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--filo); vertical-align: top; }
+  thead th { border-bottom: 1.5px solid var(--tinta); font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .etiqueta-mejor {
+    display: inline-block; margin-left: .45rem; padding: .05rem .4rem;
+    border: 1px solid var(--frio); color: var(--frio); border-radius: 3px;
+    font-size: .8rem; font-weight: 600; vertical-align: 1px;
+  }
+
+  #estado { color: var(--tenue); min-height: 1.5em; margin: .6rem 0; }
+
+  .matriz td, .matriz th { text-align: center; }
+  .matriz th { text-align: center; font-size: .88rem; }
+  .matriz td { font-variant-numeric: tabular-nums; min-width: 4.2rem; font-size: 1rem; }
+  .matriz td.fila-titulo, .matriz th.fila-titulo { text-align: left; white-space: nowrap; }
+  .matriz td.celda-diagonal { font-weight: 700; }
+
+  .formulario {
+    display: grid; gap: .9rem 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    margin: 1rem 0;
+  }
+  .bloque-resultado {
+    margin-top: 1.25rem; padding: 1.1rem 1.2rem;
+    background: var(--blanco); border: 1px solid var(--filo); border-radius: 6px;
+  }
+  .causa { font-family: var(--serif); font-size: 1.4rem; font-weight: 700; margin: .2rem 0; }
+  .barra-fila { display: grid; grid-template-columns: 11rem 1fr 4.2rem; gap: .6rem; align-items: center; margin: .45rem 0; font-size: .92rem; }
+  .barra-pista { height: 9px; background: var(--filo); border-radius: 2px; overflow: hidden; }
+  .barra-valor { height: 100%; background: var(--tenue); }
+  .barra-fila.principal .barra-valor { background: var(--calor); }
+  .barra-fila.principal { font-weight: 600; }
+  .aviso { color: var(--calor); font-weight: 600; }
+
+  details { margin-top: 1rem; }
+  summary { cursor: pointer; color: var(--frio); font-weight: 600; }
+
+  @media (max-width: 560px) {
+    .barra-fila { grid-template-columns: 8rem 1fr 3.8rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<main class="contenedor">
+
+  <header class="cabecera">
+    <h1>Diagnóstico de sobrecalentamiento en consolas</h1>
+    <p class="bajada">Un clasificador que sugiere la causa más probable de una falla térmica al ingresar una consola al taller, y compara cuatro algoritmos para decidir cuál conviene usar.</p>
+    <p class="meta">Introducción a la Inteligencia Artificial · Proyecto de curso · Aprendizaje supervisado, clasificación multiclase</p>
+  </header>
+
+  <section id="paso-datos" aria-labelledby="t-datos">
+    <h2 id="t-datos"><span class="paso">1</span> Datos</h2>
+    <p>Los casos se generan con una semilla fija, así que cualquiera que use la misma semilla y cantidad obtiene exactamente los mismos datos. También puedes cargar un archivo CSV con las mismas columnas.</p>
+
+    <div class="controles">
+      <label>Semilla
+        <input id="semilla" type="number" value="42" min="0" step="1">
+      </label>
+      <label>Casos
+        <input id="n-casos" type="number" value="2000" min="100" max="10000" step="100">
+      </label>
+      <button id="btn-generar" type="button">Generar datos</button>
+      <label class="archivo">o cargar CSV
+        <input id="archivo-csv" type="file" accept=".csv,text/csv">
+      </label>
+    </div>
+    <p id="error-datos" class="aviso" role="alert"></p>
+    <p id="resumen-datos" class="nota"></p>
+
+    <div class="tabla-scroll">
+      <table id="tabla-clases">
+        <thead>
+          <tr><th>Clase</th><th class="num">Casos</th><th class="num">Proporción</th><th>Acción sugerida en taller</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <details>
+      <summary>Ver los primeros casos</summary>
+      <div class="tabla-scroll">
+        <table id="tabla-muestra">
+          <thead>
+            <tr><th class="num">id</th><th>Consola</th><th class="num">Antigüedad (meses)</th><th class="num">Meses sin mantenimiento</th><th class="num">Minutos hasta fallo</th><th>Síntoma</th><th>Ruido</th><th class="num">Temp. escape (°C)</th><th class="num">Entorno</th><th>Causa</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section id="paso-experimento" aria-labelledby="t-experimento">
+    <h2 id="t-experimento"><span class="paso">2</span> Experimento</h2>
+    <p>Se separa un 20 % de los casos como prueba y no se toca hasta el final. Con el 80 % restante se hace validación cruzada de 5 particiones estratificadas, y luego se entrena cada modelo con todo el 80 % para medirlo en la prueba. El escalado de variables se ajusta solo con los datos de entrenamiento.</p>
+
+    <div class="controles">
+      <button id="btn-experimento" type="button">Ejecutar experimento</button>
+    </div>
+    <p id="estado" role="status"></p>
+
+    <div class="tabla-scroll">
+      <table id="tabla-modelos">
+        <thead>
+          <tr>
+            <th>Modelo</th>
+            <th class="num">Validación: accuracy</th>
+            <th class="num">Validación: F1 macro</th>
+            <th class="num">Prueba: accuracy</th>
+            <th class="num">Prueba: F1 macro</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="nota">El modelo recomendado es el de mayor F1 macro en validación. La prueba se usa solo para reportar el resultado final, no para elegir el modelo.</p>
+
+    <div id="bloque-matriz" hidden>
+      <h3>Matriz de confusión</h3>
+      <div class="controles">
+        <label>Modelo a revisar
+          <select id="select-modelo"></select>
+        </label>
+      </div>
+      <p class="nota">Filas: causa real. Columnas: causa predicha. La intensidad del color indica qué fracción de cada causa real cae en cada predicción.</p>
+      <div class="tabla-scroll">
+        <table id="matriz" class="matriz"></table>
+      </div>
+      <h3>Métricas por clase (prueba)</h3>
+      <div class="tabla-scroll">
+        <table id="tabla-porclase">
+          <thead><tr><th>Clase</th><th class="num">Casos de prueba</th><th class="num">Precisión</th><th class="num">Recall</th><th class="num">F1</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="paso-diagnostico" aria-labelledby="t-diagnostico">
+    <h2 id="t-diagnostico"><span class="paso">3</span> Diagnóstico</h2>
+    <p>Introduce los datos de una consola recibida. La aplicación usa el modelo seleccionado en el paso 2 y muestra la probabilidad de cada causa. Es una ayuda para el triaje: no sustituye la inspección física del técnico.</p>
+
+    <p id="aviso-diagnostico" class="aviso" hidden>Ejecuta primero el experimento en el paso 2 para entrenar los modelos.</p>
+
+    <form id="form-caso" novalidate>
+      <div class="formulario">
+        <label>Modelo de consola
+          <select id="f-modelo"></select>
+        </label>
+        <label>Antigüedad (meses)
+          <input id="f-antig" type="number" min="0" max="120" step="1" value="30">
+        </label>
+        <label>Meses desde el último mantenimiento
+          <input id="f-mant" type="number" min="0" max="96" step="1" value="18">
+        </label>
+        <label>Minutos bajo carga hasta el síntoma
+          <input id="f-tiempo" type="number" min="0" max="240" step="0.1" value="22">
+        </label>
+        <label>Síntoma principal
+          <select id="f-sintoma"></select>
+        </label>
+        <label>Comportamiento del ventilador
+          <select id="f-perfil"></select>
+        </label>
+        <label>Temperatura del aire de escape (°C)
+          <input id="f-temp" type="number" min="20" max="70" step="0.1" value="42">
+        </label>
+        <label>Lugar de uso
+          <select id="f-entorno"></select>
+        </label>
+      </div>
+      <div class="controles">
+        <button id="btn-diagnosticar" type="submit">Diagnosticar</button>
+      </div>
+    </form>
+
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+
+</main>
+<script>
+// ============================================================
+// NÚCLEO: generación de datos, modelos y métricas (sin DOM)
+// ============================================================
+
+const CLASES = ['C1', 'C2', 'C3', 'C4', 'C5'];
+const NOMBRE_CLASE = {
+  C1: 'Obstrucción por polvo',
+  C2: 'Pasta térmica degradada',
+  C3: 'Fallo del ventilador',
+  C4: 'Condiciones de entorno / uso',
+  C5: 'Falla electrónica / sensores',
+};
+const ACCION_CLASE = {
+  C1: 'Limpieza interna profunda y desobstrucción de conductos.',
+  C2: 'Desmontaje completo y reemplazo de pasta térmica o thermal pads.',
+  C3: 'Reemplazo del módulo ventilador o revisión de su conector.',
+  C4: 'Asesorar al usuario sobre ventilación y hacer una prueba de estrés en banco.',
+  C5: 'Revisión electrónica especializada a nivel de componentes.',
+};
+const PRIORES = { C1: 0.35, C2: 0.22, C3: 0.18, C4: 0.15, C5: 0.10 };
+const MODELOS_CONSOLA = ['PS4', 'PS5', 'Xbox One', 'Xbox Series', 'Switch'];
+const PESO_MODELO = { PS4: 1.3, 'Xbox One': 1.3, PS5: 1.0, 'Xbox Series': 1.0, Switch: 0.8 };
+const SINTOMAS = ['ruido_alto', 'caida_fps', 'mensaje_sobrecalentamiento', 'apagado_brusco'];
+const PERFILES_RUIDO = ['normal', 'turbina_maxima', 'intermitente', 'mecanico_rozamiento'];
+const COLUMNAS_NUM = ['antiguedad_meses', 'meses_ultimo_mantenimiento', 'tiempo_hasta_fallo_min', 'temperatura_escape_c'];
+const COLUMNAS = ['id', 'modelo_consola', 'antiguedad_meses', 'meses_ultimo_mantenimiento',
+  'tiempo_hasta_fallo_min', 'sintoma_principal', 'perfil_ruido_ventilador',
+  'temperatura_escape_c', 'entorno_ventilado', 'causa_raiz'];
+
+// ---------- Generador reproducible ----------
+function crearRng(semilla) {
+  let a = semilla >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function gauss(rng, mu, sd) {
+  let u = 0;
+  while (u === 0) u = rng();
+  const v = rng();
+  return mu + sd * Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+}
+function clip(x, a, b) { return Math.max(a, Math.min(b, x)); }
+function elegir(rng, opciones, pesos) {
+  const total = pesos.reduce((s, p) => s + p, 0);
+  const r = rng() * total;
+  let acum = 0;
+  for (let i = 0; i < opciones.length; i++) {
+    acum += pesos[i];
+    if (r <= acum) return opciones[i];
+  }
+  return opciones[opciones.length - 1];
+}
+
+function generarCaso(rng, causa) {
+  const modelo = elegir(rng, MODELOS_CONSOLA, MODELOS_CONSOLA.map(m => PESO_MODELO[m]));
+  const antiguo = modelo === 'PS4' || modelo === 'Xbox One';
+  let antig, mant, temp, fallo, pRuido, pSint, pEntorno;
+  switch (causa) {
+    case 'C1':
+      antig = gauss(rng, antiguo ? 36 : 24, 14); mant = gauss(rng, 22, 8);
+      temp = gauss(rng, 44, 4); fallo = gauss(rng, 38, 12);
+      pRuido = [0.2, 0.35, 0.15, 0.3]; pSint = [0.4, 0.4, 0.15, 0.05]; pEntorno = 0.45; break;
+    case 'C2':
+      antig = gauss(rng, antiguo ? 40 : 28, 14); mant = gauss(rng, 30, 10);
+      temp = gauss(rng, 40, 4); fallo = gauss(rng, 25, 9);
+      pRuido = [0.3, 0.3, 0.2, 0.2]; pSint = [0.15, 0.45, 0.35, 0.05]; pEntorno = 0.35; break;
+    case 'C3':
+      antig = gauss(rng, antiguo ? 42 : 30, 15); mant = gauss(rng, 18, 9);
+      temp = gauss(rng, 37, 3.5); fallo = gauss(rng, 20, 8);
+      pRuido = [0.05, 0.25, 0.2, 0.5]; pSint = [0.45, 0.35, 0.15, 0.05]; pEntorno = 0.3; break;
+    case 'C4':
+      antig = gauss(rng, 20, 12); mant = gauss(rng, 10, 7);
+      temp = gauss(rng, 41, 3.5); fallo = gauss(rng, 70, 20);
+      pRuido = [0.2, 0.6, 0.15, 0.05]; pSint = [0.2, 0.5, 0.3, 0.0]; pEntorno = 0.92; break;
+    default: // C5
+      antig = gauss(rng, 35, 15); mant = gauss(rng, 14, 9);
+      temp = gauss(rng, 36, 5); fallo = gauss(rng, 8, 5);
+      pRuido = [0.6, 0.2, 0.15, 0.05]; pSint = [0.05, 0.1, 0.2, 0.65]; pEntorno = 0.3;
+  }
+
+  // Fallo concurrente: en ~15 % de los casos aparece una causa secundaria
+  if (rng() < 0.15) {
+    const otras = CLASES.filter(c => c !== causa);
+    const sec = otras[Math.floor(rng() * otras.length)];
+    if (sec === 'C1') { mant += gauss(rng, 10, 4); temp += gauss(rng, 3, 1.5); }
+    else if (sec === 'C2') { temp += gauss(rng, 4, 1.5); fallo -= gauss(rng, 5, 2); }
+    else if (sec === 'C3') { pRuido = [0.05, 0.25, 0.2, 0.5]; }
+    else if (sec === 'C5') { fallo -= gauss(rng, 3, 2); }
+  }
+
+  // Ruido de medición
+  antig = clip(Math.round(antig + gauss(rng, 0, 2)), 1, 120);
+  mant = clip(Math.round(mant + gauss(rng, 0, 1.5)), 0, 96);
+  temp = Math.round(clip(temp + gauss(rng, 0, 1), 20, 70) * 10) / 10;
+  fallo = Math.round(clip(fallo + gauss(rng, 0, 2), 0.5, 240) * 10) / 10;
+
+  const entorno = rng() < pEntorno ? 1 : 0;
+  const ruido = elegir(rng, PERFILES_RUIDO, pRuido);
+  const sintoma = elegir(rng, SINTOMAS, pSint);
+
+  return {
+    modelo_consola: modelo,
+    antiguedad_meses: antig,
+    meses_ultimo_mantenimiento: mant,
+    tiempo_hasta_fallo_min: fallo,
+    sintoma_principal: sintoma,
+    perfil_ruido_ventilador: ruido,
+    temperatura_escape_c: temp,
+    entorno_ventilado: entorno,
+  };
+}
+
+function generarDataset(n, semilla) {
+  const rng = crearRng(semilla);
+  const pesos = CLASES.map(c => PRIORES[c]);
+  const filas = [];
+  for (let i = 0; i < n; i++) {
+    const causa = elegir(rng, CLASES, pesos);
+    const caso = generarCaso(rng, causa);
+    // ~3 % de etiquetas erróneas, como en un registro real del taller
+    let etiqueta = causa;
+    if (rng() < 0.03) {
+      const otras = CLASES.filter(c => c !== causa);
+      etiqueta = otras[Math.floor(rng() * otras.length)];
+    }
+    caso.id = i + 1;
+    caso.causa_raiz = etiqueta;
+    filas.push(caso);
+  }
+  return filas;
+}
+
+// ---------- Lectura de CSV (mismas columnas que el generador) ----------
+function parsearCSV(texto) {
+  const lineas = texto.replace(/\r/g, '').split('\n').filter(l => l.trim() !== '');
+  if (lineas.length < 2) throw new Error('El archivo no tiene datos.');
+  const cabecera = lineas[0].split(',').map(s => s.trim());
+  const faltantes = COLUMNAS.filter(c => !cabecera.includes(c));
+  if (faltantes.length) throw new Error('Faltan columnas: ' + faltantes.join(', '));
+  const filas = [];
+  for (let i = 1; i < lineas.length; i++) {
+    const v = lineas[i].split(',').map(s => s.trim());
+    const f = {};
+    cabecera.forEach((c, j) => { f[c] = v[j]; });
+    COLUMNAS_NUM.concat(['entorno_ventilado']).forEach(c => { f[c] = Number(f[c]); });
+    if (!CLASES.includes(f.causa_raiz)) continue;
+    filas.push(f);
+  }
+  if (filas.length < 20) throw new Error('Se necesitan al menos 20 filas válidas.');
+  return filas;
+}
+
+// ---------- Preprocesamiento ----------
+function ajustarEscalador(filas) {
+  const mu = [], sd = [];
+  COLUMNAS_NUM.forEach(c => {
+    const xs = filas.map(f => Number(f[c]));
+    const m = xs.reduce((s, x) => s + x, 0) / xs.length;
+    const v = xs.reduce((s, x) => s + (x - m) * (x - m), 0) / xs.length;
+    mu.push(m); sd.push(Math.sqrt(v) || 1);
+  });
+  return { mu, sd };
+}
+
+function vectorizar(fila, esc) {
+  const v = [];
+  COLUMNAS_NUM.forEach((c, i) => v.push((Number(fila[c]) - esc.mu[i]) / esc.sd[i]));
+  v.push(Number(fila.entorno_ventilado));
+  MODELOS_CONSOLA.forEach(m => v.push(fila.modelo_consola === m ? 1 : 0));
+  SINTOMAS.forEach(s => v.push(fila.sintoma_principal === s ? 1 : 0));
+  PERFILES_RUIDO.forEach(p => v.push(fila.perfil_ruido_ventilador === p ? 1 : 0));
+  return v;
+}
+
+// ---------- Particiones estratificadas ----------
+function barajar(arr, rng) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function indicesPorClase(y) {
+  const grupos = CLASES.map(() => []);
+  y.forEach((c, i) => grupos[c].push(i));
+  return grupos;
+}
+
+function splitEstratificado(y, prop, rng) {
+  const train = [], test = [];
+  indicesPorClase(y).forEach(g => {
+    const b = barajar(g, rng);
+    const nTest = Math.round(b.length * prop);
+    test.push(...b.slice(0, nTest));
+    train.push(...b.slice(nTest));
+  });
+  return { train, test };
+}
+
+function kFoldEstratificado(y, k, rng) {
+  const asignados = Array.from({ length: k }, () => []);
+  indicesPorClase(y).forEach(g => {
+    barajar(g, rng).forEach((idx, p) => asignados[p % k].push(idx));
+  });
+  return asignados.map((val, f) => {
+    const train = [];
+    asignados.forEach((otro, g) => { if (g !== f) train.push(...otro); });
+    return { train, val };
+  });
+}
+
+// ---------- Árbol de decisión CART (criterio de Gini) ----------
+function gini(cnt, n) {
+  if (n === 0) return 0;
+  let s = 1;
+  for (let k = 0; k < cnt.length; k++) s -= (cnt[k] / n) * (cnt[k] / n);
+  return s;
+}
+
+function contar(y, idxs) {
+  const c = new Array(CLASES.length).fill(0);
+  idxs.forEach(i => c[y[i]]++);
+  return c;
+}
+
+function mejorSplit(X, y, idxs, rng, maxFeatures, minHoja) {
+  const nF = X[0].length;
+  let feats = [...Array(nF).keys()];
+  if (maxFeatures) feats = barajar(feats, rng).slice(0, maxFeatures);
+
+  const n = idxs.length;
+  let mejor = null;
+  for (const f of feats) {
+    const orden = idxs.slice().sort((a, b) => X[a][f] - X[b][f]);
+    const der = contar(y, orden);
+    const izq = new Array(CLASES.length).fill(0);
+    for (let p = 0; p < n - 1; p++) {
+      const i = orden[p];
+      izq[y[i]]++; der[y[i]]--;
+      if (X[orden[p]][f] === X[orden[p + 1]][f]) continue;
+      const nI = p + 1, nD = n - nI;
+      if (nI < minHoja || nD < minHoja) continue;
+      const score = (nI * gini(izq, nI) + nD * gini(der, nD)) / n;
+      if (!mejor || score < mejor.score) {
+        mejor = { f, t: (X[orden[p]][f] + X[orden[p + 1]][f]) / 2, score };
+      }
+    }
+  }
+  return mejor;
+}
+
+function construirArbol(X, y, idxs, opts, rng, prof) {
+  const cnt = contar(y, idxs);
+  const puro = cnt.filter(c => c > 0).length <= 1;
+  const hoja = () => ({ hoja: true, dist: cnt.map(c => c / idxs.length) });
+  if (puro || prof >= opts.maxDepth || idxs.length < opts.minSplit) return hoja();
+
+  const sp = mejorSplit(X, y, idxs, rng, opts.maxFeatures, opts.minHoja);
+  if (!sp) return hoja();
+  const izq = idxs.filter(i => X[i][sp.f] <= sp.t);
+  const der = idxs.filter(i => X[i][sp.f] > sp.t);
+  if (izq.length === 0 || der.length === 0) return hoja();
+  return {
+    hoja: false, f: sp.f, t: sp.t,
+    izq: construirArbol(X, y, izq, opts, rng, prof + 1),
+    der: construirArbol(X, y, der, opts, rng, prof + 1),
+  };
+}
+
+function probArbol(nodo, x) {
+  while (!nodo.hoja) nodo = x[nodo.f] <= nodo.t ? nodo.izq : nodo.der;
+  return nodo.dist;
+}
+
+// ---------- Random Forest ----------
+function entrenarArbol(X, y, rng) {
+  const opts = { maxDepth: 6, minSplit: 10, minHoja: 3, maxFeatures: null };
+  const idxs = [...Array(X.length).keys()];
+  return construirArbol(X, y, idxs, opts, rng, 0);
+}
+
+function entrenarBosque(X, y, rng, nArboles = 50) {
+  const nF = X[0].length;
+  const maxF = Math.max(1, Math.round(Math.sqrt(nF)));
+  const arboles = [];
+  for (let t = 0; t < nArboles; t++) {
+    const boot = [];
+    for (let i = 0; i < X.length; i++) boot.push(Math.floor(rng() * X.length));
+    const opts = { maxDepth: 8, minSplit: 10, minHoja: 3, maxFeatures: maxF };
+    arboles.push(construirArbol(X, y, boot, opts, rng, 0));
+  }
+  return {
+    proba(x) {
+      const acc = new Array(CLASES.length).fill(0);
+      arboles.forEach(a => probArbol(a, x).forEach((p, k) => { acc[k] += p / arboles.length; }));
+      return acc;
+    },
+  };
+}
+
+// ---------- k-Vecinos Más Cercanos ----------
+function entrenarKnn(X, y, k = 7) {
+  return {
+    proba(x) {
+      const d = X.map((xi, i) => {
+        let s = 0;
+        for (let j = 0; j < x.length; j++) { const df = xi[j] - x[j]; s += df * df; }
+        return [s, i];
+      });
+      d.sort((a, b) => a[0] - b[0]);
+      const acc = new Array(CLASES.length).fill(0);
+      for (let p = 0; p < k; p++) acc[y[d[p][1]]] += 1 / k;
+      return acc;
+    },
+  };
+}
+
+// ---------- Regresión logística multiclase (softmax + L2) ----------
+function entrenarLogreg(X, y, iters = 300, lr = 0.5, lambda = 1e-3) {
+  const K = CLASES.length, d = X[0].length, n = X.length;
+  const W = Array.from({ length: K }, () => new Array(d).fill(0));
+  const b = new Array(K).fill(0);
+
+  const softmax = z => {
+    const m = Math.max(...z);
+    const e = z.map(v => Math.exp(v - m));
+    const s = e.reduce((a, c) => a + c, 0);
+    return e.map(v => v / s);
+  };
+
+  for (let it = 0; it < iters; it++) {
+    const GW = Array.from({ length: K }, () => new Array(d).fill(0));
+    const Gb = new Array(K).fill(0);
+    for (let i = 0; i < n; i++) {
+      const z = W.map((w, k) => { let s = b[k]; for (let j = 0; j < d; j++) s += w[j] * X[i][j]; return s; });
+      const p = softmax(z);
+      for (let k = 0; k < K; k++) {
+        const g = (p[k] - (y[i] === k ? 1 : 0)) / n;
+        Gb[k] += g;
+        for (let j = 0; j < d; j++) GW[k][j] += g * X[i][j];
+      }
+    }
+    for (let k = 0; k < K; k++) {
+      for (let j = 0; j < d; j++) W[k][j] -= lr * (GW[k][j] + lambda * W[k][j]);
+      b[k] -= lr * Gb[k];
+    }
+  }
+  return {
+    proba(x) {
+      const z = W.map((w, k) => { let s = b[k]; for (let j = 0; j < d; j++) s += w[j] * x[j]; return s; });
+      return softmax(z);
+    },
+  };
+}
+
+// ---------- Métricas ----------
+function metricas(yTrue, yPred) {
+  const K = CLASES.length;
+  const M = Array.from({ length: K }, () => new Array(K).fill(0));
+  yTrue.forEach((t, i) => M[t][yPred[i]]++);
+  const n = yTrue.length;
+  let aciertos = 0;
+  const porClase = [];
+  for (let c = 0; c < K; c++) {
+    const tp = M[c][c];
+    const fn = M[c].reduce((s, v) => s + v, 0) - tp;
+    const fp = M.reduce((s, row) => s + row[c], 0) - tp;
+    const precision = tp + fp ? tp / (tp + fp) : 0;
+    const recall = tp + fn ? tp / (tp + fn) : 0;
+    const f1 = precision + recall ? (2 * precision * recall) / (precision + recall) : 0;
+    porClase.push({ precision, recall, f1, soporte: tp + fn });
+    aciertos += tp;
+  }
+  const f1Macro = porClase.reduce((s, c) => s + c.f1, 0) / K;
+  return { accuracy: aciertos / n, f1Macro, matriz: M, porClase };
+}
+
+function mediaDesv(xs) {
+  const m = xs.reduce((s, x) => s + x, 0) / xs.length;
+  const v = xs.reduce((s, x) => s + (x - m) * (x - m), 0) / xs.length;
+  return { media: m, desv: Math.sqrt(v) };
+}
+
+// ---------- Definición de modelos ----------
+const MODELOS = [
+  { id: 'arbol', nombre: 'Árbol de decisión', entrenar: (X, y, rng) => { const raiz = entrenarArbol(X, y, rng); return { proba: x => probArbol(raiz, x) }; } },
+  { id: 'bosque', nombre: 'Random Forest', entrenar: (X, y, rng) => entrenarBosque(X, y, rng, 50) },
+  { id: 'knn', nombre: 'k-Vecinos Más Cercanos (k=7)', entrenar: (X, y) => entrenarKnn(X, y, 7) },
+  { id: 'logreg', nombre: 'Regresión logística', entrenar: (X, y) => entrenarLogreg(X, y, 300, 0.5, 1e-3) },
+];
+
+// Prepara X,y de un conjunto de filas usando el escalador ajustado en "ref"
+function matriz(filas, esc) {
+  return { X: filas.map(f => vectorizar(f, esc)), y: filas.map(f => CLASES.indexOf(f.causa_raiz)) };
+}
+
+// ---------- Experimento completo ----------
+// onProgreso(texto) informa del avance a la interfaz.
+async function ejecutarExperimento(filas, semilla, onProgreso = () => {}) {
+  const rng = crearRng(semilla + 1);
+  const y = filas.map(f => CLASES.indexOf(f.causa_raiz));
+  const tick = () => new Promise(r => setTimeout(r, 0));
+
+  // 1) Partición 80/20 estratificada
+  const { train, test } = splitEstratificado(y, 0.2, rng);
+  const filasTrain = train.map(i => filas[i]);
+  const filasTest = test.map(i => filas[i]);
+
+  // 2) Validación cruzada 5-fold sobre el 80 % de entrenamiento (escalador ajustado por fold)
+  const folds = kFoldEstratificado(filasTrain.map(f => CLASES.indexOf(f.causa_raiz)), 5, rng);
+  const resultados = [];
+  for (const modelo of MODELOS) {
+    onProgreso(`Validación cruzada: ${modelo.nombre}…`);
+    await tick();
+    const cvAcc = [], cvF1 = [];
+    for (const fold of folds) {
+      const ftr = fold.train.map(i => filasTrain[i]);
+      const fva = fold.val.map(i => filasTrain[i]);
+      const esc = ajustarEscalador(ftr);
+      const tr = matriz(ftr, esc), va = matriz(fva, esc);
+      const pred = modelo.entrenar(tr.X, tr.y, crearRng(semilla + 7));
+      const yhat = va.X.map(x => argmax(pred.proba(x)));
+      const m = metricas(va.y, yhat);
+      cvAcc.push(m.accuracy); cvF1.push(m.f1Macro);
+      await tick();
+    }
+    resultados.push({ id: modelo.id, nombre: modelo.nombre, cvAcc: mediaDesv(cvAcc), cvF1: mediaDesv(cvF1) });
+  }
+
+  // 3) Entrenamiento final sobre el 80 % y evaluación en el 20 % de prueba
+  const escFinal = ajustarEscalador(filasTrain);
+  const trFinal = matriz(filasTrain, escFinal);
+  const teFinal = matriz(filasTest, escFinal);
+  const modelos = {};
+  for (let k = 0; k < MODELOS.length; k++) {
+    const modelo = MODELOS[k];
+    onProgreso(`Entrenando y evaluando: ${modelo.nombre}…`);
+    await tick();
+    const entrenado = modelo.entrenar(trFinal.X, trFinal.y, crearRng(semilla + 7));
+    const yhat = teFinal.X.map(x => argmax(entrenado.proba(x)));
+    resultados[k].test = metricas(teFinal.y, yhat);
+    modelos[modelo.id] = entrenado;
+  }
+
+  return { resultados, modelos, escalador: escFinal, nTrain: filasTrain.length, nTest: filasTest.length };
+}
+
+function argmax(v) {
+  let m = 0;
+  for (let i = 1; i < v.length; i++) if (v[i] > v[m]) m = i;
+  return m;
+}
+
+// Diagnóstico de un caso nuevo con un modelo ya entrenado
+function diagnosticar(modeloEntrenado, esc, caso) {
+  const p = modeloEntrenado.proba(vectorizar(caso, esc));
+  return { probas: p, clase: CLASES[argmax(p)] };
+}
+
+if (typeof module !== 'undefined') {
+  module.exports = {
+    CLASES, generarDataset, parsearCSV, ejecutarExperimento, diagnosticar,
+    MODELOS_CONSOLA, SINTOMAS, PERFILES_RUIDO, NOMBRE_CLASE, ACCION_CLASE,
+  };
+}
+
+</script>
+<script>
+// ============================================================
+// INTERFAZ: conexión entre controles y núcleo
+// ============================================================
+
+const $ = id => document.getElementById(id);
+
+const ETIQUETA_SINTOMA = {
+  ruido_alto: 'Ruido alto',
+  caida_fps: 'Caída de FPS (throttling)',
+  mensaje_sobrecalentamiento: 'Mensaje de sobrecalentamiento',
+  apagado_brusco: 'Apagado brusco',
+};
+const ETIQUETA_PERFIL = {
+  normal: 'Normal',
+  turbina_maxima: 'Turbina al máximo constante',
+  intermitente: 'Intermitente',
+  mecanico_rozamiento: 'Ruido mecánico o rozamiento',
+};
+const ETIQUETA_ENTORNO = {
+  0: 'Espacio abierto',
+  1: 'Mueble cerrado o aire recirculado',
+};
+
+const estado = { filas: [], semilla: 42, origen: '', experimento: null, modeloSel: null, mejorId: null };
+
+const pct = x => (100 * x).toLocaleString('es', { maximumFractionDigits: 1 }) + ' %';
+const dec = (x, d = 3) => x.toLocaleString('es', { minimumFractionDigits: d, maximumFractionDigits: d });
+
+function el(tag, texto, clase) {
+  const e = document.createElement(tag);
+  if (texto !== undefined && texto !== null) e.textContent = String(texto);
+  if (clase) e.className = clase;
+  return e;
+}
+function limpiar(nodo) { while (nodo.firstChild) nodo.removeChild(nodo.firstChild); }
+
+// ---------- Paso 1: datos ----------
+function generarDatos() {
+  const n = Math.round(Number($('n-casos').value));
+  const semilla = Math.round(Number($('semilla').value));
+  $('error-datos').textContent = '';
+  if (!Number.isFinite(n) || n < 100 || n > 10000) {
+    $('error-datos').textContent = 'La cantidad de casos debe estar entre 100 y 10 000.';
+    return;
+  }
+  if (!Number.isFinite(semilla) || semilla < 0) {
+    $('error-datos').textContent = 'La semilla debe ser un número entero mayor o igual que 0.';
+    return;
+  }
+  estado.filas = generarDataset(n, semilla);
+  estado.semilla = semilla;
+  estado.origen = `generados con semilla ${semilla}`;
+  reiniciarExperimento();
+  renderDatos();
+}
+
+function cargarCSV(evento) {
+  const archivo = evento.target.files[0];
+  if (!archivo) return;
+  $('error-datos').textContent = '';
+  const lector = new FileReader();
+  lector.onload = () => {
+    try {
+      estado.filas = parsearCSV(String(lector.result));
+      estado.origen = `cargados desde «${archivo.name}»`;
+      reiniciarExperimento();
+      renderDatos();
+    } catch (e) {
+      $('error-datos').textContent = e.message;
+    }
+  };
+  lector.onerror = () => { $('error-datos').textContent = 'No se pudo leer el archivo.'; };
+  lector.readAsText(archivo, 'utf-8');
+}
+
+function renderDatos() {
+  const filas = estado.filas;
+  $('resumen-datos').textContent = `${filas.length} casos ${estado.origen}.`;
+
+  const cuenta = CLASES.map(() => 0);
+  filas.forEach(f => cuenta[CLASES.indexOf(f.causa_raiz)]++);
+
+  const tbody = $('tabla-clases').querySelector('tbody');
+  limpiar(tbody);
+  CLASES.forEach((c, k) => {
+    const tr = el('tr');
+    tr.appendChild(el('td', `${c} · ${NOMBRE_CLASE[c]}`));
+    tr.appendChild(el('td', cuenta[k], 'num'));
+    tr.appendChild(el('td', pct(cuenta[k] / filas.length), 'num'));
+    tr.appendChild(el('td', ACCION_CLASE[c]));
+    tbody.appendChild(tr);
+  });
+
+  const tm = $('tabla-muestra').querySelector('tbody');
+  limpiar(tm);
+  filas.slice(0, 8).forEach(f => {
+    const tr = el('tr');
+    [f.id, f.modelo_consola, f.antiguedad_meses, f.meses_ultimo_mantenimiento,
+      f.tiempo_hasta_fallo_min, ETIQUETA_SINTOMA[f.sintoma_principal] || f.sintoma_principal,
+      ETIQUETA_PERFIL[f.perfil_ruido_ventilador] || f.perfil_ruido_ventilador,
+      f.temperatura_escape_c, f.entorno_ventilado, f.causa_raiz,
+    ].forEach((v, i) => {
+      const numerica = [0, 2, 3, 4, 7, 8].includes(i);
+      tr.appendChild(el('td', v, numerica ? 'num' : ''));
+    });
+    tm.appendChild(tr);
+  });
+}
+
+// ---------- Paso 2: experimento ----------
+function reiniciarExperimento() {
+  estado.experimento = null;
+  estado.modeloSel = null;
+  estado.mejorId = null;
+  limpiar($('tabla-modelos').querySelector('tbody'));
+  $('estado').textContent = '';
+  $('bloque-matriz').hidden = true;
+  $('aviso-diagnostico').hidden = false;
+  $('btn-diagnosticar').disabled = true;
+}
+
+async function correrExperimento() {
+  if (estado.filas.length === 0) return;
+  const boton = $('btn-experimento');
+  boton.disabled = true;
+  $('btn-generar').disabled = true;
+  try {
+    const res = await ejecutarExperimento(estado.filas, estado.semilla, t => { $('estado').textContent = t; });
+    estado.experimento = res;
+    const mejor = res.resultados.reduce((a, b) => (b.cvF1.media > a.cvF1.media ? b : a));
+    estado.modeloSel = mejor.id;
+    estado.mejorId = mejor.id;
+    renderModelos();
+    renderSelectorModelo();
+    renderMatriz();
+    prepararDiagnostico();
+    $('estado').textContent =
+      `Listo. Entrenamiento: ${res.nTrain} casos. Prueba: ${res.nTest} casos. ` +
+      `Modelo recomendado: ${mejor.nombre}.`;
+  } catch (e) {
+    $('estado').textContent = 'Ocurrió un error durante el experimento: ' + e.message;
+  } finally {
+    boton.disabled = false;
+    $('btn-generar').disabled = false;
+  }
+}
+
+function renderModelos() {
+  const res = estado.experimento;
+  const mejorId = estado.mejorId;
+  const tbody = $('tabla-modelos').querySelector('tbody');
+  limpiar(tbody);
+  res.resultados.forEach(m => {
+    const tr = el('tr');
+    const celdaNombre = el('td');
+    celdaNombre.appendChild(document.createTextNode(m.nombre));
+    if (m.id === mejorId) celdaNombre.appendChild(el('span', 'Mejor en validación', 'etiqueta-mejor'));
+    tr.appendChild(celdaNombre);
+    tr.appendChild(el('td', `${dec(m.cvAcc.media)} ± ${dec(m.cvAcc.desv)}`, 'num'));
+    tr.appendChild(el('td', `${dec(m.cvF1.media)} ± ${dec(m.cvF1.desv)}`, 'num'));
+    tr.appendChild(el('td', dec(m.test.accuracy), 'num'));
+    tr.appendChild(el('td', dec(m.test.f1Macro), 'num'));
+    tbody.appendChild(tr);
+  });
+}
+
+function renderSelectorModelo() {
+  const sel = $('select-modelo');
+  limpiar(sel);
+  estado.experimento.resultados.forEach(m => {
+    const op = el('option', m.nombre);
+    op.value = m.id;
+    if (m.id === estado.modeloSel) op.selected = true;
+    sel.appendChild(op);
+  });
+  $('bloque-matriz').hidden = false;
+}
+
+function resultadoSeleccionado() {
+  return estado.experimento.resultados.find(m => m.id === estado.modeloSel);
+}
+
+function renderMatriz() {
+  const r = resultadoSeleccionado().test;
+  const tabla = $('matriz');
+  limpiar(tabla);
+
+  const thead = el('thead');
+  const trH = el('tr');
+  trH.appendChild(el('th', 'Real \\ Predicha', 'fila-titulo'));
+  CLASES.forEach(c => trH.appendChild(el('th', c)));
+  thead.appendChild(trH);
+  tabla.appendChild(thead);
+
+  const tbody = el('tbody');
+  CLASES.forEach((real, i) => {
+    const tr = el('tr');
+    const suma = r.matriz[i].reduce((s, v) => s + v, 0);
+    tr.appendChild(el('th', `${real} · ${NOMBRE_CLASE[real]}`, 'fila-titulo'));
+    r.matriz[i].forEach((v, j) => {
+      const frac = suma ? v / suma : 0;
+      const td = el('td', v, i === j ? 'celda-diagonal' : '');
+      td.style.background = `rgba(180, 67, 30, ${(0.05 + 0.9 * frac).toFixed(3)})`;
+      td.style.color = frac > 0.5 ? '#FFFFFF' : 'var(--tinta)';
+      td.title = `Real ${real}, predicha ${CLASES[j]}: ${v} casos (${pct(frac)} de ${real})`;
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+  tabla.appendChild(tbody);
+
+  const tp = $('tabla-porclase').querySelector('tbody');
+  limpiar(tp);
+  CLASES.forEach((c, k) => {
+    const m = r.porClase[k];
+    const tr = el('tr');
+    tr.appendChild(el('td', `${c} · ${NOMBRE_CLASE[c]}`));
+    tr.appendChild(el('td', m.soporte, 'num'));
+    tr.appendChild(el('td', dec(m.precision), 'num'));
+    tr.appendChild(el('td', dec(m.recall), 'num'));
+    tr.appendChild(el('td', dec(m.f1), 'num'));
+    tp.appendChild(tr);
+  });
+}
+
+// ---------- Paso 3: diagnóstico ----------
+function llenarSelect(id, opciones) {
+  const sel = $(id);
+  limpiar(sel);
+  opciones.forEach(([valor, texto]) => {
+    const op = el('option', texto);
+    op.value = valor;
+    sel.appendChild(op);
+  });
+}
+
+function prepararFormulario() {
+  llenarSelect('f-modelo', MODELOS_CONSOLA.map(m => [m, m]));
+  llenarSelect('f-sintoma', SINTOMAS.map(s => [s, ETIQUETA_SINTOMA[s]]));
+  llenarSelect('f-perfil', PERFILES_RUIDO.map(p => [p, ETIQUETA_PERFIL[p]]));
+  llenarSelect('f-entorno', [[0, ETIQUETA_ENTORNO[0]], [1, ETIQUETA_ENTORNO[1]]]);
+  $('f-modelo').value = 'PS4';
+  $('f-sintoma').value = 'mensaje_sobrecalentamiento';
+  $('f-perfil').value = 'normal';
+  $('f-entorno').value = '0';
+}
+
+function prepararDiagnostico() {
+  $('aviso-diagnostico').hidden = true;
+  $('btn-diagnosticar').disabled = false;
+}
+
+function leerCaso() {
+  const numero = id => Number($(id).value);
+  const caso = {
+    modelo_consola: $('f-modelo').value,
+    antiguedad_meses: numero('f-antig'),
+    meses_ultimo_mantenimiento: numero('f-mant'),
+    tiempo_hasta_fallo_min: numero('f-tiempo'),
+    sintoma_principal: $('f-sintoma').value,
+    perfil_ruido_ventilador: $('f-perfil').value,
+    temperatura_escape_c: numero('f-temp'),
+    entorno_ventilado: Number($('f-entorno').value),
+  };
+  const campos = { antiguedad_meses: 'f-antig', meses_ultimo_mantenimiento: 'f-mant',
+    tiempo_hasta_fallo_min: 'f-tiempo', temperatura_escape_c: 'f-temp' };
+  const malos = Object.keys(campos).filter(k => $(campos[k]).value.trim() === '' || !Number.isFinite(caso[k]));
+  return { caso, malos };
+}
+
+function diagnosticarCaso(evento) {
+  evento.preventDefault();
+  const salida = $('resultado');
+  limpiar(salida);
+  if (!estado.experimento) return;
+
+  const { caso, malos } = leerCaso();
+  if (malos.length) {
+    salida.appendChild(el('p', 'Completa todos los campos numéricos para diagnosticar.', 'aviso'));
+    return;
+  }
+
+  const modelo = estado.experimento.modelos[estado.modeloSel];
+  const { probas, clase } = diagnosticar(modelo, estado.experimento.escalador, caso);
+
+  const bloque = el('div', '', 'bloque-resultado');
+  bloque.appendChild(el('p', 'Causa más probable', 'nota'));
+  bloque.appendChild(el('p', `${clase} · ${NOMBRE_CLASE[clase]}`, 'causa'));
+  bloque.appendChild(el('p', `Acción sugerida: ${ACCION_CLASE[clase]}`));
+
+  const orden = CLASES.map((c, k) => ({ c, p: probas[k] })).sort((a, b) => b.p - a.p);
+  orden.forEach(({ c, p }, pos) => {
+    const fila = el('div', '', 'barra-fila' + (pos === 0 ? ' principal' : ''));
+    fila.appendChild(el('span', `${c} · ${NOMBRE_CLASE[c]}`));
+    const pista = el('div', '', 'barra-pista');
+    const valor = el('div', '', 'barra-valor');
+    valor.style.width = (100 * p).toFixed(1) + '%';
+    pista.appendChild(valor);
+    fila.appendChild(pista);
+    fila.appendChild(el('span', pct(p), 'num'));
+    bloque.appendChild(fila);
+  });
+
+  bloque.appendChild(el('p', `Modelo usado: ${resultadoSeleccionado().nombre}. Esta estimación apoya el triaje; la causa final la confirma el técnico con la inspección física.`, 'nota'));
+  salida.appendChild(bloque);
+}
+
+// ---------- Arranque ----------
+function iniciar() {
+  prepararFormulario();
+  $('btn-generar').addEventListener('click', generarDatos);
+  $('archivo-csv').addEventListener('change', cargarCSV);
+  $('btn-experimento').addEventListener('click', correrExperimento);
+  $('select-modelo').addEventListener('change', e => {
+    estado.modeloSel = e.target.value;
+    renderModelos();
+    renderMatriz();
+  });
+  $('form-caso').addEventListener('submit', diagnosticarCaso);
+  generarDatos();
+}
+
+document.addEventListener('DOMContentLoaded', iniciar);
+
+</script>
+</body>
+</html>

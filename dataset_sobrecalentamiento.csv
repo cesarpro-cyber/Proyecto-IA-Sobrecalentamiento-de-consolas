@@ -1,0 +1,2001 @@
+id,modelo_consola,antiguedad_meses,meses_ultimo_mantenimiento,tiempo_hasta_fallo_min,sintoma_principal,perfil_ruido_ventilador,temperatura_escape_c,entorno_ventilado,causa_raiz
+1,PS4,42,25,8.3,ruido_alto,normal,37.2,0,C3
+2,PS4,18,21,25.2,mensaje_sobrecalentamiento,normal,48.1,1,C2
+3,Xbox Series,1,4,86.1,caida_fps,turbina_maxima,36.4,1,C4
+4,PS4,32,37,44.5,ruido_alto,mecanico_rozamiento,40.6,1,C1
+5,Xbox One,15,9,2.1,mensaje_sobrecalentamiento,intermitente,40.7,0,C5
+6,Switch,14,30,37.4,ruido_alto,turbina_maxima,39.5,0,C2
+7,Xbox One,35,13,42.3,caida_fps,intermitente,47.7,0,C1
+8,PS4,26,22,13.2,caida_fps,mecanico_rozamiento,45.6,1,C3
+9,Xbox One,25,0,70.7,ruido_alto,mecanico_rozamiento,44.0,1,C4
+10,Xbox Series,26,17,42.8,ruido_alto,turbina_maxima,39.3,0,C1
+11,Xbox One,35,19,28.4,mensaje_sobrecalentamiento,mecanico_rozamiento,38.8,1,C3
+12,Xbox Series,26,23,32.7,caida_fps,turbina_maxima,48.9,1,C1
+13,Switch,43,25,34.2,ruido_alto,mecanico_rozamiento,32.6,1,C3
+14,PS4,68,31,23.0,apagado_brusco,turbina_maxima,49.2,1,C2
+15,Xbox One,1,19,68.8,ruido_alto,turbina_maxima,46.7,1,C4
+16,Switch,47,50,30.7,mensaje_sobrecalentamiento,turbina_maxima,43.8,1,C2
+17,Xbox One,51,14,17.3,apagado_brusco,intermitente,35.8,1,C3
+18,PS4,35,43,18.6,ruido_alto,intermitente,49.6,0,C1
+19,Xbox One,43,22,40.5,caida_fps,turbina_maxima,45.3,0,C1
+20,PS4,11,15,70.1,mensaje_sobrecalentamiento,normal,46.0,1,C4
+21,Xbox Series,22,24,29.7,mensaje_sobrecalentamiento,normal,42.9,1,C2
+22,Xbox One,59,49,4.7,mensaje_sobrecalentamiento,mecanico_rozamiento,47.1,0,C2
+23,Xbox Series,44,33,30.0,ruido_alto,normal,46.0,1,C1
+24,PS5,29,10,11.9,apagado_brusco,normal,43.3,1,C5
+25,Xbox One,27,21,33.0,ruido_alto,intermitente,39.7,0,C1
+26,PS5,17,35,14.4,caida_fps,mecanico_rozamiento,36.3,0,C3
+27,PS5,28,17,28.7,caida_fps,mecanico_rozamiento,35.5,0,C3
+28,Xbox One,28,18,20.0,ruido_alto,mecanico_rozamiento,47.5,0,C1
+29,PS4,37,16,32.2,ruido_alto,turbina_maxima,37.9,0,C3
+30,Xbox One,26,47,31.2,mensaje_sobrecalentamiento,turbina_maxima,32.6,0,C2
+31,Xbox Series,12,25,45.6,ruido_alto,normal,38.6,1,C1
+32,Xbox One,65,28,50.1,ruido_alto,turbina_maxima,37.7,0,C1
+33,Xbox One,16,0,53.0,mensaje_sobrecalentamiento,intermitente,43.4,1,C4
+34,Switch,11,23,31.7,caida_fps,mecanico_rozamiento,43.1,1,C2
+35,Xbox Series,10,35,32.3,mensaje_sobrecalentamiento,mecanico_rozamiento,49.6,1,C2
+36,PS4,58,26,32.5,mensaje_sobrecalentamiento,turbina_maxima,40.0,1,C2
+37,PS5,44,11,0.5,ruido_alto,normal,27.4,0,C5
+38,PS4,38,19,24.8,caida_fps,mecanico_rozamiento,32.9,1,C3
+39,Xbox Series,9,17,6.6,mensaje_sobrecalentamiento,turbina_maxima,30.7,0,C5
+40,Xbox One,27,26,55.3,ruido_alto,intermitente,43.3,1,C1
+41,Xbox One,53,20,29.0,caida_fps,intermitente,33.0,0,C3
+42,Xbox Series,15,33,30.6,mensaje_sobrecalentamiento,mecanico_rozamiento,48.4,0,C1
+43,PS5,29,24,24.9,caida_fps,normal,41.3,1,C2
+44,PS5,39,10,5.8,apagado_brusco,normal,42.2,1,C5
+45,Xbox One,42,10,18.2,caida_fps,mecanico_rozamiento,41.8,1,C3
+46,PS4,30,21,51.9,ruido_alto,turbina_maxima,38.5,1,C1
+47,Xbox Series,33,23,21.9,ruido_alto,mecanico_rozamiento,37.7,0,C3
+48,PS5,21,30,44.4,caida_fps,mecanico_rozamiento,39.7,0,C4
+49,Xbox Series,35,29,21.9,ruido_alto,intermitente,35.5,0,C3
+50,Xbox One,30,25,23.9,caida_fps,intermitente,39.1,0,C2
+51,PS5,27,10,29.0,ruido_alto,intermitente,44.0,0,C1
+52,Xbox One,73,47,19.7,caida_fps,mecanico_rozamiento,43.0,0,C2
+53,Switch,1,31,19.4,caida_fps,normal,40.3,1,C2
+54,PS4,27,29,18.9,ruido_alto,intermitente,34.8,1,C2
+55,Xbox Series,16,27,0.5,caida_fps,intermitente,39.5,0,C3
+56,PS5,24,12,20.9,ruido_alto,intermitente,29.1,0,C3
+57,Switch,24,9,38.6,caida_fps,turbina_maxima,36.8,1,C4
+58,Xbox Series,21,29,51.6,mensaje_sobrecalentamiento,turbina_maxima,48.8,0,C1
+59,PS5,29,33,9.0,caida_fps,turbina_maxima,42.1,0,C2
+60,PS5,12,27,29.8,caida_fps,intermitente,38.9,0,C1
+61,Xbox One,50,12,6.7,caida_fps,mecanico_rozamiento,37.7,0,C3
+62,PS5,12,21,18.4,mensaje_sobrecalentamiento,mecanico_rozamiento,37.7,0,C3
+63,Xbox Series,1,22,17.4,caida_fps,turbina_maxima,53.0,0,C2
+64,Xbox Series,17,19,5.2,mensaje_sobrecalentamiento,mecanico_rozamiento,45.0,0,C2
+65,Xbox One,43,20,17.0,ruido_alto,mecanico_rozamiento,52.8,0,C3
+66,Xbox One,11,32,42.1,ruido_alto,mecanico_rozamiento,49.0,0,C1
+67,PS4,48,15,24.4,caida_fps,normal,41.0,0,C1
+68,Switch,21,27,38.7,ruido_alto,normal,44.2,0,C1
+69,PS5,23,25,23.3,ruido_alto,mecanico_rozamiento,43.3,0,C1
+70,Xbox One,1,13,78.1,ruido_alto,turbina_maxima,45.0,1,C4
+71,Xbox One,22,45,16.0,ruido_alto,mecanico_rozamiento,34.1,0,C3
+72,PS5,9,25,44.8,ruido_alto,normal,47.8,0,C1
+73,Xbox One,5,3,76.6,caida_fps,turbina_maxima,41.2,0,C4
+74,Xbox One,34,25,24.0,caida_fps,intermitente,47.7,0,C4
+75,PS5,28,5,36.2,ruido_alto,normal,42.4,0,C1
+76,Xbox One,32,17,6.6,apagado_brusco,normal,33.1,0,C5
+77,Xbox One,48,19,11.6,ruido_alto,intermitente,35.5,1,C3
+78,PS4,30,15,21.0,mensaje_sobrecalentamiento,turbina_maxima,38.3,0,C2
+79,Switch,34,41,9.8,mensaje_sobrecalentamiento,mecanico_rozamiento,48.8,1,C2
+80,PS4,28,6,82.5,ruido_alto,normal,37.4,1,C4
+81,Switch,28,17,25.2,caida_fps,turbina_maxima,39.8,0,C1
+82,Xbox Series,30,11,30.5,caida_fps,mecanico_rozamiento,34.9,0,C3
+83,Switch,1,0,63.2,caida_fps,turbina_maxima,43.3,1,C4
+84,Xbox One,56,12,41.4,ruido_alto,normal,46.3,0,C1
+85,Xbox Series,8,13,48.6,mensaje_sobrecalentamiento,intermitente,37.5,1,C1
+86,Xbox Series,21,34,30.3,caida_fps,normal,34.3,0,C2
+87,PS4,45,34,29.1,caida_fps,normal,39.4,0,C2
+88,Xbox Series,23,12,50.3,caida_fps,turbina_maxima,40.1,1,C4
+89,Xbox Series,50,12,38.6,caida_fps,normal,48.0,0,C2
+90,Xbox One,14,20,81.0,caida_fps,turbina_maxima,47.2,0,C4
+91,PS4,46,16,42.2,caida_fps,normal,47.4,0,C1
+92,PS4,61,22,19.4,caida_fps,mecanico_rozamiento,52.1,1,C1
+93,Xbox One,41,24,5.6,caida_fps,mecanico_rozamiento,36.1,1,C5
+94,Switch,39,21,12.9,mensaje_sobrecalentamiento,intermitente,38.9,0,C2
+95,PS4,27,7,47.7,ruido_alto,turbina_maxima,40.6,0,C1
+96,PS4,31,31,50.8,ruido_alto,turbina_maxima,41.4,0,C1
+97,Xbox Series,36,17,94.1,mensaje_sobrecalentamiento,turbina_maxima,38.3,1,C4
+98,PS4,13,18,29.2,apagado_brusco,turbina_maxima,41.3,0,C1
+99,Xbox One,27,13,24.9,caida_fps,intermitente,49.6,1,C1
+100,PS5,37,3,4.7,mensaje_sobrecalentamiento,normal,30.9,0,C5
+101,Switch,17,53,25.5,caida_fps,mecanico_rozamiento,37.6,0,C2
+102,Xbox One,58,10,12.2,ruido_alto,mecanico_rozamiento,42.3,1,C1
+103,Xbox Series,9,24,25.3,mensaje_sobrecalentamiento,mecanico_rozamiento,43.2,1,C2
+104,PS5,45,8,16.4,ruido_alto,turbina_maxima,36.1,1,C3
+105,Switch,47,13,54.5,ruido_alto,mecanico_rozamiento,42.8,1,C1
+106,Xbox One,51,6,19.7,ruido_alto,mecanico_rozamiento,36.1,0,C3
+107,Xbox Series,22,22,25.3,mensaje_sobrecalentamiento,intermitente,40.6,0,C2
+108,PS5,14,20,41.8,ruido_alto,mecanico_rozamiento,39.9,1,C1
+109,PS5,36,8,19.0,ruido_alto,intermitente,30.3,1,C3
+110,Xbox One,5,9,54.1,caida_fps,normal,42.5,1,C4
+111,Xbox Series,17,61,24.9,caida_fps,normal,37.9,0,C2
+112,PS4,27,32,47.6,ruido_alto,turbina_maxima,40.3,0,C1
+113,Xbox Series,17,46,31.9,apagado_brusco,turbina_maxima,35.7,1,C2
+114,Xbox One,18,0,94.3,ruido_alto,normal,43.3,0,C4
+115,Xbox Series,5,30,28.0,ruido_alto,turbina_maxima,51.4,0,C1
+116,PS5,18,26,3.5,mensaje_sobrecalentamiento,mecanico_rozamiento,34.7,1,C5
+117,Xbox Series,21,30,33.2,mensaje_sobrecalentamiento,mecanico_rozamiento,48.5,0,C1
+118,Xbox Series,11,28,50.7,ruido_alto,intermitente,43.6,0,C1
+119,Xbox One,56,33,20.1,caida_fps,mecanico_rozamiento,40.5,0,C2
+120,PS5,14,0,10.8,apagado_brusco,normal,42.1,0,C5
+121,Xbox One,70,34,16.1,caida_fps,turbina_maxima,47.7,1,C2
+122,Xbox Series,10,11,37.1,ruido_alto,turbina_maxima,46.5,1,C1
+123,Switch,1,26,37.2,ruido_alto,turbina_maxima,46.8,1,C1
+124,PS4,25,6,16.0,caida_fps,turbina_maxima,44.7,0,C2
+125,Xbox Series,47,19,6.7,mensaje_sobrecalentamiento,turbina_maxima,42.7,0,C2
+126,Switch,23,16,104.0,ruido_alto,normal,42.4,1,C4
+127,Xbox One,34,22,26.5,ruido_alto,mecanico_rozamiento,42.8,0,C2
+128,PS5,29,8,32.5,caida_fps,intermitente,51.2,1,C1
+129,PS5,39,28,20.5,mensaje_sobrecalentamiento,mecanico_rozamiento,31.0,0,C3
+130,PS5,45,14,52.4,caida_fps,normal,50.2,1,C1
+131,Xbox Series,16,29,60.2,ruido_alto,mecanico_rozamiento,44.5,0,C1
+132,Xbox One,26,20,5.5,apagado_brusco,turbina_maxima,29.4,0,C5
+133,PS5,28,23,18.8,caida_fps,intermitente,34.1,0,C3
+134,PS5,39,27,48.4,caida_fps,mecanico_rozamiento,40.4,1,C1
+135,PS4,46,16,29.1,ruido_alto,mecanico_rozamiento,46.4,0,C1
+136,PS5,1,25,45.2,ruido_alto,turbina_maxima,42.4,1,C1
+137,Xbox Series,36,12,53.3,caida_fps,intermitente,35.5,1,C4
+138,Xbox Series,31,23,8.2,ruido_alto,mecanico_rozamiento,39.4,1,C3
+139,PS4,16,9,48.4,ruido_alto,turbina_maxima,39.3,1,C4
+140,Switch,22,37,28.8,ruido_alto,mecanico_rozamiento,45.1,0,C1
+141,PS5,38,0,27.1,ruido_alto,turbina_maxima,33.5,0,C3
+142,Xbox Series,17,19,72.6,mensaje_sobrecalentamiento,turbina_maxima,40.8,0,C1
+143,Xbox One,23,21,41.2,caida_fps,intermitente,43.4,1,C1
+144,Xbox One,8,9,24.0,ruido_alto,mecanico_rozamiento,41.2,0,C3
+145,PS5,17,30,22.8,ruido_alto,mecanico_rozamiento,42.5,0,C1
+146,Xbox One,53,17,21.5,ruido_alto,mecanico_rozamiento,34.6,0,C4
+147,Xbox One,47,34,35.8,caida_fps,intermitente,30.9,0,C2
+148,PS4,39,27,28.8,ruido_alto,normal,46.2,0,C1
+149,PS5,22,14,33.8,caida_fps,normal,37.7,1,C4
+150,Xbox One,29,31,19.2,ruido_alto,mecanico_rozamiento,37.5,1,C3
+151,PS4,86,19,16.3,apagado_brusco,normal,26.5,1,C5
+152,Xbox One,51,0,22.0,caida_fps,turbina_maxima,33.6,1,C3
+153,Xbox One,23,11,27.6,ruido_alto,mecanico_rozamiento,33.3,0,C3
+154,Xbox Series,51,28,36.9,mensaje_sobrecalentamiento,turbina_maxima,37.7,1,C2
+155,PS4,16,22,44.1,caida_fps,mecanico_rozamiento,39.8,0,C1
+156,Xbox One,51,6,34.3,ruido_alto,normal,46.7,1,C1
+157,Xbox Series,19,5,7.4,ruido_alto,intermitente,35.0,0,C3
+158,Xbox One,38,36,31.4,caida_fps,normal,44.5,0,C2
+159,PS5,35,7,37.6,apagado_brusco,mecanico_rozamiento,38.1,0,C3
+160,PS5,50,10,23.0,ruido_alto,normal,42.0,1,C1
+161,Xbox One,11,7,40.7,caida_fps,turbina_maxima,36.1,1,C4
+162,Xbox One,36,21,28.8,caida_fps,mecanico_rozamiento,45.2,1,C3
+163,Xbox One,57,4,28.4,apagado_brusco,mecanico_rozamiento,32.6,1,C3
+164,Xbox Series,72,23,7.3,apagado_brusco,normal,41.0,0,C5
+165,Xbox One,43,15,55.6,caida_fps,turbina_maxima,42.2,0,C1
+166,PS4,1,17,58.4,caida_fps,turbina_maxima,41.7,1,C4
+167,Xbox Series,8,23,98.1,mensaje_sobrecalentamiento,turbina_maxima,37.6,0,C4
+168,PS5,32,20,77.3,ruido_alto,turbina_maxima,39.0,1,C4
+169,Xbox One,45,38,41.0,caida_fps,turbina_maxima,40.3,1,C2
+170,Switch,33,4,94.2,caida_fps,turbina_maxima,37.7,1,C4
+171,PS4,41,18,57.4,mensaje_sobrecalentamiento,turbina_maxima,46.4,1,C3
+172,Xbox One,52,25,25.4,ruido_alto,mecanico_rozamiento,48.7,1,C1
+173,PS5,44,27,30.6,mensaje_sobrecalentamiento,mecanico_rozamiento,40.4,1,C1
+174,Xbox Series,24,23,27.9,ruido_alto,normal,40.2,0,C1
+175,Xbox One,35,6,26.3,caida_fps,turbina_maxima,40.9,1,C4
+176,PS4,51,31,29.7,mensaje_sobrecalentamiento,normal,45.3,0,C1
+177,Xbox One,10,31,18.3,mensaje_sobrecalentamiento,mecanico_rozamiento,51.5,0,C2
+178,PS4,50,21,30.8,ruido_alto,mecanico_rozamiento,38.9,0,C3
+179,PS5,36,20,5.0,apagado_brusco,normal,35.6,0,C2
+180,Xbox Series,30,22,12.9,ruido_alto,mecanico_rozamiento,39.4,1,C1
+181,Xbox Series,20,26,22.5,ruido_alto,mecanico_rozamiento,37.8,0,C3
+182,PS4,33,25,47.2,caida_fps,normal,40.0,0,C1
+183,Xbox Series,12,30,45.5,caida_fps,normal,44.6,1,C1
+184,PS5,43,24,18.8,ruido_alto,normal,38.3,1,C1
+185,Xbox Series,35,28,30.5,mensaje_sobrecalentamiento,normal,51.4,1,C2
+186,Xbox Series,28,14,32.2,mensaje_sobrecalentamiento,normal,47.9,1,C1
+187,PS4,46,20,18.7,mensaje_sobrecalentamiento,turbina_maxima,44.9,1,C1
+188,PS5,39,16,19.1,caida_fps,mecanico_rozamiento,41.0,0,C3
+189,PS5,9,3,91.0,mensaje_sobrecalentamiento,normal,40.7,1,C4
+190,Switch,44,14,62.7,caida_fps,turbina_maxima,40.6,1,C4
+191,PS4,16,1,54.5,caida_fps,mecanico_rozamiento,37.1,0,C4
+192,PS4,36,31,23.7,ruido_alto,turbina_maxima,43.3,0,C2
+193,Xbox Series,2,24,12.3,apagado_brusco,intermitente,28.1,1,C5
+194,PS4,48,31,31.6,mensaje_sobrecalentamiento,mecanico_rozamiento,35.6,1,C3
+195,Switch,45,33,9.8,apagado_brusco,normal,41.0,0,C2
+196,PS4,16,7,86.4,mensaje_sobrecalentamiento,turbina_maxima,36.5,1,C4
+197,Xbox One,27,2,88.8,caida_fps,turbina_maxima,42.8,1,C4
+198,PS4,40,11,9.5,ruido_alto,normal,47.8,1,C1
+199,Xbox One,54,25,17.5,caida_fps,intermitente,39.0,0,C3
+200,Switch,33,13,20.5,ruido_alto,turbina_maxima,38.7,0,C3
+201,Xbox Series,32,18,36.3,caida_fps,turbina_maxima,42.1,1,C1
+202,Switch,21,14,15.0,mensaje_sobrecalentamiento,turbina_maxima,36.1,0,C3
+203,PS4,33,16,11.6,apagado_brusco,turbina_maxima,41.0,0,C5
+204,Xbox One,55,35,27.1,apagado_brusco,turbina_maxima,35.3,0,C2
+205,Xbox Series,26,24,54.7,caida_fps,intermitente,35.1,1,C1
+206,Switch,30,27,16.5,apagado_brusco,intermitente,40.3,0,C2
+207,Xbox Series,50,26,32.2,caida_fps,mecanico_rozamiento,40.4,0,C1
+208,Xbox One,56,31,38.2,ruido_alto,mecanico_rozamiento,44.7,0,C1
+209,Xbox One,44,30,34.6,mensaje_sobrecalentamiento,intermitente,35.9,0,C2
+210,PS4,7,20,15.3,mensaje_sobrecalentamiento,normal,45.3,0,C2
+211,PS4,40,35,40.9,mensaje_sobrecalentamiento,mecanico_rozamiento,33.4,0,C3
+212,Xbox One,22,10,52.6,ruido_alto,mecanico_rozamiento,42.7,0,C1
+213,PS5,30,18,45.8,caida_fps,mecanico_rozamiento,45.4,1,C4
+214,PS4,32,17,36.8,mensaje_sobrecalentamiento,mecanico_rozamiento,43.6,0,C2
+215,PS4,43,25,20.0,caida_fps,turbina_maxima,47.2,0,C1
+216,PS5,37,16,26.2,ruido_alto,turbina_maxima,45.5,1,C1
+217,PS4,20,25,30.9,ruido_alto,intermitente,46.3,1,C1
+218,PS4,20,1,61.0,caida_fps,normal,42.1,1,C3
+219,Xbox One,21,11,55.7,mensaje_sobrecalentamiento,normal,39.9,1,C4
+220,Xbox One,20,35,45.3,apagado_brusco,normal,50.4,1,C2
+221,Xbox One,52,29,26.4,ruido_alto,mecanico_rozamiento,44.8,1,C1
+222,PS4,37,45,39.2,ruido_alto,intermitente,43.0,1,C2
+223,PS4,56,24,28.7,ruido_alto,turbina_maxima,47.2,0,C1
+224,Xbox Series,37,12,13.8,caida_fps,normal,34.0,1,C5
+225,PS5,65,27,37.0,caida_fps,turbina_maxima,41.3,1,C1
+226,Xbox Series,16,27,45.2,ruido_alto,intermitente,46.2,1,C1
+227,PS5,3,10,33.2,mensaje_sobrecalentamiento,normal,40.3,0,C1
+228,PS4,13,28,24.1,mensaje_sobrecalentamiento,turbina_maxima,42.9,1,C2
+229,PS5,29,11,7.8,mensaje_sobrecalentamiento,mecanico_rozamiento,41.3,0,C3
+230,PS5,24,33,27.9,ruido_alto,turbina_maxima,40.9,0,C2
+231,PS4,26,7,22.1,ruido_alto,mecanico_rozamiento,38.8,0,C3
+232,Xbox One,36,14,21.0,ruido_alto,mecanico_rozamiento,43.1,0,C1
+233,PS4,60,19,11.2,mensaje_sobrecalentamiento,intermitente,41.0,1,C3
+234,Xbox Series,6,5,27.7,mensaje_sobrecalentamiento,mecanico_rozamiento,38.5,0,C3
+235,Xbox Series,16,21,9.6,apagado_brusco,mecanico_rozamiento,41.4,1,C3
+236,PS5,15,17,31.5,ruido_alto,turbina_maxima,35.4,0,C1
+237,Xbox One,26,22,9.4,apagado_brusco,mecanico_rozamiento,34.0,0,C5
+238,PS4,32,39,27.4,caida_fps,intermitente,39.6,1,C2
+239,Xbox One,32,17,20.0,caida_fps,normal,36.8,0,C2
+240,Xbox Series,1,13,69.9,caida_fps,turbina_maxima,39.9,1,C4
+241,Xbox Series,44,25,44.3,mensaje_sobrecalentamiento,normal,47.6,1,C5
+242,PS4,47,22,35.9,ruido_alto,intermitente,38.6,0,C3
+243,Xbox One,31,13,45.8,mensaje_sobrecalentamiento,mecanico_rozamiento,47.3,0,C1
+244,Xbox Series,45,5,29.5,ruido_alto,turbina_maxima,46.1,1,C1
+245,PS5,7,9,113.6,ruido_alto,normal,37.2,1,C4
+246,Switch,45,7,42.8,caida_fps,turbina_maxima,40.3,1,C4
+247,Xbox Series,17,11,42.3,caida_fps,intermitente,41.4,0,C1
+248,Xbox Series,35,39,29.2,caida_fps,intermitente,41.4,0,C3
+249,Xbox Series,36,6,29.9,ruido_alto,turbina_maxima,35.6,0,C5
+250,Switch,51,23,32.5,caida_fps,normal,45.3,0,C2
+251,Xbox Series,28,31,45.1,caida_fps,normal,36.5,1,C4
+252,Switch,12,13,14.1,ruido_alto,turbina_maxima,40.1,1,C3
+253,Xbox Series,40,40,33.5,ruido_alto,mecanico_rozamiento,46.0,0,C2
+254,Switch,41,24,49.3,caida_fps,turbina_maxima,45.5,0,C1
+255,Switch,2,19,30.0,caida_fps,normal,44.2,0,C2
+256,Switch,5,6,25.0,mensaje_sobrecalentamiento,turbina_maxima,44.5,1,C1
+257,Xbox One,79,36,40.0,caida_fps,intermitente,37.1,1,C2
+258,Xbox One,1,21,66.6,ruido_alto,normal,36.8,1,C4
+259,PS4,21,30,44.1,ruido_alto,mecanico_rozamiento,45.4,1,C1
+260,PS4,41,20,17.3,caida_fps,mecanico_rozamiento,34.9,1,C3
+261,Xbox One,65,19,60.5,ruido_alto,mecanico_rozamiento,48.2,1,C1
+262,PS4,36,21,36.4,caida_fps,normal,40.0,0,C3
+263,Xbox One,48,28,15.8,mensaje_sobrecalentamiento,turbina_maxima,47.8,0,C1
+264,Xbox One,34,15,16.2,ruido_alto,intermitente,40.1,1,C2
+265,PS5,26,34,18.9,caida_fps,mecanico_rozamiento,46.5,0,C2
+266,Xbox One,37,36,0.8,mensaje_sobrecalentamiento,normal,43.6,1,C2
+267,Xbox One,58,25,23.9,ruido_alto,turbina_maxima,37.5,0,C1
+268,PS4,2,35,25.9,caida_fps,turbina_maxima,40.9,1,C1
+269,PS4,19,13,46.1,caida_fps,mecanico_rozamiento,45.0,1,C1
+270,Xbox Series,37,19,27.9,ruido_alto,turbina_maxima,43.6,0,C1
+271,Xbox One,24,29,34.4,caida_fps,turbina_maxima,43.6,0,C2
+272,Xbox Series,39,1,68.3,caida_fps,turbina_maxima,37.8,1,C4
+273,PS5,5,31,50.2,ruido_alto,mecanico_rozamiento,40.7,0,C1
+274,PS5,23,27,20.7,mensaje_sobrecalentamiento,normal,50.1,0,C1
+275,PS5,11,26,52.1,caida_fps,normal,43.4,1,C4
+276,PS4,18,29,0.8,apagado_brusco,normal,36.4,1,C5
+277,PS5,36,19,50.8,caida_fps,mecanico_rozamiento,44.8,0,C1
+278,Xbox Series,2,12,34.0,caida_fps,mecanico_rozamiento,38.6,0,C3
+279,PS5,31,30,30.0,caida_fps,turbina_maxima,43.3,1,C2
+280,PS5,6,31,30.0,caida_fps,mecanico_rozamiento,39.7,0,C1
+281,Xbox One,70,12,5.3,caida_fps,intermitente,32.2,0,C3
+282,PS5,49,8,14.2,caida_fps,turbina_maxima,42.7,1,C3
+283,PS5,45,32,40.4,ruido_alto,mecanico_rozamiento,43.8,1,C1
+284,Xbox One,58,24,22.7,ruido_alto,mecanico_rozamiento,35.5,0,C3
+285,Xbox One,13,34,18.5,caida_fps,turbina_maxima,42.4,1,C2
+286,Xbox One,33,18,55.7,caida_fps,intermitente,42.3,0,C1
+287,Switch,14,25,19.4,caida_fps,intermitente,41.9,0,C1
+288,Xbox One,40,23,20.6,ruido_alto,turbina_maxima,38.3,0,C3
+289,Xbox Series,31,20,9.2,apagado_brusco,mecanico_rozamiento,35.6,0,C3
+290,PS4,22,7,90.1,ruido_alto,turbina_maxima,42.6,1,C4
+291,Xbox One,39,18,65.0,ruido_alto,turbina_maxima,40.3,1,C4
+292,PS4,16,19,65.1,caida_fps,turbina_maxima,45.4,1,C4
+293,PS4,33,33,74.0,apagado_brusco,turbina_maxima,47.5,1,C1
+294,Xbox Series,1,12,63.5,caida_fps,turbina_maxima,44.7,1,C4
+295,Xbox One,45,21,6.0,apagado_brusco,intermitente,37.2,1,C5
+296,Xbox One,48,8,10.1,mensaje_sobrecalentamiento,turbina_maxima,35.6,0,C3
+297,PS4,14,5,35.6,mensaje_sobrecalentamiento,normal,40.9,1,C4
+298,Switch,42,45,34.7,ruido_alto,normal,43.9,1,C2
+299,Switch,8,26,6.3,apagado_brusco,normal,42.0,0,C5
+300,Xbox One,63,37,27.1,caida_fps,mecanico_rozamiento,41.4,1,C2
+301,Xbox One,23,10,59.3,mensaje_sobrecalentamiento,turbina_maxima,35.9,1,C4
+302,Switch,28,29,25.8,caida_fps,turbina_maxima,42.6,1,C2
+303,PS5,12,11,44.3,mensaje_sobrecalentamiento,turbina_maxima,44.4,1,C4
+304,PS4,39,22,24.3,mensaje_sobrecalentamiento,mecanico_rozamiento,33.1,0,C3
+305,Xbox One,41,28,12.5,caida_fps,mecanico_rozamiento,37.9,0,C3
+306,Xbox Series,1,35,7.4,caida_fps,turbina_maxima,43.9,0,C2
+307,Xbox One,53,28,21.9,ruido_alto,turbina_maxima,35.7,0,C3
+308,PS4,25,3,78.6,mensaje_sobrecalentamiento,normal,45.9,1,C4
+309,PS4,37,20,11.9,caida_fps,mecanico_rozamiento,34.7,0,C3
+310,Xbox Series,23,11,12.6,caida_fps,intermitente,32.0,0,C5
+311,Switch,23,17,14.5,ruido_alto,mecanico_rozamiento,38.1,0,C3
+312,Xbox One,3,13,11.0,apagado_brusco,mecanico_rozamiento,34.4,0,C5
+313,PS5,12,0,65.9,caida_fps,turbina_maxima,56.5,0,C1
+314,PS5,38,11,13.2,caida_fps,turbina_maxima,36.4,1,C3
+315,Xbox One,22,29,4.2,ruido_alto,normal,31.9,0,C5
+316,Switch,23,10,11.4,apagado_brusco,turbina_maxima,44.3,0,C5
+317,PS4,43,19,21.6,ruido_alto,turbina_maxima,37.5,0,C3
+318,Switch,47,22,3.8,apagado_brusco,intermitente,37.1,0,C5
+319,Xbox One,29,13,32.6,mensaje_sobrecalentamiento,turbina_maxima,35.7,1,C4
+320,Xbox One,34,25,25.1,ruido_alto,normal,44.9,1,C1
+321,Switch,14,3,26.0,caida_fps,normal,37.1,0,C3
+322,Switch,14,15,50.5,mensaje_sobrecalentamiento,turbina_maxima,42.2,1,C4
+323,PS4,23,16,25.6,caida_fps,intermitente,36.2,1,C3
+324,PS4,56,37,55.5,caida_fps,intermitente,40.0,1,C1
+325,Xbox One,38,32,27.1,mensaje_sobrecalentamiento,intermitente,40.1,0,C1
+326,PS4,24,15,3.9,caida_fps,intermitente,33.3,0,C5
+327,PS5,40,36,24.0,apagado_brusco,turbina_maxima,37.0,1,C2
+328,Xbox Series,4,15,22.6,caida_fps,turbina_maxima,41.2,0,C1
+329,Switch,22,13,82.1,caida_fps,normal,42.0,1,C4
+330,Xbox One,32,16,43.9,mensaje_sobrecalentamiento,mecanico_rozamiento,46.6,0,C1
+331,Switch,3,12,71.0,ruido_alto,intermitente,43.7,1,C4
+332,Xbox Series,26,29,24.3,caida_fps,turbina_maxima,38.0,1,C2
+333,PS4,61,29,33.4,caida_fps,intermitente,35.2,0,C3
+334,PS4,43,35,24.8,mensaje_sobrecalentamiento,turbina_maxima,30.8,1,C2
+335,Xbox One,46,15,10.2,apagado_brusco,normal,42.7,0,C5
+336,Xbox Series,39,13,56.5,ruido_alto,normal,39.7,1,C4
+337,PS4,22,26,50.3,ruido_alto,normal,37.9,0,C2
+338,PS5,35,25,15.2,mensaje_sobrecalentamiento,mecanico_rozamiento,41.1,1,C1
+339,Xbox Series,28,10,1.0,apagado_brusco,mecanico_rozamiento,37.8,1,C5
+340,Xbox Series,17,16,12.1,mensaje_sobrecalentamiento,turbina_maxima,42.6,0,C2
+341,PS4,54,27,20.7,apagado_brusco,turbina_maxima,45.2,0,C2
+342,Xbox Series,25,29,36.3,caida_fps,turbina_maxima,50.2,1,C1
+343,Xbox One,47,23,18.4,caida_fps,mecanico_rozamiento,35.2,0,C3
+344,Xbox One,18,26,14.7,caida_fps,mecanico_rozamiento,42.7,0,C3
+345,Switch,1,25,70.7,caida_fps,turbina_maxima,43.8,1,C4
+346,Xbox One,45,30,31.4,mensaje_sobrecalentamiento,normal,43.2,1,C2
+347,Xbox One,46,16,96.1,mensaje_sobrecalentamiento,turbina_maxima,39.7,1,C4
+348,PS5,13,33,36.3,caida_fps,turbina_maxima,43.6,0,C1
+349,Xbox Series,23,4,38.1,caida_fps,intermitente,42.5,0,C1
+350,Xbox One,63,26,25.5,caida_fps,turbina_maxima,34.1,1,C3
+351,Xbox Series,54,21,26.5,caida_fps,normal,51.2,1,C1
+352,PS5,30,17,7.6,caida_fps,turbina_maxima,41.9,1,C3
+353,Switch,56,0,12.2,caida_fps,intermitente,31.7,0,C5
+354,PS4,14,2,20.7,caida_fps,turbina_maxima,43.4,1,C4
+355,PS5,36,7,33.1,caida_fps,mecanico_rozamiento,37.0,1,C2
+356,Xbox Series,16,32,26.7,caida_fps,turbina_maxima,45.9,1,C2
+357,Xbox Series,28,31,21.9,mensaje_sobrecalentamiento,normal,40.6,0,C2
+358,Xbox One,17,11,73.5,caida_fps,turbina_maxima,38.6,1,C4
+359,Xbox Series,41,22,12.6,caida_fps,turbina_maxima,44.8,1,C1
+360,Xbox One,56,35,20.2,caida_fps,intermitente,41.4,0,C2
+361,Xbox One,52,0,2.5,apagado_brusco,intermitente,33.1,0,C5
+362,PS5,31,12,0.5,apagado_brusco,normal,31.9,1,C5
+363,Switch,10,13,29.2,caida_fps,turbina_maxima,35.1,0,C3
+364,Xbox Series,10,0,29.0,mensaje_sobrecalentamiento,intermitente,44.3,0,C2
+365,Switch,7,25,15.7,caida_fps,intermitente,37.9,1,C3
+366,Xbox One,42,24,18.6,apagado_brusco,turbina_maxima,41.3,0,C1
+367,Xbox Series,1,26,28.1,ruido_alto,mecanico_rozamiento,36.8,1,C1
+368,PS5,37,28,20.2,ruido_alto,intermitente,41.7,0,C3
+369,Xbox One,55,22,33.0,ruido_alto,intermitente,46.2,1,C1
+370,Xbox One,24,31,3.3,apagado_brusco,intermitente,25.1,0,C5
+371,PS4,43,9,10.3,apagado_brusco,normal,38.7,1,C5
+372,Xbox One,37,16,37.7,ruido_alto,mecanico_rozamiento,42.5,1,C1
+373,Xbox One,52,25,42.8,ruido_alto,intermitente,50.2,1,C1
+374,PS5,42,34,21.3,caida_fps,turbina_maxima,36.6,1,C2
+375,Xbox One,29,20,20.4,caida_fps,mecanico_rozamiento,44.4,0,C1
+376,Xbox Series,21,6,3.7,mensaje_sobrecalentamiento,normal,36.5,0,C5
+377,Switch,38,30,43.9,mensaje_sobrecalentamiento,normal,43.2,0,C1
+378,PS4,42,12,14.4,caida_fps,mecanico_rozamiento,33.0,1,C3
+379,Xbox One,23,23,10.8,caida_fps,turbina_maxima,33.7,0,C5
+380,Xbox One,20,29,36.6,caida_fps,normal,32.5,0,C2
+381,Xbox Series,14,16,31.9,mensaje_sobrecalentamiento,normal,42.0,0,C2
+382,PS4,5,35,26.1,ruido_alto,mecanico_rozamiento,38.7,0,C2
+383,Xbox One,31,28,27.9,mensaje_sobrecalentamiento,turbina_maxima,40.6,1,C2
+384,PS5,46,44,30.1,mensaje_sobrecalentamiento,normal,44.9,0,C2
+385,Switch,27,30,35.6,ruido_alto,intermitente,39.0,1,C1
+386,PS5,36,17,27.7,apagado_brusco,mecanico_rozamiento,43.4,1,C1
+387,Xbox One,45,13,27.8,ruido_alto,turbina_maxima,44.9,0,C3
+388,PS5,15,31,53.8,apagado_brusco,mecanico_rozamiento,47.3,0,C1
+389,Xbox One,33,30,17.3,caida_fps,turbina_maxima,38.9,1,C2
+390,Xbox Series,9,12,95.3,mensaje_sobrecalentamiento,turbina_maxima,44.6,1,C4
+391,Switch,14,19,36.9,ruido_alto,mecanico_rozamiento,47.7,1,C1
+392,PS5,9,7,53.6,caida_fps,turbina_maxima,39.9,1,C4
+393,Xbox One,59,18,9.2,apagado_brusco,mecanico_rozamiento,22.0,0,C5
+394,PS4,40,30,29.2,ruido_alto,normal,38.4,0,C3
+395,PS4,18,15,32.3,caida_fps,turbina_maxima,42.3,0,C1
+396,PS4,32,37,49.1,apagado_brusco,intermitente,37.2,0,C1
+397,Xbox Series,33,18,16.3,caida_fps,intermitente,42.7,0,C1
+398,Switch,30,26,38.1,ruido_alto,normal,53.2,0,C1
+399,Xbox Series,25,9,36.2,ruido_alto,mecanico_rozamiento,48.0,0,C1
+400,Xbox Series,28,39,34.8,mensaje_sobrecalentamiento,mecanico_rozamiento,45.1,1,C2
+401,Xbox One,20,6,61.4,caida_fps,turbina_maxima,39.2,1,C4
+402,PS5,20,46,26.6,apagado_brusco,turbina_maxima,43.3,1,C2
+403,Switch,28,0,71.9,caida_fps,turbina_maxima,39.1,1,C4
+404,Switch,36,26,26.1,caida_fps,mecanico_rozamiento,36.7,0,C3
+405,Switch,10,19,53.4,ruido_alto,intermitente,51.7,1,C4
+406,Xbox One,25,9,57.1,caida_fps,turbina_maxima,37.9,1,C4
+407,Xbox One,47,18,27.9,caida_fps,normal,44.9,0,C2
+408,Switch,24,16,87.5,ruido_alto,turbina_maxima,38.5,1,C4
+409,Xbox One,22,28,19.1,apagado_brusco,turbina_maxima,49.5,1,C1
+410,PS5,26,29,47.2,caida_fps,turbina_maxima,49.0,0,C1
+411,Xbox One,50,22,28.2,caida_fps,turbina_maxima,41.8,0,C1
+412,Xbox Series,10,14,68.5,caida_fps,normal,37.8,1,C4
+413,Xbox One,13,11,60.8,mensaje_sobrecalentamiento,turbina_maxima,47.5,1,C4
+414,Xbox Series,42,25,42.4,caida_fps,turbina_maxima,40.5,0,C1
+415,PS5,23,32,23.2,mensaje_sobrecalentamiento,mecanico_rozamiento,43.5,0,C2
+416,PS5,38,21,20.1,ruido_alto,turbina_maxima,38.1,1,C3
+417,PS4,39,34,21.3,caida_fps,intermitente,30.5,0,C3
+418,Xbox Series,6,19,8.3,caida_fps,normal,35.7,0,C5
+419,Xbox One,34,12,35.8,caida_fps,mecanico_rozamiento,49.0,1,C1
+420,Xbox One,54,29,23.4,mensaje_sobrecalentamiento,intermitente,43.9,1,C2
+421,Xbox Series,7,13,3.2,apagado_brusco,mecanico_rozamiento,39.8,1,C5
+422,Switch,38,21,40.3,caida_fps,normal,42.3,1,C1
+423,Switch,9,13,20.4,caida_fps,intermitente,40.6,0,C3
+424,PS4,54,5,25.4,ruido_alto,mecanico_rozamiento,38.5,0,C3
+425,Switch,51,10,30.4,mensaje_sobrecalentamiento,turbina_maxima,43.2,0,C2
+426,PS4,44,12,41.3,apagado_brusco,normal,44.0,0,C1
+427,PS4,44,13,43.6,caida_fps,intermitente,39.6,1,C2
+428,PS4,29,32,41.0,caida_fps,intermitente,38.7,1,C1
+429,Switch,45,39,26.5,caida_fps,turbina_maxima,39.1,0,C2
+430,Xbox Series,28,16,32.3,ruido_alto,turbina_maxima,30.6,1,C3
+431,Xbox One,58,34,31.1,mensaje_sobrecalentamiento,turbina_maxima,47.2,1,C1
+432,Switch,21,4,89.2,ruido_alto,normal,40.2,1,C4
+433,PS4,29,27,32.4,caida_fps,normal,40.3,0,C2
+434,Xbox Series,25,22,21.8,caida_fps,turbina_maxima,36.6,0,C1
+435,PS5,18,26,20.1,caida_fps,mecanico_rozamiento,44.1,0,C2
+436,Switch,6,11,16.9,apagado_brusco,turbina_maxima,42.4,1,C3
+437,PS4,32,50,40.0,caida_fps,turbina_maxima,37.4,1,C2
+438,Xbox Series,2,31,43.2,caida_fps,mecanico_rozamiento,47.6,0,C1
+439,PS4,37,22,25.6,caida_fps,mecanico_rozamiento,43.8,0,C2
+440,Switch,22,26,33.6,caida_fps,intermitente,44.9,1,C5
+441,PS4,10,17,44.1,ruido_alto,mecanico_rozamiento,45.5,0,C1
+442,Xbox One,32,19,15.3,caida_fps,mecanico_rozamiento,40.6,0,C3
+443,Xbox Series,12,15,12.4,apagado_brusco,normal,33.4,1,C5
+444,PS4,43,31,20.7,caida_fps,normal,36.7,0,C2
+445,PS5,29,43,17.1,mensaje_sobrecalentamiento,turbina_maxima,43.9,0,C2
+446,Switch,35,14,15.3,apagado_brusco,turbina_maxima,39.2,0,C5
+447,Xbox Series,19,16,21.6,ruido_alto,mecanico_rozamiento,43.9,0,C1
+448,Xbox One,18,7,9.7,apagado_brusco,normal,40.0,1,C5
+449,PS4,42,0,17.0,caida_fps,normal,36.5,1,C2
+450,Switch,25,36,25.7,mensaje_sobrecalentamiento,mecanico_rozamiento,31.7,1,C2
+451,Switch,16,11,76.8,mensaje_sobrecalentamiento,turbina_maxima,36.3,1,C4
+452,Switch,33,38,30.7,caida_fps,normal,42.8,0,C2
+453,PS5,29,14,23.9,caida_fps,mecanico_rozamiento,35.9,0,C3
+454,Xbox Series,14,28,32.0,caida_fps,normal,34.2,0,C2
+455,Xbox Series,40,33,0.5,apagado_brusco,intermitente,25.4,0,C5
+456,Xbox One,50,41,18.5,caida_fps,turbina_maxima,35.0,1,C2
+457,Xbox One,1,5,54.7,caida_fps,intermitente,40.2,1,C4
+458,Xbox Series,17,36,20.2,mensaje_sobrecalentamiento,normal,37.0,1,C2
+459,Switch,31,10,21.9,caida_fps,turbina_maxima,30.0,0,C3
+460,Xbox One,29,15,65.2,mensaje_sobrecalentamiento,turbina_maxima,44.4,1,C4
+461,Xbox One,52,33,30.1,caida_fps,mecanico_rozamiento,37.9,0,C3
+462,PS4,41,38,28.4,caida_fps,turbina_maxima,44.9,1,C2
+463,PS4,52,25,50.0,caida_fps,normal,41.4,1,C1
+464,PS5,28,14,27.9,mensaje_sobrecalentamiento,intermitente,46.2,1,C2
+465,PS5,57,16,6.5,apagado_brusco,normal,35.2,0,C5
+466,Xbox One,42,31,32.9,caida_fps,mecanico_rozamiento,45.8,0,C1
+467,PS5,60,22,22.2,ruido_alto,turbina_maxima,40.7,1,C3
+468,PS5,20,27,29.9,ruido_alto,normal,45.0,0,C1
+469,Xbox One,2,22,45.1,caida_fps,intermitente,42.1,1,C1
+470,Xbox One,31,16,82.6,mensaje_sobrecalentamiento,mecanico_rozamiento,34.0,1,C4
+471,Xbox Series,44,17,30.0,ruido_alto,turbina_maxima,39.2,0,C1
+472,PS4,21,18,32.5,apagado_brusco,intermitente,38.0,0,C1
+473,Xbox One,8,22,48.2,caida_fps,normal,48.2,1,C1
+474,PS5,25,49,22.3,caida_fps,intermitente,43.0,0,C2
+475,Switch,43,15,70.6,mensaje_sobrecalentamiento,turbina_maxima,41.9,1,C4
+476,Switch,23,25,4.8,apagado_brusco,turbina_maxima,37.9,1,C5
+477,Xbox One,34,22,59.8,caida_fps,intermitente,41.1,0,C1
+478,PS4,15,1,48.7,ruido_alto,turbina_maxima,42.5,1,C4
+479,Switch,37,17,30.0,ruido_alto,mecanico_rozamiento,40.4,0,C1
+480,Xbox One,58,31,54.2,caida_fps,mecanico_rozamiento,44.1,0,C1
+481,Xbox One,42,20,34.5,mensaje_sobrecalentamiento,normal,44.2,0,C1
+482,Xbox One,29,19,37.1,caida_fps,intermitente,37.0,0,C3
+483,PS4,23,10,28.9,ruido_alto,mecanico_rozamiento,32.8,0,C3
+484,Xbox One,19,25,25.4,caida_fps,normal,37.4,0,C2
+485,Switch,3,21,49.5,ruido_alto,turbina_maxima,44.3,0,C1
+486,Xbox Series,6,34,18.2,mensaje_sobrecalentamiento,turbina_maxima,44.7,0,C2
+487,Xbox One,45,29,5.2,caida_fps,intermitente,37.8,1,C3
+488,Xbox One,52,26,27.5,caida_fps,normal,43.5,1,C2
+489,Xbox Series,35,31,31.7,caida_fps,mecanico_rozamiento,46.3,0,C1
+490,PS4,47,16,25.8,mensaje_sobrecalentamiento,mecanico_rozamiento,37.1,0,C3
+491,PS5,13,17,44.7,ruido_alto,normal,47.7,0,C1
+492,PS5,15,9,44.9,caida_fps,turbina_maxima,38.8,1,C4
+493,PS4,43,41,27.0,ruido_alto,normal,38.3,0,C2
+494,Xbox One,27,25,36.2,mensaje_sobrecalentamiento,mecanico_rozamiento,41.1,0,C1
+495,PS4,23,23,31.2,caida_fps,mecanico_rozamiento,45.8,0,C1
+496,PS5,1,27,24.6,ruido_alto,turbina_maxima,36.8,1,C1
+497,Xbox One,36,33,23.7,caida_fps,turbina_maxima,34.0,1,C2
+498,PS4,15,17,22.8,ruido_alto,intermitente,37.6,0,C3
+499,PS4,48,25,3.9,caida_fps,normal,32.6,0,C5
+500,Switch,41,33,27.5,mensaje_sobrecalentamiento,normal,41.1,1,C2
+501,Xbox One,50,30,27.3,caida_fps,turbina_maxima,52.9,1,C1
+502,Xbox One,58,25,25.6,mensaje_sobrecalentamiento,turbina_maxima,34.9,0,C2
+503,Xbox One,39,21,15.9,mensaje_sobrecalentamiento,normal,41.9,1,C2
+504,Switch,36,41,37.3,mensaje_sobrecalentamiento,intermitente,31.8,0,C2
+505,Switch,1,21,29.3,mensaje_sobrecalentamiento,normal,41.7,0,C2
+506,Xbox Series,35,24,25.4,apagado_brusco,normal,41.6,0,C2
+507,Xbox Series,20,12,76.9,caida_fps,turbina_maxima,43.5,1,C4
+508,PS4,34,1,10.0,caida_fps,mecanico_rozamiento,38.8,1,C3
+509,PS4,52,35,22.0,caida_fps,normal,44.9,0,C2
+510,PS5,17,21,53.4,ruido_alto,turbina_maxima,44.9,1,C1
+511,Xbox Series,11,13,42.9,ruido_alto,mecanico_rozamiento,47.6,0,C1
+512,Switch,20,3,21.4,caida_fps,intermitente,41.5,0,C3
+513,Xbox One,43,42,21.2,caida_fps,normal,42.8,0,C2
+514,PS4,66,27,18.6,caida_fps,mecanico_rozamiento,35.1,0,C1
+515,Xbox Series,19,29,28.9,caida_fps,turbina_maxima,35.3,1,C5
+516,PS4,33,16,43.9,caida_fps,turbina_maxima,44.5,0,C1
+517,PS5,25,32,31.5,caida_fps,turbina_maxima,41.4,1,C1
+518,Xbox Series,31,10,41.7,caida_fps,turbina_maxima,44.5,1,C4
+519,PS4,28,21,37.7,caida_fps,turbina_maxima,46.4,0,C1
+520,PS5,61,23,25.2,caida_fps,intermitente,35.0,0,C3
+521,Switch,28,9,21.9,ruido_alto,mecanico_rozamiento,42.8,0,C3
+522,Xbox Series,57,14,0.5,mensaje_sobrecalentamiento,intermitente,28.5,0,C5
+523,Xbox One,28,20,11.6,apagado_brusco,turbina_maxima,27.5,1,C5
+524,Switch,22,20,47.6,ruido_alto,normal,50.1,0,C1
+525,Xbox Series,32,32,36.8,caida_fps,normal,41.8,0,C2
+526,PS5,12,18,29.3,ruido_alto,mecanico_rozamiento,46.0,0,C1
+527,Xbox One,9,20,81.0,ruido_alto,intermitente,37.2,1,C4
+528,Xbox Series,31,28,33.6,mensaje_sobrecalentamiento,turbina_maxima,42.1,0,C4
+529,PS5,46,27,50.6,apagado_brusco,mecanico_rozamiento,42.9,0,C1
+530,Xbox Series,34,18,15.3,apagado_brusco,turbina_maxima,41.0,0,C5
+531,Xbox One,51,29,47.5,mensaje_sobrecalentamiento,mecanico_rozamiento,42.7,1,C1
+532,PS5,1,24,38.7,caida_fps,mecanico_rozamiento,44.8,0,C1
+533,Xbox Series,27,19,16.6,mensaje_sobrecalentamiento,intermitente,37.1,1,C2
+534,PS5,48,3,39.4,caida_fps,mecanico_rozamiento,43.4,0,C1
+535,PS5,7,20,60.0,caida_fps,mecanico_rozamiento,49.4,0,C1
+536,Switch,55,41,28.8,ruido_alto,mecanico_rozamiento,40.8,1,C1
+537,Xbox Series,46,14,85.9,caida_fps,turbina_maxima,44.5,1,C4
+538,PS5,10,9,54.9,mensaje_sobrecalentamiento,intermitente,40.3,1,C4
+539,PS4,32,16,42.1,ruido_alto,mecanico_rozamiento,45.5,0,C1
+540,Xbox Series,29,26,22.6,caida_fps,normal,41.8,1,C2
+541,Xbox One,21,22,3.8,caida_fps,normal,37.8,0,C5
+542,Xbox One,62,19,17.5,ruido_alto,mecanico_rozamiento,33.1,0,C3
+543,Xbox Series,47,28,8.5,caida_fps,turbina_maxima,41.0,0,C5
+544,Switch,44,26,14.9,ruido_alto,intermitente,38.9,0,C5
+545,PS5,16,27,22.1,mensaje_sobrecalentamiento,turbina_maxima,40.3,0,C2
+546,PS5,26,14,9.0,apagado_brusco,normal,44.8,0,C5
+547,PS4,39,24,16.5,caida_fps,turbina_maxima,40.3,0,C3
+548,Xbox One,32,8,32.4,caida_fps,mecanico_rozamiento,41.1,1,C3
+549,PS4,61,17,59.9,caida_fps,normal,48.8,0,C1
+550,Xbox Series,42,23,20.2,caida_fps,mecanico_rozamiento,33.7,1,C3
+551,Switch,12,37,38.0,caida_fps,intermitente,38.9,0,C2
+552,PS5,17,20,22.7,ruido_alto,mecanico_rozamiento,34.2,1,C3
+553,Xbox Series,18,9,77.3,caida_fps,intermitente,42.7,1,C4
+554,Xbox One,30,10,33.7,caida_fps,turbina_maxima,41.6,0,C1
+555,Switch,6,7,38.5,mensaje_sobrecalentamiento,turbina_maxima,34.0,1,C4
+556,PS5,53,45,37.5,caida_fps,turbina_maxima,39.8,0,C2
+557,Xbox One,35,13,11.2,mensaje_sobrecalentamiento,intermitente,28.8,1,C5
+558,Xbox One,52,29,45.1,ruido_alto,turbina_maxima,45.3,1,C1
+559,Xbox One,41,17,48.7,mensaje_sobrecalentamiento,mecanico_rozamiento,41.5,1,C1
+560,Xbox One,30,15,41.1,mensaje_sobrecalentamiento,mecanico_rozamiento,39.7,0,C1
+561,PS4,43,21,37.5,caida_fps,turbina_maxima,38.8,1,C1
+562,PS4,25,24,17.1,caida_fps,mecanico_rozamiento,45.3,0,C1
+563,Xbox One,30,8,8.4,mensaje_sobrecalentamiento,normal,36.6,1,C5
+564,PS5,7,25,30.8,ruido_alto,normal,41.1,1,C1
+565,Xbox One,41,21,65.0,caida_fps,turbina_maxima,49.1,0,C1
+566,Xbox One,10,19,90.9,ruido_alto,turbina_maxima,42.8,1,C4
+567,PS4,22,11,0.5,apagado_brusco,intermitente,34.1,1,C5
+568,Switch,15,18,7.4,ruido_alto,normal,38.9,0,C5
+569,Xbox Series,21,5,35.2,ruido_alto,turbina_maxima,36.9,1,C4
+570,Xbox Series,41,13,40.8,ruido_alto,normal,37.6,1,C1
+571,Switch,35,18,21.4,ruido_alto,turbina_maxima,46.4,0,C1
+572,Xbox Series,12,37,27.5,apagado_brusco,turbina_maxima,40.0,0,C2
+573,PS4,16,2,38.3,mensaje_sobrecalentamiento,intermitente,37.1,1,C4
+574,Xbox Series,4,34,42.4,ruido_alto,normal,44.5,0,C1
+575,Xbox One,47,33,41.1,ruido_alto,turbina_maxima,40.0,0,C2
+576,Xbox One,34,12,75.3,mensaje_sobrecalentamiento,turbina_maxima,43.1,1,C4
+577,Xbox One,31,31,28.7,mensaje_sobrecalentamiento,turbina_maxima,39.1,1,C2
+578,PS4,24,18,4.2,caida_fps,normal,34.2,1,C5
+579,Xbox One,64,47,14.0,caida_fps,intermitente,46.2,1,C2
+580,PS4,54,16,28.6,ruido_alto,turbina_maxima,51.2,0,C1
+581,Xbox One,33,15,57.2,mensaje_sobrecalentamiento,turbina_maxima,48.0,1,C4
+582,PS5,5,21,32.0,ruido_alto,mecanico_rozamiento,35.4,0,C2
+583,Xbox One,45,33,21.4,caida_fps,mecanico_rozamiento,41.4,0,C2
+584,Xbox Series,39,31,54.9,ruido_alto,intermitente,49.1,0,C1
+585,PS5,52,25,47.5,caida_fps,turbina_maxima,39.2,0,C2
+586,Switch,45,22,36.7,caida_fps,turbina_maxima,41.6,0,C1
+587,Switch,1,20,41.3,caida_fps,mecanico_rozamiento,45.9,0,C1
+588,Xbox Series,43,38,16.6,mensaje_sobrecalentamiento,normal,40.8,1,C3
+589,Switch,24,25,37.4,apagado_brusco,mecanico_rozamiento,43.6,0,C1
+590,PS5,17,25,28.0,mensaje_sobrecalentamiento,turbina_maxima,42.4,0,C1
+591,Xbox Series,41,27,29.2,caida_fps,mecanico_rozamiento,46.2,0,C1
+592,Xbox One,34,11,27.4,mensaje_sobrecalentamiento,normal,33.5,1,C4
+593,Xbox Series,5,18,57.8,mensaje_sobrecalentamiento,turbina_maxima,39.0,1,C4
+594,Xbox One,23,24,90.6,caida_fps,turbina_maxima,38.2,1,C4
+595,PS5,10,9,40.7,ruido_alto,normal,47.1,1,C1
+596,PS4,7,18,57.3,caida_fps,turbina_maxima,36.9,0,C4
+597,PS5,29,14,38.5,caida_fps,mecanico_rozamiento,41.6,0,C1
+598,Xbox Series,27,14,71.5,mensaje_sobrecalentamiento,normal,41.0,1,C4
+599,PS4,48,36,44.5,mensaje_sobrecalentamiento,turbina_maxima,38.2,0,C2
+600,Switch,58,13,9.1,mensaje_sobrecalentamiento,intermitente,35.5,0,C2
+601,Switch,44,30,34.2,caida_fps,intermitente,43.7,0,C1
+602,Xbox Series,19,27,38.4,ruido_alto,turbina_maxima,50.3,1,C1
+603,PS4,1,0,51.7,caida_fps,turbina_maxima,42.3,1,C4
+604,PS5,53,22,18.9,mensaje_sobrecalentamiento,normal,34.7,1,C2
+605,Xbox One,57,6,5.9,apagado_brusco,mecanico_rozamiento,35.1,1,C3
+606,Xbox One,3,19,74.0,mensaje_sobrecalentamiento,intermitente,37.1,1,C4
+607,Switch,41,24,45.0,ruido_alto,intermitente,43.3,1,C1
+608,PS4,55,39,34.1,ruido_alto,normal,38.7,0,C2
+609,Xbox Series,38,59,28.1,mensaje_sobrecalentamiento,turbina_maxima,37.1,1,C2
+610,Xbox One,9,25,31.8,mensaje_sobrecalentamiento,normal,44.0,0,C2
+611,Xbox One,16,26,15.0,caida_fps,intermitente,39.1,0,C1
+612,Xbox One,39,33,37.2,ruido_alto,mecanico_rozamiento,44.8,0,C2
+613,Switch,12,21,23.4,ruido_alto,normal,46.9,1,C1
+614,PS5,44,24,37.7,mensaje_sobrecalentamiento,normal,44.7,1,C1
+615,PS4,25,16,8.4,apagado_brusco,normal,30.0,0,C5
+616,Switch,18,33,45.9,ruido_alto,turbina_maxima,36.8,0,C2
+617,PS4,17,32,21.2,caida_fps,turbina_maxima,42.9,0,C2
+618,PS4,22,23,30.1,ruido_alto,mecanico_rozamiento,47.9,1,C1
+619,PS4,24,29,16.8,caida_fps,normal,42.2,0,C2
+620,PS4,38,4,7.0,apagado_brusco,normal,33.8,0,C5
+621,PS5,32,32,21.9,mensaje_sobrecalentamiento,mecanico_rozamiento,43.4,1,C1
+622,PS4,65,22,40.8,ruido_alto,mecanico_rozamiento,40.6,0,C1
+623,Xbox One,38,32,40.2,apagado_brusco,intermitente,50.2,0,C1
+624,PS4,56,16,29.1,ruido_alto,turbina_maxima,38.5,0,C3
+625,PS4,23,14,48.3,caida_fps,intermitente,41.6,1,C4
+626,Switch,39,0,8.9,mensaje_sobrecalentamiento,turbina_maxima,37.2,0,C5
+627,PS4,30,19,28.5,ruido_alto,turbina_maxima,39.4,1,C1
+628,PS4,39,20,15.7,apagado_brusco,intermitente,34.9,1,C5
+629,PS5,45,18,30.1,mensaje_sobrecalentamiento,intermitente,36.1,1,C2
+630,PS4,54,18,16.1,caida_fps,mecanico_rozamiento,43.9,0,C1
+631,Switch,30,19,34.7,caida_fps,normal,44.8,1,C1
+632,Xbox One,35,8,49.9,mensaje_sobrecalentamiento,turbina_maxima,48.4,1,C1
+633,Xbox One,19,8,28.2,ruido_alto,mecanico_rozamiento,47.2,1,C1
+634,Xbox Series,22,21,27.8,mensaje_sobrecalentamiento,mecanico_rozamiento,42.8,0,C3
+635,PS5,22,23,5.8,apagado_brusco,normal,40.0,0,C5
+636,PS4,42,20,24.8,ruido_alto,turbina_maxima,41.6,1,C1
+637,Xbox One,50,21,34.0,ruido_alto,mecanico_rozamiento,45.9,0,C1
+638,Switch,26,33,19.8,caida_fps,turbina_maxima,44.5,0,C2
+639,Xbox Series,33,20,89.8,mensaje_sobrecalentamiento,turbina_maxima,42.0,1,C4
+640,Xbox Series,9,29,31.3,ruido_alto,normal,37.9,0,C2
+641,Xbox One,10,14,37.0,mensaje_sobrecalentamiento,turbina_maxima,47.2,1,C4
+642,Xbox Series,26,3,22.0,ruido_alto,mecanico_rozamiento,34.7,0,C3
+643,PS4,23,8,35.7,ruido_alto,turbina_maxima,33.3,0,C5
+644,Switch,53,26,24.9,ruido_alto,normal,45.7,1,C2
+645,PS4,52,6,21.7,caida_fps,mecanico_rozamiento,37.4,0,C3
+646,PS5,32,27,36.8,caida_fps,mecanico_rozamiento,45.8,1,C3
+647,Switch,19,19,20.9,mensaje_sobrecalentamiento,turbina_maxima,41.2,0,C2
+648,Switch,47,26,11.0,caida_fps,mecanico_rozamiento,36.2,1,C2
+649,PS4,39,31,32.1,mensaje_sobrecalentamiento,normal,38.4,0,C2
+650,Xbox Series,17,10,59.5,caida_fps,turbina_maxima,42.4,0,C4
+651,Xbox One,18,18,4.7,apagado_brusco,turbina_maxima,41.2,0,C5
+652,Switch,12,5,61.1,caida_fps,turbina_maxima,41.6,1,C4
+653,Xbox One,30,33,15.4,ruido_alto,mecanico_rozamiento,43.0,1,C3
+654,PS5,36,32,21.3,caida_fps,mecanico_rozamiento,38.2,0,C2
+655,Xbox One,53,25,10.4,apagado_brusco,intermitente,43.4,1,C5
+656,PS4,15,27,46.3,caida_fps,turbina_maxima,40.2,1,C4
+657,Switch,26,9,31.3,caida_fps,turbina_maxima,41.8,1,C4
+658,PS4,12,38,26.7,mensaje_sobrecalentamiento,intermitente,44.0,1,C2
+659,Switch,50,33,19.2,caida_fps,turbina_maxima,38.9,0,C2
+660,PS4,53,14,7.7,ruido_alto,mecanico_rozamiento,34.9,0,C3
+661,Xbox One,50,28,51.6,ruido_alto,intermitente,36.3,1,C1
+662,PS4,20,31,22.2,caida_fps,normal,48.6,1,C4
+663,PS5,19,12,33.6,caida_fps,turbina_maxima,43.5,0,C1
+664,Xbox Series,5,9,9.6,caida_fps,mecanico_rozamiento,48.1,1,C1
+665,Xbox Series,29,40,23.6,ruido_alto,mecanico_rozamiento,25.9,0,C3
+666,PS5,21,27,22.3,caida_fps,turbina_maxima,40.0,0,C1
+667,Xbox Series,29,34,25.4,ruido_alto,mecanico_rozamiento,43.7,1,C2
+668,Xbox One,42,23,41.7,ruido_alto,turbina_maxima,49.8,0,C1
+669,PS5,15,1,78.2,caida_fps,turbina_maxima,39.7,1,C4
+670,PS5,30,15,48.0,ruido_alto,mecanico_rozamiento,39.3,0,C1
+671,Xbox One,23,1,59.1,ruido_alto,normal,38.1,0,C4
+672,Xbox One,20,17,48.0,mensaje_sobrecalentamiento,turbina_maxima,37.1,1,C1
+673,PS5,21,16,43.9,ruido_alto,turbina_maxima,37.3,0,C1
+674,Xbox Series,30,36,33.4,ruido_alto,turbina_maxima,52.4,0,C1
+675,PS4,12,32,27.2,mensaje_sobrecalentamiento,normal,41.0,0,C2
+676,PS4,53,28,37.5,ruido_alto,mecanico_rozamiento,40.1,1,C1
+677,Xbox Series,52,28,26.7,caida_fps,mecanico_rozamiento,52.4,0,C1
+678,PS4,60,33,19.6,ruido_alto,turbina_maxima,37.7,1,C2
+679,Xbox One,55,27,32.9,mensaje_sobrecalentamiento,normal,36.2,0,C2
+680,PS4,32,33,46.1,caida_fps,normal,45.0,1,C1
+681,Xbox One,65,25,40.9,ruido_alto,turbina_maxima,41.0,1,C1
+682,Xbox Series,43,13,1.1,apagado_brusco,normal,48.5,0,C5
+683,Xbox One,49,3,40.2,ruido_alto,mecanico_rozamiento,33.1,0,C3
+684,PS4,13,33,31.0,mensaje_sobrecalentamiento,mecanico_rozamiento,42.4,0,C1
+685,PS4,25,21,47.5,ruido_alto,normal,45.1,0,C1
+686,Xbox One,40,13,45.2,apagado_brusco,normal,47.5,1,C1
+687,PS5,44,34,19.2,caida_fps,turbina_maxima,48.2,0,C1
+688,PS5,36,11,23.3,caida_fps,mecanico_rozamiento,38.0,1,C3
+689,Switch,20,21,22.3,ruido_alto,turbina_maxima,33.6,0,C1
+690,Switch,20,32,32.2,caida_fps,normal,44.8,0,C2
+691,PS5,24,23,32.0,caida_fps,normal,50.8,1,C1
+692,PS4,50,20,38.6,caida_fps,normal,43.4,0,C2
+693,Xbox One,20,24,55.0,ruido_alto,turbina_maxima,52.0,1,C1
+694,PS4,44,56,32.1,caida_fps,normal,36.8,0,C2
+695,PS5,41,43,29.1,caida_fps,normal,33.7,1,C2
+696,PS4,30,13,11.8,ruido_alto,mecanico_rozamiento,41.1,0,C2
+697,PS5,31,13,15.7,caida_fps,intermitente,36.4,0,C3
+698,PS5,16,32,17.7,mensaje_sobrecalentamiento,normal,45.0,0,C2
+699,PS5,1,37,18.4,ruido_alto,normal,45.8,0,C2
+700,PS4,31,14,41.2,ruido_alto,mecanico_rozamiento,42.6,0,C1
+701,Xbox One,14,19,81.4,ruido_alto,turbina_maxima,39.7,1,C4
+702,Xbox Series,20,30,16.7,ruido_alto,mecanico_rozamiento,34.0,0,C3
+703,PS4,42,18,37.7,ruido_alto,intermitente,44.5,1,C1
+704,PS5,15,27,9.7,mensaje_sobrecalentamiento,turbina_maxima,45.3,0,C2
+705,Xbox One,38,31,30.0,caida_fps,turbina_maxima,33.8,0,C2
+706,Xbox One,34,25,42.6,ruido_alto,turbina_maxima,43.1,1,C1
+707,Xbox One,60,18,17.8,ruido_alto,mecanico_rozamiento,48.0,0,C3
+708,PS4,45,14,15.3,caida_fps,mecanico_rozamiento,38.4,0,C3
+709,Switch,40,15,20.4,caida_fps,turbina_maxima,41.3,1,C3
+710,PS4,57,22,29.0,mensaje_sobrecalentamiento,turbina_maxima,42.0,1,C1
+711,PS4,44,11,10.4,apagado_brusco,intermitente,41.2,0,C5
+712,Switch,46,8,12.3,ruido_alto,turbina_maxima,35.8,0,C3
+713,Xbox One,48,24,57.9,caida_fps,normal,40.7,0,C1
+714,Xbox One,35,21,44.7,mensaje_sobrecalentamiento,normal,33.6,1,C2
+715,Xbox One,29,20,18.8,ruido_alto,intermitente,30.9,1,C3
+716,PS5,31,29,22.8,caida_fps,mecanico_rozamiento,43.9,1,C1
+717,PS4,44,27,8.5,mensaje_sobrecalentamiento,mecanico_rozamiento,48.5,0,C2
+718,Xbox Series,31,20,19.7,apagado_brusco,normal,37.5,1,C5
+719,PS4,41,22,37.3,mensaje_sobrecalentamiento,intermitente,46.5,0,C1
+720,Xbox Series,34,12,93.2,caida_fps,turbina_maxima,38.3,1,C4
+721,PS4,28,4,17.5,ruido_alto,turbina_maxima,32.2,1,C3
+722,Xbox One,27,18,15.6,caida_fps,turbina_maxima,45.0,0,C1
+723,Xbox Series,32,32,24.7,mensaje_sobrecalentamiento,turbina_maxima,34.7,0,C2
+724,Switch,36,14,43.0,caida_fps,turbina_maxima,42.5,1,C4
+725,Xbox One,33,48,20.7,caida_fps,normal,42.8,1,C2
+726,PS5,4,36,24.5,caida_fps,mecanico_rozamiento,41.5,0,C2
+727,Switch,34,35,27.3,apagado_brusco,intermitente,32.8,0,C3
+728,Xbox Series,31,14,10.8,mensaje_sobrecalentamiento,normal,35.2,1,C5
+729,PS5,23,12,36.2,caida_fps,intermitente,36.0,1,C4
+730,PS4,63,25,25.5,mensaje_sobrecalentamiento,normal,41.7,1,C2
+731,Xbox One,43,13,17.9,caida_fps,mecanico_rozamiento,40.9,1,C3
+732,Switch,29,35,27.3,caida_fps,normal,42.8,0,C1
+733,Xbox One,51,32,38.2,caida_fps,normal,42.2,0,C2
+734,PS4,55,26,17.8,mensaje_sobrecalentamiento,turbina_maxima,41.1,0,C3
+735,PS5,12,4,85.9,caida_fps,turbina_maxima,39.3,1,C4
+736,Switch,20,13,44.8,mensaje_sobrecalentamiento,mecanico_rozamiento,47.5,0,C1
+737,Xbox One,3,17,27.0,mensaje_sobrecalentamiento,turbina_maxima,43.3,1,C1
+738,Switch,12,11,14.2,caida_fps,normal,41.1,0,C5
+739,Switch,27,23,35.8,caida_fps,turbina_maxima,48.0,1,C1
+740,Xbox One,14,11,72.0,caida_fps,turbina_maxima,35.5,1,C4
+741,PS4,32,38,30.3,caida_fps,normal,45.6,1,C1
+742,Xbox One,20,14,88.9,caida_fps,turbina_maxima,38.5,1,C4
+743,PS5,35,30,16.3,mensaje_sobrecalentamiento,turbina_maxima,36.8,1,C3
+744,PS4,52,19,18.6,caida_fps,mecanico_rozamiento,31.4,0,C3
+745,Xbox One,48,7,9.6,caida_fps,turbina_maxima,31.3,0,C5
+746,Xbox One,41,27,8.8,caida_fps,mecanico_rozamiento,39.7,0,C2
+747,Xbox Series,29,16,7.1,apagado_brusco,normal,38.6,0,C5
+748,PS5,32,30,0.5,caida_fps,normal,35.0,0,C5
+749,Xbox Series,37,25,43.0,caida_fps,mecanico_rozamiento,40.8,0,C1
+750,Xbox One,42,0,28.4,caida_fps,turbina_maxima,36.1,0,C3
+751,Xbox One,37,15,16.5,mensaje_sobrecalentamiento,mecanico_rozamiento,35.6,0,C3
+752,PS4,49,21,38.6,ruido_alto,turbina_maxima,46.9,1,C1
+753,PS5,17,8,16.6,caida_fps,intermitente,37.4,0,C3
+754,PS5,11,12,62.7,ruido_alto,mecanico_rozamiento,43.1,1,C1
+755,PS5,14,36,50.9,caida_fps,turbina_maxima,41.9,1,C1
+756,Switch,47,36,7.4,caida_fps,normal,36.3,0,C2
+757,PS4,37,16,26.6,caida_fps,intermitente,44.8,1,C1
+758,PS5,50,35,30.3,caida_fps,normal,47.3,0,C2
+759,Xbox Series,23,17,41.3,apagado_brusco,intermitente,42.2,1,C1
+760,PS5,33,13,66.7,mensaje_sobrecalentamiento,turbina_maxima,45.5,0,C4
+761,Xbox One,14,11,92.7,caida_fps,intermitente,45.4,1,C3
+762,Xbox Series,39,27,26.8,ruido_alto,intermitente,43.5,0,C1
+763,PS4,25,12,67.1,caida_fps,turbina_maxima,37.2,1,C4
+764,PS5,19,22,36.1,ruido_alto,turbina_maxima,55.3,0,C1
+765,Xbox Series,17,20,39.9,apagado_brusco,turbina_maxima,49.3,0,C1
+766,PS4,18,22,36.3,ruido_alto,mecanico_rozamiento,33.7,1,C1
+767,Xbox One,27,15,47.2,caida_fps,normal,47.4,1,C1
+768,Xbox Series,44,32,32.6,mensaje_sobrecalentamiento,normal,41.7,0,C1
+769,Xbox One,30,18,46.3,ruido_alto,mecanico_rozamiento,48.4,0,C1
+770,Xbox One,39,20,26.7,caida_fps,turbina_maxima,38.2,0,C3
+771,Xbox One,32,25,31.6,ruido_alto,turbina_maxima,41.7,1,C1
+772,PS4,8,30,39.7,caida_fps,turbina_maxima,47.6,0,C1
+773,PS4,46,0,28.2,caida_fps,intermitente,43.6,1,C4
+774,Xbox One,44,18,16.8,caida_fps,intermitente,51.2,0,C1
+775,PS4,19,28,0.5,caida_fps,mecanico_rozamiento,37.0,1,C5
+776,PS4,23,5,87.7,caida_fps,intermitente,39.4,1,C4
+777,Xbox Series,37,32,17.3,ruido_alto,mecanico_rozamiento,29.8,0,C3
+778,Xbox One,51,13,15.2,ruido_alto,intermitente,42.1,0,C3
+779,Xbox One,30,43,25.7,ruido_alto,intermitente,39.4,1,C2
+780,Switch,61,18,43.6,caida_fps,normal,41.7,0,C1
+781,Xbox Series,30,23,24.4,mensaje_sobrecalentamiento,intermitente,36.7,1,C3
+782,PS4,64,8,6.8,caida_fps,turbina_maxima,35.6,0,C3
+783,PS5,22,32,2.4,ruido_alto,normal,37.3,0,C2
+784,Xbox Series,34,5,93.9,caida_fps,turbina_maxima,38.3,1,C4
+785,Xbox Series,14,15,7.7,caida_fps,normal,31.2,0,C5
+786,Xbox One,29,8,17.0,ruido_alto,intermitente,46.2,0,C1
+787,Switch,3,37,41.2,ruido_alto,turbina_maxima,51.1,1,C1
+788,PS5,66,15,10.4,apagado_brusco,normal,33.2,0,C5
+789,PS4,1,11,63.8,mensaje_sobrecalentamiento,turbina_maxima,39.6,1,C4
+790,Switch,24,6,29.9,ruido_alto,normal,41.9,1,C4
+791,PS5,17,12,52.0,ruido_alto,turbina_maxima,48.0,1,C4
+792,PS4,15,17,23.9,caida_fps,normal,38.2,1,C5
+793,PS5,39,0,40.2,mensaje_sobrecalentamiento,mecanico_rozamiento,38.1,1,C4
+794,Switch,29,39,14.5,caida_fps,mecanico_rozamiento,37.4,0,C2
+795,PS4,35,3,104.6,mensaje_sobrecalentamiento,normal,47.3,1,C5
+796,PS4,46,15,32.7,mensaje_sobrecalentamiento,intermitente,45.5,0,C2
+797,Xbox One,16,11,27.5,caida_fps,normal,42.4,1,C1
+798,PS4,34,44,10.8,caida_fps,intermitente,40.6,1,C2
+799,Switch,17,5,30.2,caida_fps,mecanico_rozamiento,40.3,0,C1
+800,PS4,50,46,17.7,apagado_brusco,normal,39.7,0,C2
+801,PS5,22,40,16.7,mensaje_sobrecalentamiento,mecanico_rozamiento,46.8,1,C1
+802,Switch,41,13,17.1,ruido_alto,mecanico_rozamiento,30.1,0,C3
+803,PS4,28,8,24.0,ruido_alto,turbina_maxima,41.9,1,C1
+804,PS5,18,26,44.3,ruido_alto,mecanico_rozamiento,50.2,0,C1
+805,PS5,1,7,10.9,ruido_alto,intermitente,37.1,0,C3
+806,PS4,45,12,24.5,caida_fps,turbina_maxima,40.4,0,C1
+807,Xbox One,40,30,34.2,caida_fps,turbina_maxima,35.0,0,C2
+808,Switch,3,36,24.3,mensaje_sobrecalentamiento,turbina_maxima,44.3,1,C3
+809,PS5,61,19,8.4,apagado_brusco,turbina_maxima,41.6,0,C5
+810,Switch,17,10,37.8,caida_fps,normal,38.1,1,C1
+811,PS4,40,11,80.5,caida_fps,turbina_maxima,40.3,0,C4
+812,Switch,47,24,19.0,ruido_alto,turbina_maxima,51.8,1,C1
+813,PS4,57,26,15.8,mensaje_sobrecalentamiento,intermitente,39.2,0,C2
+814,PS4,24,27,46.3,ruido_alto,intermitente,42.0,1,C1
+815,Xbox One,32,28,38.5,caida_fps,mecanico_rozamiento,39.9,1,C1
+816,Switch,31,19,42.2,mensaje_sobrecalentamiento,normal,42.8,0,C1
+817,PS5,25,14,23.5,mensaje_sobrecalentamiento,intermitente,36.6,0,C3
+818,Xbox Series,13,29,39.7,apagado_brusco,mecanico_rozamiento,43.4,0,C1
+819,PS4,47,1,10.9,caida_fps,turbina_maxima,41.3,0,C3
+820,Xbox Series,29,15,0.5,apagado_brusco,normal,32.0,0,C5
+821,PS5,27,9,94.0,mensaje_sobrecalentamiento,normal,45.0,1,C4
+822,Xbox One,23,0,77.5,caida_fps,turbina_maxima,36.5,1,C4
+823,PS4,36,40,46.2,caida_fps,mecanico_rozamiento,45.8,1,C1
+824,Xbox Series,52,27,6.2,apagado_brusco,turbina_maxima,42.4,0,C2
+825,Switch,30,10,0.5,apagado_brusco,normal,33.8,0,C5
+826,PS4,23,16,19.8,mensaje_sobrecalentamiento,mecanico_rozamiento,40.5,1,C2
+827,PS5,51,12,12.8,mensaje_sobrecalentamiento,normal,24.4,0,C5
+828,Xbox One,41,16,8.3,apagado_brusco,normal,35.2,0,C5
+829,Xbox One,13,16,0.5,apagado_brusco,intermitente,35.4,0,C5
+830,Switch,12,21,27.7,mensaje_sobrecalentamiento,normal,38.8,0,C1
+831,PS4,22,19,46.0,caida_fps,normal,45.7,0,C1
+832,Switch,4,31,39.2,caida_fps,intermitente,37.7,1,C2
+833,PS5,48,14,47.8,ruido_alto,normal,43.9,1,C1
+834,PS4,8,3,32.5,caida_fps,turbina_maxima,39.8,0,C1
+835,PS5,38,18,65.4,caida_fps,normal,47.0,0,C1
+836,Switch,35,0,12.8,ruido_alto,mecanico_rozamiento,39.4,0,C3
+837,PS5,1,9,34.8,mensaje_sobrecalentamiento,turbina_maxima,46.2,1,C4
+838,Xbox One,36,17,34.0,mensaje_sobrecalentamiento,turbina_maxima,44.7,1,C4
+839,Switch,18,21,30.5,caida_fps,normal,44.7,1,C1
+840,Xbox Series,5,15,23.9,caida_fps,normal,39.2,0,C2
+841,PS5,42,13,11.3,ruido_alto,intermitente,42.3,0,C3
+842,Switch,16,14,50.0,apagado_brusco,mecanico_rozamiento,36.0,0,C1
+843,Switch,51,16,23.8,caida_fps,intermitente,31.8,1,C3
+844,Switch,26,13,5.9,apagado_brusco,normal,33.2,1,C5
+845,Xbox Series,16,41,20.1,mensaje_sobrecalentamiento,normal,38.2,1,C2
+846,PS5,18,19,28.3,apagado_brusco,intermitente,44.6,0,C2
+847,PS4,28,21,32.6,caida_fps,normal,40.7,1,C2
+848,Xbox Series,18,19,27.2,caida_fps,normal,43.5,0,C1
+849,Xbox One,32,24,23.3,ruido_alto,turbina_maxima,36.7,0,C3
+850,Xbox Series,33,26,30.3,mensaje_sobrecalentamiento,normal,33.3,0,C2
+851,PS4,44,30,27.8,mensaje_sobrecalentamiento,normal,31.1,1,C2
+852,PS4,46,25,26.0,caida_fps,intermitente,44.5,1,C1
+853,PS5,34,37,22.7,mensaje_sobrecalentamiento,intermitente,35.1,0,C2
+854,PS5,32,36,44.2,caida_fps,turbina_maxima,51.2,1,C1
+855,Xbox Series,36,11,106.1,ruido_alto,turbina_maxima,44.1,0,C4
+856,PS5,39,51,28.1,caida_fps,turbina_maxima,38.2,0,C2
+857,PS4,9,22,11.6,mensaje_sobrecalentamiento,turbina_maxima,47.0,1,C1
+858,PS4,11,0,0.5,mensaje_sobrecalentamiento,turbina_maxima,38.6,0,C4
+859,Xbox Series,26,30,40.7,mensaje_sobrecalentamiento,mecanico_rozamiento,45.3,0,C1
+860,PS4,42,27,19.5,caida_fps,mecanico_rozamiento,40.4,0,C3
+861,Xbox Series,26,24,28.5,ruido_alto,mecanico_rozamiento,32.5,0,C3
+862,Switch,25,26,9.1,mensaje_sobrecalentamiento,mecanico_rozamiento,36.7,1,C2
+863,Xbox Series,34,23,15.4,caida_fps,mecanico_rozamiento,50.9,1,C2
+864,PS5,36,26,37.2,ruido_alto,mecanico_rozamiento,46.1,1,C1
+865,Xbox Series,33,39,32.6,mensaje_sobrecalentamiento,turbina_maxima,32.8,0,C2
+866,Xbox Series,1,21,19.9,caida_fps,normal,46.7,0,C1
+867,Xbox One,64,24,3.6,apagado_brusco,mecanico_rozamiento,34.9,0,C5
+868,Xbox One,20,29,37.0,caida_fps,mecanico_rozamiento,35.9,1,C1
+869,PS4,1,21,32.6,caida_fps,mecanico_rozamiento,52.7,0,C1
+870,Xbox Series,27,10,48.6,caida_fps,normal,41.0,0,C1
+871,Switch,50,29,21.5,mensaje_sobrecalentamiento,mecanico_rozamiento,42.2,0,C2
+872,PS5,28,35,16.8,mensaje_sobrecalentamiento,mecanico_rozamiento,45.6,1,C5
+873,Xbox Series,36,42,19.5,mensaje_sobrecalentamiento,mecanico_rozamiento,40.5,1,C2
+874,PS5,36,30,24.9,mensaje_sobrecalentamiento,mecanico_rozamiento,40.5,0,C2
+875,PS4,39,28,25.8,mensaje_sobrecalentamiento,turbina_maxima,43.1,0,C1
+876,Xbox One,38,33,38.5,ruido_alto,mecanico_rozamiento,41.5,0,C1
+877,Switch,39,32,20.2,caida_fps,turbina_maxima,35.7,1,C2
+878,PS5,5,23,39.5,caida_fps,turbina_maxima,36.5,0,C3
+879,Xbox One,22,27,20.9,mensaje_sobrecalentamiento,turbina_maxima,41.8,0,C1
+880,Switch,15,15,0.5,apagado_brusco,normal,35.0,1,C5
+881,Xbox One,59,39,18.9,caida_fps,mecanico_rozamiento,47.1,1,C2
+882,PS5,13,8,33.0,ruido_alto,mecanico_rozamiento,39.4,0,C3
+883,PS4,36,24,35.3,mensaje_sobrecalentamiento,intermitente,40.5,0,C2
+884,PS5,34,25,51.0,mensaje_sobrecalentamiento,intermitente,40.4,0,C1
+885,PS5,47,29,27.6,ruido_alto,normal,39.3,0,C2
+886,PS4,60,40,25.7,caida_fps,normal,40.6,1,C2
+887,Switch,17,18,75.5,caida_fps,normal,44.7,1,C4
+888,Xbox Series,46,17,10.2,apagado_brusco,normal,32.9,0,C5
+889,PS4,50,20,27.3,caida_fps,intermitente,39.5,1,C2
+890,PS4,20,23,39.4,ruido_alto,turbina_maxima,43.8,1,C1
+891,Xbox One,77,20,34.0,mensaje_sobrecalentamiento,mecanico_rozamiento,36.7,0,C3
+892,PS4,2,41,35.4,caida_fps,turbina_maxima,42.3,0,C1
+893,PS4,32,14,17.9,apagado_brusco,normal,45.8,1,C5
+894,PS4,18,9,28.9,caida_fps,normal,53.7,0,C1
+895,Xbox Series,30,29,43.0,caida_fps,mecanico_rozamiento,37.4,0,C2
+896,PS4,14,32,38.2,mensaje_sobrecalentamiento,normal,38.8,0,C2
+897,PS4,30,22,9.1,apagado_brusco,turbina_maxima,26.2,0,C5
+898,PS5,35,37,22.4,caida_fps,turbina_maxima,42.6,0,C5
+899,Xbox Series,4,13,56.5,mensaje_sobrecalentamiento,turbina_maxima,42.9,1,C4
+900,PS4,48,21,53.5,ruido_alto,intermitente,46.4,1,C1
+901,Switch,42,26,32.2,caida_fps,normal,39.4,1,C2
+902,PS5,26,14,26.3,apagado_brusco,turbina_maxima,46.9,0,C1
+903,PS5,17,1,63.0,ruido_alto,normal,39.6,1,C4
+904,Xbox Series,36,16,23.6,mensaje_sobrecalentamiento,turbina_maxima,34.5,0,C1
+905,PS4,24,4,29.6,caida_fps,mecanico_rozamiento,32.8,0,C3
+906,Xbox Series,21,13,54.0,caida_fps,turbina_maxima,42.1,0,C1
+907,PS5,41,10,8.3,apagado_brusco,normal,40.0,0,C5
+908,PS5,30,44,22.0,caida_fps,mecanico_rozamiento,44.7,0,C2
+909,Xbox One,68,23,41.3,mensaje_sobrecalentamiento,intermitente,42.1,0,C1
+910,Xbox Series,32,28,21.8,mensaje_sobrecalentamiento,turbina_maxima,52.5,1,C1
+911,Xbox Series,32,25,13.5,apagado_brusco,normal,41.5,0,C5
+912,Xbox Series,27,33,18.8,mensaje_sobrecalentamiento,mecanico_rozamiento,36.4,1,C2
+913,PS5,11,14,52.2,ruido_alto,normal,39.7,1,C4
+914,PS4,54,22,20.4,mensaje_sobrecalentamiento,mecanico_rozamiento,37.6,1,C3
+915,Switch,35,28,19.8,caida_fps,intermitente,39.5,1,C3
+916,PS5,41,23,18.0,ruido_alto,mecanico_rozamiento,40.5,0,C3
+917,PS4,43,8,0.5,apagado_brusco,intermitente,26.2,0,C4
+918,Switch,22,15,33.7,mensaje_sobrecalentamiento,normal,36.8,0,C4
+919,Switch,17,19,37.6,caida_fps,turbina_maxima,48.8,0,C1
+920,Switch,37,10,35.8,ruido_alto,turbina_maxima,35.4,1,C3
+921,PS4,42,23,21.6,caida_fps,mecanico_rozamiento,46.7,0,C1
+922,Xbox One,20,29,10.2,caida_fps,turbina_maxima,42.1,1,C2
+923,PS4,62,25,29.7,apagado_brusco,normal,41.5,0,C2
+924,PS4,47,22,12.7,caida_fps,mecanico_rozamiento,44.5,0,C3
+925,PS5,56,25,24.8,apagado_brusco,mecanico_rozamiento,36.1,0,C3
+926,Xbox One,32,18,35.9,ruido_alto,mecanico_rozamiento,50.7,0,C1
+927,Xbox Series,32,14,17.8,ruido_alto,turbina_maxima,39.6,0,C3
+928,PS5,60,20,30.0,ruido_alto,intermitente,43.2,0,C1
+929,Switch,25,22,21.9,caida_fps,normal,39.6,0,C2
+930,PS5,20,26,48.9,caida_fps,turbina_maxima,41.7,0,C1
+931,Xbox One,44,7,13.7,apagado_brusco,normal,39.7,1,C5
+932,Switch,33,18,16.5,caida_fps,mecanico_rozamiento,35.9,1,C2
+933,PS4,65,30,34.6,caida_fps,intermitente,41.6,0,C1
+934,Xbox One,10,14,35.3,ruido_alto,mecanico_rozamiento,45.4,0,C1
+935,Xbox Series,25,16,36.4,mensaje_sobrecalentamiento,intermitente,41.8,1,C1
+936,Switch,33,28,27.7,ruido_alto,intermitente,41.2,1,C1
+937,PS4,59,23,19.9,caida_fps,mecanico_rozamiento,44.0,1,C1
+938,PS4,34,26,39.8,caida_fps,turbina_maxima,31.5,1,C2
+939,PS5,27,16,8.9,apagado_brusco,normal,37.4,1,C5
+940,Xbox One,59,22,33.6,ruido_alto,turbina_maxima,38.5,0,C1
+941,PS4,38,24,17.6,apagado_brusco,normal,38.1,0,C5
+942,PS4,14,8,25.6,ruido_alto,mecanico_rozamiento,35.9,0,C3
+943,PS4,62,32,12.5,caida_fps,intermitente,40.3,0,C2
+944,Xbox Series,14,23,32.7,caida_fps,turbina_maxima,43.1,1,C2
+945,PS4,26,20,43.6,ruido_alto,mecanico_rozamiento,45.4,0,C1
+946,PS4,57,31,31.2,mensaje_sobrecalentamiento,mecanico_rozamiento,42.0,1,C2
+947,Xbox Series,56,22,15.7,ruido_alto,intermitente,32.3,0,C3
+948,PS5,23,18,12.0,mensaje_sobrecalentamiento,normal,32.4,1,C5
+949,PS4,45,23,22.2,ruido_alto,mecanico_rozamiento,32.6,0,C3
+950,PS4,47,14,40.7,ruido_alto,normal,49.2,1,C1
+951,PS5,8,7,25.7,caida_fps,mecanico_rozamiento,39.3,1,C4
+952,PS5,14,1,12.1,apagado_brusco,normal,36.3,0,C5
+953,Xbox Series,34,18,10.6,ruido_alto,mecanico_rozamiento,39.2,0,C1
+954,Xbox One,24,17,92.0,mensaje_sobrecalentamiento,turbina_maxima,43.4,1,C4
+955,Xbox One,54,15,17.5,caida_fps,mecanico_rozamiento,36.6,1,C3
+956,Switch,62,19,23.1,caida_fps,mecanico_rozamiento,36.3,0,C3
+957,Switch,35,23,18.4,caida_fps,mecanico_rozamiento,36.5,0,C3
+958,PS4,49,19,0.5,apagado_brusco,turbina_maxima,43.8,1,C5
+959,PS4,44,18,21.8,mensaje_sobrecalentamiento,intermitente,34.4,0,C3
+960,PS4,37,15,24.6,mensaje_sobrecalentamiento,intermitente,41.3,1,C2
+961,PS4,46,16,7.9,mensaje_sobrecalentamiento,turbina_maxima,37.3,1,C5
+962,Switch,1,22,38.0,caida_fps,intermitente,40.1,1,C1
+963,Xbox One,22,12,44.2,ruido_alto,turbina_maxima,40.9,0,C1
+964,Switch,29,14,36.2,caida_fps,turbina_maxima,48.1,1,C1
+965,PS5,61,14,23.0,mensaje_sobrecalentamiento,mecanico_rozamiento,38.1,0,C3
+966,PS5,16,14,39.8,caida_fps,normal,41.5,0,C3
+967,PS4,27,9,49.4,ruido_alto,normal,41.1,1,C4
+968,Xbox One,35,1,18.3,ruido_alto,intermitente,32.6,0,C3
+969,Xbox Series,45,7,55.2,mensaje_sobrecalentamiento,turbina_maxima,36.7,1,C4
+970,PS4,57,0,36.4,caida_fps,turbina_maxima,44.0,1,C1
+971,PS5,29,23,29.2,mensaje_sobrecalentamiento,mecanico_rozamiento,42.2,1,C1
+972,Xbox One,53,23,29.7,ruido_alto,turbina_maxima,38.2,0,C3
+973,PS4,36,31,42.1,caida_fps,normal,47.0,1,C1
+974,Xbox One,56,12,5.9,apagado_brusco,normal,36.0,0,C5
+975,Xbox One,51,15,38.1,caida_fps,mecanico_rozamiento,35.8,0,C2
+976,Xbox One,55,10,18.5,caida_fps,intermitente,29.4,1,C3
+977,Xbox Series,27,19,2.4,caida_fps,normal,43.5,0,C5
+978,PS4,50,9,20.2,ruido_alto,mecanico_rozamiento,44.9,0,C3
+979,Xbox One,23,9,14.9,apagado_brusco,mecanico_rozamiento,32.9,0,C3
+980,PS5,8,9,103.1,mensaje_sobrecalentamiento,turbina_maxima,35.7,1,C4
+981,PS4,47,36,26.1,ruido_alto,turbina_maxima,45.0,0,C1
+982,PS4,1,0,2.3,apagado_brusco,normal,38.9,0,C5
+983,Xbox Series,2,21,92.0,caida_fps,turbina_maxima,32.2,1,C4
+984,Xbox One,53,13,28.7,caida_fps,normal,49.3,0,C1
+985,Xbox Series,33,22,10.3,caida_fps,turbina_maxima,38.0,0,C3
+986,Xbox One,50,35,33.1,ruido_alto,normal,40.3,0,C2
+987,Xbox One,23,20,79.3,caida_fps,turbina_maxima,43.1,1,C4
+988,PS5,24,0,85.4,caida_fps,turbina_maxima,42.3,1,C4
+989,Xbox One,35,27,43.3,mensaje_sobrecalentamiento,intermitente,39.9,1,C2
+990,Xbox One,51,16,24.6,ruido_alto,turbina_maxima,36.9,0,C3
+991,Switch,33,29,35.6,mensaje_sobrecalentamiento,mecanico_rozamiento,42.9,1,C1
+992,Xbox One,33,26,35.4,ruido_alto,normal,43.5,1,C1
+993,PS5,30,19,30.2,apagado_brusco,turbina_maxima,38.9,1,C3
+994,PS5,22,30,43.8,ruido_alto,normal,45.3,1,C1
+995,Xbox One,31,13,68.5,mensaje_sobrecalentamiento,turbina_maxima,45.1,1,C4
+996,Xbox Series,2,21,21.1,caida_fps,turbina_maxima,46.5,0,C1
+997,PS5,23,19,13.6,caida_fps,normal,36.3,0,C3
+998,Xbox One,32,23,22.2,caida_fps,mecanico_rozamiento,47.4,0,C1
+999,PS4,15,8,44.6,ruido_alto,mecanico_rozamiento,48.4,0,C1
+1000,PS5,29,14,32.8,caida_fps,intermitente,40.8,0,C3
+1001,Switch,16,16,24.6,apagado_brusco,turbina_maxima,38.7,0,C1
+1002,Xbox One,60,32,52.7,ruido_alto,turbina_maxima,45.1,0,C1
+1003,Xbox Series,23,8,15.0,ruido_alto,mecanico_rozamiento,32.8,0,C3
+1004,Switch,45,27,52.0,mensaje_sobrecalentamiento,normal,42.0,1,C1
+1005,PS5,19,4,3.6,apagado_brusco,turbina_maxima,34.8,1,C5
+1006,PS4,48,16,28.3,mensaje_sobrecalentamiento,normal,42.2,0,C2
+1007,Xbox One,49,22,11.0,apagado_brusco,intermitente,35.1,1,C5
+1008,Switch,31,36,51.3,ruido_alto,turbina_maxima,41.4,0,C1
+1009,Switch,43,23,27.1,mensaje_sobrecalentamiento,normal,43.6,0,C2
+1010,Switch,42,23,20.8,ruido_alto,turbina_maxima,35.9,0,C3
+1011,PS5,26,33,14.5,mensaje_sobrecalentamiento,turbina_maxima,40.2,1,C2
+1012,PS5,48,2,7.9,caida_fps,intermitente,33.8,0,C5
+1013,PS4,36,27,25.0,caida_fps,intermitente,38.0,0,C2
+1014,Xbox One,5,18,65.7,caida_fps,turbina_maxima,35.4,1,C4
+1015,PS5,44,19,19.3,ruido_alto,mecanico_rozamiento,42.1,0,C2
+1016,PS4,44,28,22.8,ruido_alto,normal,39.4,0,C1
+1017,PS5,6,22,31.0,caida_fps,turbina_maxima,40.9,0,C1
+1018,Switch,12,3,51.7,apagado_brusco,mecanico_rozamiento,35.0,1,C1
+1019,PS5,41,12,19.8,apagado_brusco,turbina_maxima,39.1,1,C5
+1020,Xbox One,64,23,13.0,ruido_alto,mecanico_rozamiento,39.3,0,C3
+1021,PS4,46,25,22.3,ruido_alto,normal,34.7,0,C3
+1022,Switch,18,11,57.7,mensaje_sobrecalentamiento,normal,41.9,1,C4
+1023,Xbox One,69,8,3.8,apagado_brusco,mecanico_rozamiento,38.7,0,C5
+1024,Xbox One,33,11,20.8,caida_fps,turbina_maxima,34.6,0,C3
+1025,Xbox One,25,21,20.1,mensaje_sobrecalentamiento,mecanico_rozamiento,41.4,1,C2
+1026,PS4,16,24,13.9,caida_fps,intermitente,40.1,0,C3
+1027,Xbox One,46,19,27.6,ruido_alto,mecanico_rozamiento,40.2,1,C1
+1028,Xbox One,35,22,95.0,caida_fps,turbina_maxima,39.4,1,C4
+1029,PS5,19,32,11.0,ruido_alto,mecanico_rozamiento,37.8,0,C3
+1030,PS4,29,19,39.1,caida_fps,normal,50.1,1,C4
+1031,PS4,57,11,5.3,mensaje_sobrecalentamiento,normal,29.2,1,C2
+1032,Xbox One,47,35,12.9,mensaje_sobrecalentamiento,turbina_maxima,41.2,1,C2
+1033,PS5,27,44,27.9,caida_fps,intermitente,37.5,0,C2
+1034,Xbox Series,25,20,54.9,caida_fps,normal,45.2,1,C1
+1035,Xbox Series,10,28,49.1,caida_fps,mecanico_rozamiento,49.5,0,C1
+1036,Xbox One,20,15,68.0,mensaje_sobrecalentamiento,normal,42.1,1,C4
+1037,PS4,46,26,55.8,mensaje_sobrecalentamiento,turbina_maxima,41.7,1,C4
+1038,PS4,29,10,66.8,caida_fps,turbina_maxima,43.5,1,C4
+1039,PS5,3,32,45.4,caida_fps,normal,47.2,1,C1
+1040,PS5,61,9,8.8,caida_fps,mecanico_rozamiento,37.4,1,C5
+1041,Xbox Series,22,4,55.0,caida_fps,turbina_maxima,42.4,1,C4
+1042,Switch,31,24,26.1,mensaje_sobrecalentamiento,mecanico_rozamiento,39.3,0,C3
+1043,Switch,43,10,3.7,apagado_brusco,normal,36.3,0,C5
+1044,PS4,63,21,43.0,mensaje_sobrecalentamiento,mecanico_rozamiento,38.3,0,C2
+1045,PS5,1,26,44.9,ruido_alto,mecanico_rozamiento,51.8,0,C1
+1046,PS4,57,18,13.3,ruido_alto,mecanico_rozamiento,37.6,0,C2
+1047,Xbox Series,8,15,15.2,caida_fps,mecanico_rozamiento,37.9,0,C3
+1048,Xbox One,38,21,25.1,caida_fps,mecanico_rozamiento,46.1,0,C1
+1049,Xbox Series,25,22,41.6,ruido_alto,mecanico_rozamiento,39.3,0,C1
+1050,Switch,22,32,40.0,caida_fps,normal,36.1,1,C4
+1051,Switch,55,13,27.3,ruido_alto,turbina_maxima,43.2,0,C1
+1052,Switch,29,3,0.5,mensaje_sobrecalentamiento,intermitente,28.5,0,C5
+1053,Xbox One,26,6,66.3,caida_fps,intermitente,32.9,1,C4
+1054,Xbox One,64,41,14.5,caida_fps,intermitente,42.4,0,C2
+1055,PS4,20,12,16.8,apagado_brusco,normal,30.8,0,C5
+1056,PS5,31,52,19.8,mensaje_sobrecalentamiento,normal,41.4,0,C2
+1057,Xbox One,13,7,42.0,caida_fps,turbina_maxima,38.5,1,C5
+1058,PS4,33,26,20.5,ruido_alto,turbina_maxima,40.3,1,C2
+1059,Xbox Series,55,14,0.8,apagado_brusco,normal,41.6,0,C5
+1060,PS4,46,16,25.2,mensaje_sobrecalentamiento,mecanico_rozamiento,38.4,0,C3
+1061,PS4,22,18,16.8,ruido_alto,mecanico_rozamiento,36.7,0,C1
+1062,Xbox One,33,9,44.3,mensaje_sobrecalentamiento,turbina_maxima,45.1,1,C4
+1063,PS4,18,2,2.7,caida_fps,intermitente,35.6,0,C5
+1064,PS5,29,32,26.0,mensaje_sobrecalentamiento,intermitente,39.1,0,C2
+1065,Xbox Series,46,11,4.9,ruido_alto,normal,35.4,0,C3
+1066,PS4,20,27,27.7,ruido_alto,mecanico_rozamiento,31.8,0,C3
+1067,Xbox One,34,6,69.2,ruido_alto,normal,44.0,1,C4
+1068,Xbox Series,49,13,19.3,ruido_alto,mecanico_rozamiento,45.9,0,C3
+1069,Xbox One,65,28,47.0,caida_fps,mecanico_rozamiento,50.4,0,C1
+1070,Xbox One,39,14,40.9,ruido_alto,turbina_maxima,41.9,0,C1
+1071,Xbox One,58,7,39.2,apagado_brusco,intermitente,43.1,0,C3
+1072,PS5,38,23,18.0,caida_fps,mecanico_rozamiento,38.8,0,C3
+1073,PS4,67,30,36.2,caida_fps,normal,29.8,0,C2
+1074,Xbox Series,30,48,0.5,ruido_alto,mecanico_rozamiento,41.2,0,C2
+1075,Xbox Series,21,16,23.9,ruido_alto,turbina_maxima,44.1,0,C1
+1076,PS4,23,10,16.2,ruido_alto,turbina_maxima,39.2,1,C1
+1077,PS4,45,27,60.4,caida_fps,mecanico_rozamiento,50.7,0,C1
+1078,PS4,2,0,70.8,caida_fps,turbina_maxima,42.0,1,C4
+1079,Xbox One,38,19,61.3,caida_fps,normal,38.8,0,C1
+1080,Xbox Series,26,18,34.3,caida_fps,mecanico_rozamiento,43.9,0,C1
+1081,Xbox One,17,25,31.0,caida_fps,mecanico_rozamiento,50.7,0,C2
+1082,PS4,35,25,23.1,mensaje_sobrecalentamiento,intermitente,39.7,0,C2
+1083,Xbox One,30,2,60.2,caida_fps,normal,42.8,1,C4
+1084,PS4,41,28,37.3,mensaje_sobrecalentamiento,mecanico_rozamiento,39.8,0,C2
+1085,PS4,46,17,74.4,caida_fps,mecanico_rozamiento,43.2,0,C1
+1086,Xbox One,8,26,56.2,ruido_alto,intermitente,42.9,0,C5
+1087,PS4,48,13,21.2,ruido_alto,mecanico_rozamiento,38.3,1,C3
+1088,Xbox Series,13,36,27.8,ruido_alto,intermitente,34.5,1,C2
+1089,PS4,35,17,48.9,mensaje_sobrecalentamiento,mecanico_rozamiento,45.5,0,C2
+1090,PS4,39,11,34.8,mensaje_sobrecalentamiento,mecanico_rozamiento,36.9,1,C1
+1091,PS4,46,12,12.8,ruido_alto,intermitente,36.0,0,C3
+1092,PS4,50,15,47.7,caida_fps,turbina_maxima,46.0,1,C1
+1093,PS4,45,28,24.3,caida_fps,mecanico_rozamiento,45.2,0,C1
+1094,PS4,22,51,17.7,ruido_alto,normal,37.5,0,C2
+1095,PS5,31,34,18.8,caida_fps,normal,32.9,1,C2
+1096,Xbox One,44,30,0.5,caida_fps,intermitente,36.9,0,C2
+1097,Xbox One,35,22,32.9,ruido_alto,intermitente,40.1,1,C1
+1098,PS5,34,24,28.1,ruido_alto,mecanico_rozamiento,46.7,0,C1
+1099,Xbox One,60,26,33.0,mensaje_sobrecalentamiento,mecanico_rozamiento,43.8,0,C1
+1100,PS5,7,17,32.9,ruido_alto,mecanico_rozamiento,46.8,1,C1
+1101,Switch,24,17,19.4,apagado_brusco,normal,47.9,1,C1
+1102,Switch,44,26,12.0,caida_fps,mecanico_rozamiento,38.8,0,C3
+1103,PS4,42,54,15.6,mensaje_sobrecalentamiento,mecanico_rozamiento,39.9,0,C2
+1104,Xbox Series,44,16,11.4,apagado_brusco,mecanico_rozamiento,40.9,1,C5
+1105,Xbox One,46,26,21.1,caida_fps,normal,41.3,0,C2
+1106,Switch,52,13,1.5,caida_fps,normal,23.9,0,C5
+1107,Xbox One,24,25,42.3,caida_fps,mecanico_rozamiento,47.1,1,C1
+1108,Xbox Series,33,26,20.0,mensaje_sobrecalentamiento,mecanico_rozamiento,42.3,1,C1
+1109,PS4,29,19,3.6,caida_fps,turbina_maxima,47.4,0,C5
+1110,PS4,46,28,59.4,ruido_alto,mecanico_rozamiento,41.8,0,C1
+1111,Xbox Series,36,39,34.0,caida_fps,mecanico_rozamiento,49.5,1,C1
+1112,Xbox Series,11,21,18.0,ruido_alto,normal,42.2,1,C3
+1113,Switch,31,17,10.8,ruido_alto,mecanico_rozamiento,35.4,0,C3
+1114,Xbox One,45,27,20.4,ruido_alto,intermitente,38.4,0,C1
+1115,PS4,25,36,15.7,mensaje_sobrecalentamiento,intermitente,40.5,1,C2
+1116,Xbox Series,39,44,30.2,caida_fps,turbina_maxima,47.4,1,C2
+1117,PS5,18,15,69.6,caida_fps,turbina_maxima,41.0,1,C4
+1118,Xbox One,54,4,21.7,mensaje_sobrecalentamiento,mecanico_rozamiento,34.4,0,C3
+1119,Xbox One,19,32,24.9,mensaje_sobrecalentamiento,mecanico_rozamiento,47.8,0,C1
+1120,Switch,17,0,30.6,mensaje_sobrecalentamiento,normal,38.3,1,C4
+1121,Switch,23,25,24.4,ruido_alto,normal,30.6,0,C3
+1122,PS4,39,22,43.2,caida_fps,mecanico_rozamiento,40.1,1,C1
+1123,Xbox Series,27,10,0.5,apagado_brusco,normal,31.0,0,C5
+1124,Xbox Series,26,40,24.2,caida_fps,normal,43.5,0,C2
+1125,Xbox One,28,0,11.3,mensaje_sobrecalentamiento,turbina_maxima,31.0,1,C5
+1126,Xbox One,48,17,28.0,ruido_alto,normal,39.4,1,C2
+1127,PS4,58,9,17.0,ruido_alto,normal,44.7,1,C2
+1128,PS4,43,40,5.0,ruido_alto,normal,44.6,0,C3
+1129,Xbox Series,39,7,23.9,ruido_alto,turbina_maxima,43.9,1,C3
+1130,PS5,38,26,21.4,caida_fps,turbina_maxima,32.2,0,C3
+1131,Xbox Series,38,11,62.7,caida_fps,turbina_maxima,39.2,1,C4
+1132,Xbox Series,25,15,72.9,caida_fps,turbina_maxima,36.7,1,C4
+1133,PS5,30,5,19.6,caida_fps,turbina_maxima,37.5,1,C4
+1134,PS4,51,33,48.3,ruido_alto,mecanico_rozamiento,48.8,0,C1
+1135,Xbox One,26,3,59.2,caida_fps,intermitente,42.5,1,C1
+1136,Xbox One,57,12,23.5,mensaje_sobrecalentamiento,mecanico_rozamiento,34.5,0,C3
+1137,PS4,37,33,25.3,apagado_brusco,normal,50.5,0,C2
+1138,Xbox Series,31,0,58.2,mensaje_sobrecalentamiento,intermitente,45.3,1,C4
+1139,Switch,1,12,44.8,ruido_alto,mecanico_rozamiento,44.3,1,C1
+1140,PS4,56,23,27.2,caida_fps,normal,43.1,1,C1
+1141,PS5,20,25,26.8,ruido_alto,normal,41.4,1,C2
+1142,Xbox Series,9,20,45.9,caida_fps,mecanico_rozamiento,49.2,1,C1
+1143,Xbox One,11,33,19.8,ruido_alto,mecanico_rozamiento,40.5,1,C3
+1144,Switch,29,22,31.0,mensaje_sobrecalentamiento,normal,38.2,0,C2
+1145,PS4,26,38,37.5,caida_fps,mecanico_rozamiento,48.8,1,C2
+1146,Xbox Series,46,34,30.0,caida_fps,mecanico_rozamiento,46.8,1,C2
+1147,PS4,45,24,2.6,caida_fps,turbina_maxima,34.9,0,C5
+1148,Xbox One,22,9,113.0,mensaje_sobrecalentamiento,normal,41.3,1,C4
+1149,Xbox Series,33,29,26.6,caida_fps,normal,40.2,1,C1
+1150,Xbox Series,20,32,27.6,caida_fps,normal,44.8,0,C2
+1151,Switch,13,24,51.7,caida_fps,mecanico_rozamiento,41.1,0,C2
+1152,PS4,27,18,45.9,caida_fps,mecanico_rozamiento,45.5,0,C1
+1153,Switch,18,18,23.0,apagado_brusco,mecanico_rozamiento,33.0,0,C3
+1154,Xbox Series,54,24,30.8,caida_fps,mecanico_rozamiento,43.7,0,C1
+1155,PS5,17,23,36.3,mensaje_sobrecalentamiento,mecanico_rozamiento,38.0,0,C3
+1156,PS4,33,19,74.6,caida_fps,normal,42.3,1,C4
+1157,PS4,33,9,56.8,caida_fps,turbina_maxima,39.6,1,C4
+1158,PS5,7,37,24.2,mensaje_sobrecalentamiento,normal,41.7,0,C2
+1159,Xbox One,35,20,13.8,ruido_alto,turbina_maxima,40.0,0,C3
+1160,PS4,55,18,15.2,ruido_alto,mecanico_rozamiento,34.4,0,C3
+1161,PS4,35,36,19.6,mensaje_sobrecalentamiento,mecanico_rozamiento,43.5,1,C2
+1162,Xbox One,19,20,35.8,mensaje_sobrecalentamiento,normal,37.0,1,C2
+1163,Switch,15,15,24.5,caida_fps,turbina_maxima,41.3,1,C1
+1164,PS4,56,24,49.5,ruido_alto,turbina_maxima,44.2,1,C1
+1165,PS4,40,39,31.4,caida_fps,turbina_maxima,37.4,1,C2
+1166,PS4,47,25,33.3,ruido_alto,turbina_maxima,39.9,0,C2
+1167,Xbox One,41,8,28.3,ruido_alto,turbina_maxima,43.9,0,C1
+1168,Xbox One,32,27,23.5,caida_fps,intermitente,42.6,0,C2
+1169,Xbox Series,35,19,25.1,caida_fps,mecanico_rozamiento,44.5,0,C3
+1170,PS4,27,20,23.9,ruido_alto,mecanico_rozamiento,47.6,0,C1
+1171,PS4,31,28,49.2,caida_fps,turbina_maxima,40.2,1,C1
+1172,Xbox Series,37,31,38.9,ruido_alto,turbina_maxima,44.3,0,C4
+1173,Xbox Series,31,36,50.0,ruido_alto,turbina_maxima,41.6,0,C1
+1174,PS4,27,13,12.1,apagado_brusco,intermitente,42.5,1,C5
+1175,Switch,30,31,31.8,ruido_alto,normal,50.4,0,C1
+1176,Xbox One,36,3,28.8,caida_fps,mecanico_rozamiento,33.3,0,C3
+1177,Switch,33,20,92.1,ruido_alto,intermitente,45.1,1,C4
+1178,Xbox Series,26,9,41.6,ruido_alto,turbina_maxima,42.9,1,C4
+1179,Xbox One,37,22,13.2,caida_fps,normal,39.5,1,C5
+1180,Xbox One,7,24,19.5,ruido_alto,turbina_maxima,43.2,0,C3
+1181,Xbox Series,26,7,5.1,apagado_brusco,normal,32.3,1,C5
+1182,Switch,31,19,14.4,mensaje_sobrecalentamiento,intermitente,35.7,0,C3
+1183,Xbox Series,39,49,9.6,caida_fps,normal,37.1,0,C2
+1184,PS4,24,34,22.5,caida_fps,mecanico_rozamiento,38.5,0,C3
+1185,PS4,31,18,28.8,caida_fps,intermitente,39.2,1,C3
+1186,Xbox Series,42,8,28.1,caida_fps,normal,47.9,1,C1
+1187,PS4,43,35,34.2,ruido_alto,turbina_maxima,41.9,1,C1
+1188,Xbox One,37,25,37.4,ruido_alto,mecanico_rozamiento,47.9,0,C1
+1189,Xbox Series,13,21,19.6,ruido_alto,mecanico_rozamiento,34.1,0,C3
+1190,PS4,5,3,70.2,caida_fps,intermitente,46.2,1,C4
+1191,Xbox One,40,12,11.7,mensaje_sobrecalentamiento,intermitente,38.8,0,C5
+1192,PS4,25,8,83.6,caida_fps,normal,38.2,1,C4
+1193,PS5,22,10,16.6,ruido_alto,intermitente,37.1,1,C3
+1194,Xbox One,11,26,25.9,caida_fps,intermitente,39.1,0,C2
+1195,Xbox Series,39,33,39.7,caida_fps,turbina_maxima,46.4,0,C1
+1196,PS4,21,25,32.5,caida_fps,turbina_maxima,42.0,1,C1
+1197,Xbox One,17,6,8.2,apagado_brusco,turbina_maxima,36.1,0,C5
+1198,Xbox One,30,25,57.5,ruido_alto,turbina_maxima,45.6,1,C1
+1199,Xbox One,33,4,38.9,ruido_alto,mecanico_rozamiento,43.9,0,C1
+1200,PS4,33,18,35.6,mensaje_sobrecalentamiento,normal,42.5,1,C1
+1201,PS4,18,43,25.0,caida_fps,mecanico_rozamiento,44.9,0,C2
+1202,Xbox Series,38,45,18.8,caida_fps,mecanico_rozamiento,40.9,0,C2
+1203,Switch,1,8,30.9,mensaje_sobrecalentamiento,intermitente,37.6,1,C4
+1204,Xbox Series,30,19,98.1,caida_fps,turbina_maxima,41.6,1,C4
+1205,Xbox One,1,20,44.7,ruido_alto,mecanico_rozamiento,40.9,0,C1
+1206,PS5,24,22,18.5,mensaje_sobrecalentamiento,normal,36.9,0,C2
+1207,Xbox One,23,37,23.0,caida_fps,intermitente,37.3,1,C2
+1208,Xbox Series,43,22,15.2,mensaje_sobrecalentamiento,normal,28.5,1,C5
+1209,Switch,39,25,13.9,ruido_alto,normal,32.7,0,C3
+1210,PS5,1,0,77.4,caida_fps,turbina_maxima,43.2,1,C4
+1211,Xbox One,38,19,19.6,ruido_alto,mecanico_rozamiento,29.9,0,C3
+1212,Xbox Series,40,26,12.7,ruido_alto,mecanico_rozamiento,38.4,0,C3
+1213,Switch,23,13,74.1,caida_fps,turbina_maxima,37.9,1,C4
+1214,Switch,15,18,37.7,caida_fps,mecanico_rozamiento,43.5,0,C1
+1215,Switch,26,27,29.9,caida_fps,turbina_maxima,50.1,0,C1
+1216,Xbox One,81,20,26.1,ruido_alto,mecanico_rozamiento,34.0,0,C3
+1217,Xbox One,39,28,34.1,ruido_alto,mecanico_rozamiento,44.6,0,C2
+1218,PS5,40,10,5.5,mensaje_sobrecalentamiento,normal,32.6,0,C5
+1219,Xbox Series,46,35,34.0,ruido_alto,intermitente,41.8,1,C1
+1220,Xbox One,36,18,22.5,ruido_alto,intermitente,32.4,0,C3
+1221,PS4,63,23,32.3,ruido_alto,mecanico_rozamiento,48.3,1,C1
+1222,Switch,55,19,12.8,mensaje_sobrecalentamiento,normal,25.8,0,C5
+1223,Xbox Series,14,22,34.7,ruido_alto,turbina_maxima,40.7,0,C1
+1224,PS5,50,27,40.3,caida_fps,mecanico_rozamiento,48.2,1,C1
+1225,Xbox Series,46,23,23.2,caida_fps,turbina_maxima,42.5,1,C1
+1226,Xbox One,21,6,47.2,mensaje_sobrecalentamiento,turbina_maxima,47.7,0,C1
+1227,PS5,59,37,27.0,mensaje_sobrecalentamiento,turbina_maxima,45.8,0,C2
+1228,PS4,43,26,52.3,caida_fps,normal,38.7,1,C1
+1229,Xbox One,46,0,11.5,apagado_brusco,normal,44.0,0,C5
+1230,Xbox One,57,20,33.4,ruido_alto,intermitente,37.4,0,C3
+1231,Xbox One,25,14,11.9,caida_fps,mecanico_rozamiento,39.7,0,C3
+1232,Switch,2,13,20.0,ruido_alto,normal,48.5,0,C1
+1233,Xbox One,39,20,21.8,caida_fps,intermitente,33.3,1,C2
+1234,Switch,36,21,7.1,apagado_brusco,turbina_maxima,26.9,1,C5
+1235,Xbox Series,40,31,30.2,ruido_alto,mecanico_rozamiento,38.5,0,C2
+1236,Switch,60,23,31.0,ruido_alto,mecanico_rozamiento,32.8,0,C3
+1237,Xbox Series,43,18,37.5,caida_fps,normal,46.7,0,C1
+1238,Xbox One,27,41,14.6,ruido_alto,normal,46.0,0,C1
+1239,Xbox Series,26,16,87.4,mensaje_sobrecalentamiento,turbina_maxima,38.1,1,C4
+1240,PS5,31,33,21.2,caida_fps,intermitente,38.9,0,C2
+1241,Xbox Series,55,4,13.9,mensaje_sobrecalentamiento,normal,36.4,0,C5
+1242,PS5,15,13,40.4,caida_fps,turbina_maxima,48.9,0,C1
+1243,Switch,35,21,25.2,mensaje_sobrecalentamiento,turbina_maxima,47.6,0,C1
+1244,Xbox One,17,26,72.4,mensaje_sobrecalentamiento,turbina_maxima,47.9,1,C4
+1245,Xbox One,30,11,34.0,ruido_alto,turbina_maxima,37.7,1,C1
+1246,Switch,19,3,6.6,apagado_brusco,normal,38.3,1,C5
+1247,Xbox Series,28,8,18.0,apagado_brusco,mecanico_rozamiento,41.1,0,C3
+1248,Xbox Series,30,1,64.6,caida_fps,turbina_maxima,40.7,1,C4
+1249,PS4,39,24,0.8,mensaje_sobrecalentamiento,mecanico_rozamiento,35.3,1,C5
+1250,Switch,24,14,80.6,caida_fps,intermitente,42.5,1,C4
+1251,Xbox One,62,28,28.8,mensaje_sobrecalentamiento,turbina_maxima,41.1,1,C2
+1252,PS4,19,19,24.9,apagado_brusco,mecanico_rozamiento,39.6,0,C3
+1253,PS4,48,22,17.4,caida_fps,turbina_maxima,33.5,1,C3
+1254,PS5,19,25,40.5,ruido_alto,mecanico_rozamiento,43.9,1,C1
+1255,PS4,38,11,20.2,caida_fps,mecanico_rozamiento,39.9,1,C5
+1256,Xbox One,41,26,36.1,caida_fps,mecanico_rozamiento,50.2,0,C1
+1257,Xbox Series,25,15,42.7,ruido_alto,turbina_maxima,52.3,0,C1
+1258,PS4,56,38,40.4,ruido_alto,turbina_maxima,42.6,1,C1
+1259,PS4,31,9,65.5,ruido_alto,turbina_maxima,31.2,1,C4
+1260,PS4,42,40,34.9,caida_fps,mecanico_rozamiento,37.7,0,C2
+1261,PS4,38,31,61.8,ruido_alto,mecanico_rozamiento,47.0,1,C1
+1262,PS5,8,21,47.7,caida_fps,normal,41.4,0,C3
+1263,Xbox One,40,58,26.2,mensaje_sobrecalentamiento,intermitente,37.9,0,C2
+1264,Switch,20,12,66.4,ruido_alto,intermitente,46.2,1,C4
+1265,Switch,20,16,38.7,mensaje_sobrecalentamiento,turbina_maxima,50.4,1,C1
+1266,PS4,5,13,43.2,caida_fps,mecanico_rozamiento,43.2,0,C1
+1267,PS5,23,32,41.5,mensaje_sobrecalentamiento,turbina_maxima,43.5,1,C1
+1268,Xbox One,58,0,9.1,apagado_brusco,intermitente,39.1,0,C5
+1269,PS4,33,44,34.0,mensaje_sobrecalentamiento,turbina_maxima,41.8,1,C2
+1270,PS4,20,13,31.9,ruido_alto,normal,40.6,0,C1
+1271,PS5,4,16,21.8,caida_fps,normal,44.8,0,C1
+1272,PS4,50,29,26.1,apagado_brusco,normal,42.1,1,C3
+1273,PS5,30,29,30.3,ruido_alto,mecanico_rozamiento,40.0,1,C1
+1274,PS4,33,4,31.2,ruido_alto,intermitente,35.8,1,C1
+1275,Switch,28,9,54.1,ruido_alto,normal,50.0,1,C1
+1276,Switch,20,15,18.9,ruido_alto,turbina_maxima,48.4,0,C4
+1277,PS5,28,46,24.1,caida_fps,mecanico_rozamiento,38.3,0,C2
+1278,PS5,15,22,30.1,ruido_alto,mecanico_rozamiento,34.9,0,C3
+1279,PS4,28,26,5.9,apagado_brusco,intermitente,42.1,0,C5
+1280,Switch,22,15,108.2,caida_fps,turbina_maxima,38.1,1,C4
+1281,PS4,31,28,44.5,ruido_alto,normal,44.2,0,C1
+1282,PS4,16,20,35.9,ruido_alto,mecanico_rozamiento,36.6,0,C1
+1283,PS4,4,5,76.7,caida_fps,normal,49.1,1,C4
+1284,Xbox Series,16,23,53.1,mensaje_sobrecalentamiento,turbina_maxima,39.3,0,C2
+1285,Switch,5,11,84.0,caida_fps,turbina_maxima,44.7,1,C4
+1286,PS4,68,38,37.0,caida_fps,normal,40.4,0,C2
+1287,Switch,40,23,17.6,caida_fps,mecanico_rozamiento,36.9,0,C3
+1288,PS5,33,19,13.5,caida_fps,turbina_maxima,33.0,0,C3
+1289,Xbox Series,13,20,16.9,caida_fps,turbina_maxima,39.2,0,C3
+1290,Xbox Series,34,14,20.2,caida_fps,intermitente,41.9,0,C2
+1291,PS4,42,11,26.3,caida_fps,mecanico_rozamiento,39.0,1,C1
+1292,PS4,35,10,8.1,mensaje_sobrecalentamiento,intermitente,37.4,1,C5
+1293,PS5,28,29,48.1,caida_fps,turbina_maxima,54.8,0,C1
+1294,Xbox Series,39,45,38.2,ruido_alto,normal,41.6,1,C2
+1295,PS4,24,31,47.8,mensaje_sobrecalentamiento,intermitente,45.7,0,C1
+1296,Switch,7,14,65.1,ruido_alto,normal,42.9,1,C1
+1297,PS5,18,35,23.0,ruido_alto,turbina_maxima,36.8,1,C2
+1298,Switch,17,10,61.7,caida_fps,turbina_maxima,43.9,1,C4
+1299,PS4,53,12,2.7,mensaje_sobrecalentamiento,normal,36.4,1,C5
+1300,Xbox Series,14,22,20.7,caida_fps,intermitente,32.4,0,C3
+1301,Xbox One,1,38,23.2,mensaje_sobrecalentamiento,turbina_maxima,38.9,0,C2
+1302,PS5,35,31,27.8,caida_fps,normal,39.7,1,C2
+1303,PS5,31,0,78.7,caida_fps,turbina_maxima,39.6,1,C4
+1304,PS4,48,32,19.1,mensaje_sobrecalentamiento,turbina_maxima,38.3,1,C2
+1305,PS5,50,15,19.9,ruido_alto,mecanico_rozamiento,37.2,0,C3
+1306,Xbox One,56,30,23.7,ruido_alto,normal,37.8,1,C1
+1307,Xbox One,23,21,51.2,caida_fps,mecanico_rozamiento,40.4,1,C1
+1308,PS4,47,11,29.2,ruido_alto,intermitente,49.7,1,C1
+1309,PS4,41,19,31.7,caida_fps,normal,40.1,0,C2
+1310,Switch,34,19,78.0,mensaje_sobrecalentamiento,mecanico_rozamiento,38.0,1,C4
+1311,Xbox One,38,39,29.9,mensaje_sobrecalentamiento,normal,41.8,0,C2
+1312,PS4,86,32,37.7,caida_fps,turbina_maxima,45.9,0,C1
+1313,PS5,15,19,28.3,caida_fps,mecanico_rozamiento,38.0,0,C2
+1314,Xbox Series,44,20,24.0,ruido_alto,mecanico_rozamiento,40.4,1,C3
+1315,PS4,11,15,41.3,caida_fps,turbina_maxima,36.3,1,C4
+1316,Xbox One,31,48,6.4,mensaje_sobrecalentamiento,turbina_maxima,40.1,1,C2
+1317,Xbox Series,44,32,27.5,mensaje_sobrecalentamiento,turbina_maxima,40.3,1,C2
+1318,PS4,23,29,49.9,ruido_alto,mecanico_rozamiento,43.4,1,C1
+1319,Switch,45,12,19.7,caida_fps,mecanico_rozamiento,42.2,0,C3
+1320,PS5,10,12,60.6,mensaje_sobrecalentamiento,normal,49.1,1,C4
+1321,PS4,1,16,30.3,caida_fps,mecanico_rozamiento,41.0,1,C1
+1322,Xbox One,44,29,31.3,caida_fps,intermitente,41.9,0,C2
+1323,Xbox Series,42,39,26.5,caida_fps,turbina_maxima,41.9,0,C2
+1324,PS4,57,17,42.5,ruido_alto,turbina_maxima,40.9,1,C1
+1325,PS4,34,31,29.2,caida_fps,mecanico_rozamiento,41.3,1,C2
+1326,PS5,51,22,16.4,ruido_alto,turbina_maxima,36.5,0,C3
+1327,Xbox Series,5,23,26.4,ruido_alto,turbina_maxima,43.6,0,C1
+1328,PS4,17,1,5.1,mensaje_sobrecalentamiento,mecanico_rozamiento,35.9,1,C5
+1329,Xbox Series,47,7,26.5,caida_fps,mecanico_rozamiento,37.7,0,C3
+1330,Xbox Series,15,38,30.7,caida_fps,turbina_maxima,42.6,0,C2
+1331,Switch,30,8,101.0,caida_fps,turbina_maxima,40.6,1,C4
+1332,Xbox One,17,17,66.2,caida_fps,intermitente,41.5,1,C2
+1333,PS4,53,19,20.8,mensaje_sobrecalentamiento,turbina_maxima,33.0,0,C3
+1334,PS4,33,21,17.4,ruido_alto,turbina_maxima,40.2,0,C2
+1335,Xbox Series,46,16,14.9,apagado_brusco,turbina_maxima,38.0,1,C3
+1336,PS4,26,1,67.8,ruido_alto,intermitente,38.4,1,C4
+1337,Xbox One,30,25,9.4,apagado_brusco,normal,35.6,0,C2
+1338,Xbox Series,1,9,90.1,caida_fps,turbina_maxima,45.6,1,C4
+1339,PS4,30,4,50.3,mensaje_sobrecalentamiento,normal,41.1,0,C4
+1340,PS4,58,34,22.4,ruido_alto,mecanico_rozamiento,39.2,0,C2
+1341,PS5,17,38,29.9,caida_fps,turbina_maxima,37.8,0,C2
+1342,Xbox One,32,13,23.4,ruido_alto,turbina_maxima,52.0,0,C1
+1343,Xbox One,40,42,24.9,ruido_alto,mecanico_rozamiento,32.7,0,C2
+1344,PS4,32,4,62.8,ruido_alto,turbina_maxima,43.6,1,C4
+1345,Xbox One,52,13,93.2,caida_fps,turbina_maxima,36.9,1,C5
+1346,Xbox One,54,21,0.5,caida_fps,mecanico_rozamiento,40.4,0,C3
+1347,Xbox One,44,34,5.1,caida_fps,mecanico_rozamiento,35.6,0,C3
+1348,Xbox Series,36,25,53.0,caida_fps,mecanico_rozamiento,38.3,1,C1
+1349,Switch,35,19,33.6,caida_fps,mecanico_rozamiento,39.0,0,C1
+1350,PS4,75,29,41.0,ruido_alto,mecanico_rozamiento,30.8,0,C3
+1351,Xbox One,36,32,10.7,apagado_brusco,turbina_maxima,40.9,0,C2
+1352,Xbox Series,24,12,53.9,caida_fps,mecanico_rozamiento,44.7,1,C4
+1353,Xbox One,20,25,49.3,ruido_alto,turbina_maxima,48.8,0,C1
+1354,Xbox Series,18,11,47.9,caida_fps,turbina_maxima,36.7,1,C4
+1355,Xbox Series,48,18,11.1,ruido_alto,intermitente,35.6,0,C3
+1356,Xbox One,58,43,29.0,mensaje_sobrecalentamiento,mecanico_rozamiento,39.8,0,C1
+1357,Xbox One,41,21,33.4,caida_fps,turbina_maxima,38.7,0,C2
+1358,Switch,31,23,5.3,caida_fps,normal,42.6,0,C5
+1359,PS4,17,28,26.7,mensaje_sobrecalentamiento,normal,39.4,1,C2
+1360,Xbox One,15,14,16.4,caida_fps,turbina_maxima,41.0,0,C3
+1361,PS4,42,13,14.9,apagado_brusco,turbina_maxima,41.2,0,C5
+1362,PS5,17,5,83.2,mensaje_sobrecalentamiento,intermitente,48.8,1,C4
+1363,PS4,56,22,33.0,ruido_alto,turbina_maxima,47.9,0,C1
+1364,PS4,28,30,15.5,caida_fps,turbina_maxima,41.1,1,C2
+1365,Switch,28,10,10.4,apagado_brusco,normal,33.2,1,C5
+1366,Xbox One,33,11,5.3,apagado_brusco,turbina_maxima,36.9,0,C5
+1367,Xbox One,18,0,25.5,ruido_alto,turbina_maxima,44.9,1,C1
+1368,PS5,21,8,57.9,ruido_alto,normal,39.1,1,C4
+1369,Xbox One,46,10,26.1,mensaje_sobrecalentamiento,turbina_maxima,37.5,1,C3
+1370,PS4,32,11,25.2,ruido_alto,intermitente,43.5,1,C1
+1371,Xbox Series,17,17,11.1,ruido_alto,mecanico_rozamiento,37.4,0,C3
+1372,Switch,24,12,61.6,caida_fps,mecanico_rozamiento,40.9,0,C1
+1373,Xbox One,32,16,53.5,caida_fps,intermitente,47.8,0,C1
+1374,Xbox Series,39,15,33.5,ruido_alto,mecanico_rozamiento,53.0,0,C1
+1375,PS4,26,36,28.4,mensaje_sobrecalentamiento,mecanico_rozamiento,42.4,0,C2
+1376,Xbox One,46,13,13.5,caida_fps,mecanico_rozamiento,35.0,1,C3
+1377,Xbox Series,47,5,32.7,caida_fps,mecanico_rozamiento,46.5,0,C1
+1378,PS4,21,6,11.7,apagado_brusco,normal,25.0,0,C3
+1379,PS4,38,30,31.0,mensaje_sobrecalentamiento,turbina_maxima,37.3,1,C2
+1380,PS5,35,7,50.4,caida_fps,mecanico_rozamiento,40.7,1,C1
+1381,Xbox One,32,17,29.9,ruido_alto,intermitente,38.4,0,C1
+1382,Xbox One,63,19,15.9,caida_fps,mecanico_rozamiento,38.0,0,C3
+1383,PS4,51,51,20.6,caida_fps,normal,41.1,0,C2
+1384,Xbox One,35,9,20.4,ruido_alto,mecanico_rozamiento,34.8,0,C3
+1385,Xbox One,50,23,33.4,caida_fps,intermitente,39.6,0,C3
+1386,Xbox One,55,28,20.5,mensaje_sobrecalentamiento,mecanico_rozamiento,34.7,0,C3
+1387,Xbox Series,28,17,45.9,caida_fps,normal,49.9,0,C1
+1388,Xbox One,16,25,25.9,ruido_alto,intermitente,34.6,0,C3
+1389,PS5,40,34,33.2,caida_fps,intermitente,36.3,1,C1
+1390,PS4,10,27,50.6,mensaje_sobrecalentamiento,turbina_maxima,44.7,1,C1
+1391,Xbox Series,28,19,9.4,mensaje_sobrecalentamiento,turbina_maxima,46.2,0,C2
+1392,Xbox One,30,14,0.5,caida_fps,mecanico_rozamiento,37.4,0,C1
+1393,Xbox One,58,13,20.7,ruido_alto,mecanico_rozamiento,38.7,0,C3
+1394,PS5,43,29,32.1,caida_fps,mecanico_rozamiento,39.6,1,C2
+1395,PS4,44,21,14.8,apagado_brusco,mecanico_rozamiento,44.0,0,C5
+1396,PS4,41,12,31.8,ruido_alto,turbina_maxima,44.4,1,C1
+1397,Xbox Series,40,12,51.5,caida_fps,intermitente,52.9,0,C1
+1398,PS5,6,15,6.2,caida_fps,normal,36.6,0,C3
+1399,PS5,11,22,17.2,caida_fps,intermitente,39.5,1,C1
+1400,Xbox Series,10,18,10.3,mensaje_sobrecalentamiento,mecanico_rozamiento,40.5,1,C1
+1401,Xbox One,8,7,83.8,ruido_alto,turbina_maxima,42.7,1,C4
+1402,Xbox One,36,45,46.0,caida_fps,intermitente,48.9,1,C1
+1403,PS4,15,4,80.4,caida_fps,turbina_maxima,38.7,1,C4
+1404,Switch,25,23,17.5,mensaje_sobrecalentamiento,mecanico_rozamiento,47.6,0,C1
+1405,PS4,54,23,8.3,mensaje_sobrecalentamiento,normal,39.4,0,C2
+1406,Xbox One,40,22,28.7,mensaje_sobrecalentamiento,intermitente,43.9,1,C1
+1407,Xbox One,8,14,101.8,caida_fps,intermitente,35.9,1,C4
+1408,Xbox Series,1,19,86.4,caida_fps,turbina_maxima,40.2,1,C4
+1409,Xbox Series,20,13,92.6,caida_fps,intermitente,37.6,1,C4
+1410,Xbox Series,17,21,40.1,mensaje_sobrecalentamiento,intermitente,38.6,0,C1
+1411,Xbox One,51,27,16.5,mensaje_sobrecalentamiento,mecanico_rozamiento,35.5,0,C3
+1412,Xbox One,49,5,45.6,mensaje_sobrecalentamiento,turbina_maxima,42.0,0,C1
+1413,Switch,35,39,16.3,caida_fps,intermitente,43.7,0,C2
+1414,Xbox One,43,43,46.4,caida_fps,intermitente,38.4,1,C2
+1415,Switch,35,44,18.3,ruido_alto,turbina_maxima,34.2,1,C2
+1416,PS5,24,17,31.1,apagado_brusco,turbina_maxima,41.3,0,C2
+1417,PS5,50,41,14.5,caida_fps,turbina_maxima,38.3,1,C2
+1418,PS5,28,24,22.2,caida_fps,turbina_maxima,45.5,1,C1
+1419,PS5,16,21,38.8,caida_fps,turbina_maxima,46.2,1,C1
+1420,Xbox Series,54,21,38.7,caida_fps,intermitente,38.2,0,C1
+1421,Xbox One,44,31,32.8,ruido_alto,turbina_maxima,31.7,0,C3
+1422,PS4,44,24,31.5,ruido_alto,turbina_maxima,40.0,1,C1
+1423,Xbox Series,21,20,59.2,mensaje_sobrecalentamiento,normal,43.9,1,C4
+1424,PS5,17,8,82.8,caida_fps,turbina_maxima,47.7,1,C4
+1425,PS4,14,9,6.9,mensaje_sobrecalentamiento,intermitente,41.5,0,C5
+1426,Xbox Series,20,13,56.4,mensaje_sobrecalentamiento,turbina_maxima,41.0,1,C4
+1427,PS5,38,3,44.9,caida_fps,intermitente,44.2,0,C1
+1428,Xbox One,54,27,1.0,apagado_brusco,turbina_maxima,31.5,0,C4
+1429,PS4,45,9,7.3,caida_fps,intermitente,36.6,0,C5
+1430,Switch,24,11,77.2,caida_fps,turbina_maxima,44.3,1,C4
+1431,Xbox One,57,23,41.5,caida_fps,normal,44.6,0,C2
+1432,Xbox One,19,13,7.7,ruido_alto,turbina_maxima,41.7,0,C3
+1433,Xbox One,34,30,28.5,caida_fps,mecanico_rozamiento,50.9,0,C1
+1434,Xbox Series,25,14,24.5,caida_fps,turbina_maxima,36.4,1,C3
+1435,PS4,3,20,21.6,ruido_alto,turbina_maxima,37.2,0,C2
+1436,Xbox One,17,12,50.3,caida_fps,turbina_maxima,45.4,0,C1
+1437,Xbox One,33,13,58.0,caida_fps,turbina_maxima,38.8,1,C4
+1438,Xbox One,35,17,26.7,mensaje_sobrecalentamiento,turbina_maxima,36.8,0,C3
+1439,PS4,48,19,45.9,ruido_alto,normal,42.1,0,C1
+1440,Xbox One,36,9,79.3,caida_fps,mecanico_rozamiento,40.1,1,C4
+1441,Switch,45,19,16.8,apagado_brusco,normal,31.5,1,C5
+1442,Switch,41,19,30.5,ruido_alto,normal,44.0,0,C2
+1443,Xbox One,29,33,15.1,caida_fps,turbina_maxima,41.6,1,C1
+1444,Xbox Series,12,27,22.2,caida_fps,mecanico_rozamiento,37.7,0,C3
+1445,Xbox One,41,11,4.6,apagado_brusco,normal,26.8,0,C5
+1446,Switch,33,27,3.7,apagado_brusco,normal,40.8,1,C2
+1447,Xbox Series,9,25,9.0,caida_fps,mecanico_rozamiento,39.3,0,C3
+1448,PS5,60,22,28.5,apagado_brusco,normal,36.6,0,C3
+1449,PS5,37,25,10.3,apagado_brusco,normal,32.3,0,C5
+1450,PS4,60,25,15.9,ruido_alto,mecanico_rozamiento,33.8,1,C3
+1451,PS5,29,37,31.9,mensaje_sobrecalentamiento,intermitente,38.2,0,C2
+1452,Xbox One,8,18,53.8,mensaje_sobrecalentamiento,intermitente,39.6,1,C4
+1453,PS4,53,44,38.7,caida_fps,mecanico_rozamiento,36.3,0,C2
+1454,Xbox One,29,29,0.6,caida_fps,turbina_maxima,40.0,0,C2
+1455,Xbox Series,11,19,45.2,caida_fps,turbina_maxima,36.4,1,C1
+1456,PS4,25,28,28.8,caida_fps,mecanico_rozamiento,41.2,1,C2
+1457,PS4,62,42,27.4,mensaje_sobrecalentamiento,normal,34.0,0,C2
+1458,Xbox One,47,24,31.3,caida_fps,normal,34.7,0,C2
+1459,PS4,6,20,34.8,ruido_alto,normal,50.5,1,C1
+1460,Xbox One,45,46,34.8,ruido_alto,normal,40.5,1,C2
+1461,Switch,41,32,41.0,ruido_alto,mecanico_rozamiento,47.5,1,C1
+1462,PS4,38,26,47.1,ruido_alto,turbina_maxima,45.5,0,C1
+1463,Xbox One,27,35,31.1,apagado_brusco,mecanico_rozamiento,40.9,1,C1
+1464,Xbox One,1,11,52.9,ruido_alto,intermitente,40.9,1,C4
+1465,Switch,16,21,8.4,apagado_brusco,normal,33.8,0,C5
+1466,Xbox One,45,23,46.9,ruido_alto,turbina_maxima,40.4,0,C1
+1467,Xbox One,22,5,51.9,apagado_brusco,mecanico_rozamiento,48.0,0,C1
+1468,PS5,26,22,4.4,caida_fps,turbina_maxima,30.9,0,C3
+1469,Xbox Series,26,34,40.1,caida_fps,mecanico_rozamiento,41.8,0,C1
+1470,PS5,32,52,30.3,ruido_alto,normal,44.1,0,C2
+1471,Xbox Series,39,0,31.4,ruido_alto,turbina_maxima,38.4,0,C3
+1472,PS5,27,13,59.8,mensaje_sobrecalentamiento,normal,42.8,0,C1
+1473,PS4,28,0,79.6,mensaje_sobrecalentamiento,turbina_maxima,35.2,1,C4
+1474,PS4,15,26,10.0,apagado_brusco,normal,37.2,0,C3
+1475,Xbox Series,34,28,36.2,caida_fps,turbina_maxima,43.8,1,C1
+1476,Xbox One,24,13,62.9,mensaje_sobrecalentamiento,normal,46.3,1,C4
+1477,PS5,31,33,28.0,mensaje_sobrecalentamiento,mecanico_rozamiento,44.7,0,C1
+1478,Xbox One,34,58,33.9,caida_fps,mecanico_rozamiento,44.1,0,C2
+1479,PS4,26,23,51.5,ruido_alto,turbina_maxima,46.5,0,C1
+1480,Xbox Series,22,29,40.1,caida_fps,mecanico_rozamiento,46.0,1,C2
+1481,PS4,33,27,32.2,ruido_alto,mecanico_rozamiento,40.1,1,C1
+1482,PS4,16,17,74.3,ruido_alto,mecanico_rozamiento,45.5,1,C4
+1483,PS5,13,32,48.7,mensaje_sobrecalentamiento,turbina_maxima,46.6,1,C1
+1484,PS4,33,5,11.1,apagado_brusco,normal,30.8,0,C5
+1485,PS5,42,10,0.5,mensaje_sobrecalentamiento,normal,38.9,0,C5
+1486,PS5,22,31,40.9,ruido_alto,turbina_maxima,35.6,0,C2
+1487,PS4,41,31,60.1,ruido_alto,turbina_maxima,44.9,1,C1
+1488,Xbox Series,23,29,18.0,ruido_alto,normal,38.9,1,C2
+1489,Xbox One,33,27,38.4,mensaje_sobrecalentamiento,turbina_maxima,46.2,0,C1
+1490,Xbox One,37,28,26.1,mensaje_sobrecalentamiento,intermitente,40.8,0,C2
+1491,Switch,32,24,62.4,ruido_alto,mecanico_rozamiento,42.6,1,C1
+1492,PS5,15,0,3.7,apagado_brusco,turbina_maxima,37.8,0,C5
+1493,PS5,24,12,51.7,mensaje_sobrecalentamiento,turbina_maxima,39.5,0,C1
+1494,PS4,53,9,33.1,caida_fps,mecanico_rozamiento,46.0,1,C1
+1495,PS4,25,25,34.6,caida_fps,mecanico_rozamiento,49.4,1,C1
+1496,Xbox Series,13,5,10.1,apagado_brusco,turbina_maxima,32.9,0,C5
+1497,Xbox One,20,20,41.5,ruido_alto,normal,44.0,0,C1
+1498,PS4,21,19,26.1,caida_fps,turbina_maxima,41.8,0,C1
+1499,Xbox One,60,28,47.2,caida_fps,turbina_maxima,36.9,1,C1
+1500,Xbox One,45,24,32.4,ruido_alto,intermitente,44.9,0,C1
+1501,Xbox Series,42,39,21.5,mensaje_sobrecalentamiento,turbina_maxima,41.7,0,C2
+1502,Xbox One,29,27,41.1,ruido_alto,normal,40.3,0,C1
+1503,Xbox One,65,15,11.7,mensaje_sobrecalentamiento,normal,35.4,0,C5
+1504,PS5,4,22,67.6,caida_fps,turbina_maxima,42.1,1,C4
+1505,Xbox One,40,23,11.8,ruido_alto,turbina_maxima,41.7,0,C3
+1506,Xbox Series,45,27,14.0,caida_fps,normal,46.1,0,C2
+1507,Switch,19,24,32.9,mensaje_sobrecalentamiento,mecanico_rozamiento,38.3,1,C3
+1508,PS4,28,9,81.3,ruido_alto,turbina_maxima,45.9,1,C4
+1509,Switch,24,25,24.2,caida_fps,normal,41.1,0,C2
+1510,Xbox One,21,26,14.0,caida_fps,turbina_maxima,36.8,1,C2
+1511,Xbox One,58,30,19.7,caida_fps,mecanico_rozamiento,35.3,1,C2
+1512,PS5,11,11,54.2,caida_fps,intermitente,36.7,1,C4
+1513,Xbox Series,43,6,6.9,caida_fps,intermitente,35.2,0,C5
+1514,Xbox Series,38,17,51.6,ruido_alto,normal,42.7,1,C4
+1515,Switch,19,22,36.5,caida_fps,turbina_maxima,52.6,1,C1
+1516,PS5,35,23,36.4,ruido_alto,turbina_maxima,40.3,0,C1
+1517,PS4,13,3,76.4,caida_fps,turbina_maxima,34.2,1,C4
+1518,PS5,23,21,27.4,apagado_brusco,intermitente,38.5,0,C3
+1519,Xbox Series,28,9,58.7,ruido_alto,normal,37.8,1,C4
+1520,PS4,50,15,27.8,caida_fps,mecanico_rozamiento,40.7,0,C3
+1521,Switch,2,9,30.3,ruido_alto,turbina_maxima,45.0,0,C1
+1522,Xbox Series,1,26,112.5,caida_fps,intermitente,44.6,1,C4
+1523,Xbox Series,42,18,48.3,ruido_alto,turbina_maxima,39.2,1,C1
+1524,Xbox One,42,15,20.2,ruido_alto,turbina_maxima,41.4,1,C3
+1525,Switch,6,19,93.7,mensaje_sobrecalentamiento,intermitente,40.6,1,C4
+1526,Xbox One,46,39,18.5,ruido_alto,turbina_maxima,38.8,1,C3
+1527,PS4,36,31,10.2,mensaje_sobrecalentamiento,normal,42.6,1,C2
+1528,Switch,32,26,7.6,ruido_alto,mecanico_rozamiento,43.5,0,C2
+1529,Xbox One,35,28,29.8,caida_fps,turbina_maxima,35.1,1,C2
+1530,Xbox One,5,30,33.1,caida_fps,turbina_maxima,37.6,0,C2
+1531,PS5,30,18,26.5,caida_fps,normal,49.4,1,C1
+1532,Xbox Series,16,19,28.4,caida_fps,mecanico_rozamiento,40.1,1,C2
+1533,PS4,43,39,15.1,caida_fps,intermitente,36.7,0,C2
+1534,Switch,46,7,40.2,ruido_alto,intermitente,44.6,1,C2
+1535,Xbox One,7,9,49.9,caida_fps,turbina_maxima,37.3,1,C4
+1536,PS5,41,54,43.6,caida_fps,mecanico_rozamiento,44.8,0,C2
+1537,Xbox Series,4,5,70.6,mensaje_sobrecalentamiento,turbina_maxima,41.0,1,C4
+1538,PS5,4,5,45.0,ruido_alto,turbina_maxima,41.3,1,C4
+1539,PS4,36,17,25.6,caida_fps,turbina_maxima,38.4,0,C2
+1540,PS5,11,25,26.1,caida_fps,normal,36.1,0,C2
+1541,PS4,37,18,27.8,ruido_alto,mecanico_rozamiento,45.1,0,C1
+1542,PS4,55,23,23.9,apagado_brusco,mecanico_rozamiento,39.3,0,C2
+1543,Xbox Series,53,22,43.9,ruido_alto,normal,41.5,0,C1
+1544,Xbox One,23,23,61.5,mensaje_sobrecalentamiento,turbina_maxima,47.8,1,C4
+1545,Xbox One,48,13,32.4,mensaje_sobrecalentamiento,turbina_maxima,37.7,1,C3
+1546,PS5,19,10,11.8,apagado_brusco,normal,26.9,0,C5
+1547,Switch,33,28,51.8,ruido_alto,intermitente,41.6,0,C1
+1548,PS4,53,32,11.1,ruido_alto,turbina_maxima,33.7,0,C3
+1549,PS5,51,30,34.5,mensaje_sobrecalentamiento,normal,39.5,0,C2
+1550,PS5,11,22,27.5,caida_fps,normal,43.5,1,C1
+1551,PS4,36,22,21.2,caida_fps,mecanico_rozamiento,41.7,0,C3
+1552,PS4,1,7,115.4,mensaje_sobrecalentamiento,intermitente,42.4,1,C4
+1553,PS4,47,22,13.1,apagado_brusco,normal,31.0,1,C5
+1554,Xbox One,27,14,24.6,caida_fps,intermitente,39.7,1,C2
+1555,Xbox One,27,22,39.8,ruido_alto,mecanico_rozamiento,40.6,0,C1
+1556,Switch,15,31,27.2,caida_fps,normal,40.8,1,C1
+1557,Switch,20,24,28.0,caida_fps,mecanico_rozamiento,45.9,1,C1
+1558,Xbox One,18,1,0.6,ruido_alto,turbina_maxima,38.2,1,C5
+1559,PS4,46,24,30.6,ruido_alto,intermitente,38.9,0,C3
+1560,Xbox Series,33,5,76.1,mensaje_sobrecalentamiento,normal,40.1,1,C4
+1561,PS4,16,4,87.8,caida_fps,turbina_maxima,37.6,1,C4
+1562,PS5,26,20,11.8,caida_fps,mecanico_rozamiento,36.0,0,C3
+1563,Xbox Series,5,22,4.5,mensaje_sobrecalentamiento,mecanico_rozamiento,36.3,1,C2
+1564,PS4,29,14,51.7,caida_fps,mecanico_rozamiento,42.1,1,C1
+1565,PS5,47,8,18.1,caida_fps,intermitente,42.2,0,C3
+1566,PS5,44,46,27.5,mensaje_sobrecalentamiento,normal,42.6,0,C2
+1567,Xbox One,18,26,93.7,caida_fps,turbina_maxima,38.7,1,C4
+1568,Xbox One,39,27,0.5,ruido_alto,turbina_maxima,34.3,0,C3
+1569,Xbox Series,27,21,59.4,caida_fps,intermitente,41.4,1,C4
+1570,PS5,27,20,72.3,caida_fps,mecanico_rozamiento,41.7,1,C4
+1571,Xbox Series,43,4,4.3,apagado_brusco,normal,32.2,0,C5
+1572,Xbox Series,16,25,44.3,caida_fps,mecanico_rozamiento,39.8,0,C1
+1573,PS5,36,17,69.3,mensaje_sobrecalentamiento,turbina_maxima,43.4,1,C4
+1574,PS5,27,31,22.1,caida_fps,mecanico_rozamiento,37.8,1,C3
+1575,PS4,35,27,21.2,ruido_alto,turbina_maxima,41.6,0,C3
+1576,Xbox One,41,23,55.4,ruido_alto,turbina_maxima,46.6,1,C1
+1577,PS4,47,15,20.4,ruido_alto,mecanico_rozamiento,42.1,0,C3
+1578,Xbox Series,29,17,51.8,caida_fps,intermitente,37.0,0,C4
+1579,PS5,31,18,84.8,ruido_alto,intermitente,43.6,1,C4
+1580,PS5,6,42,10.7,caida_fps,turbina_maxima,36.0,0,C2
+1581,Xbox Series,31,14,74.9,caida_fps,turbina_maxima,40.4,1,C4
+1582,PS4,44,35,13.0,ruido_alto,normal,50.2,0,C2
+1583,PS5,19,7,51.7,mensaje_sobrecalentamiento,intermitente,36.7,1,C4
+1584,PS4,49,36,25.6,caida_fps,intermitente,37.6,1,C2
+1585,Xbox Series,53,30,19.4,caida_fps,mecanico_rozamiento,40.3,0,C3
+1586,Xbox Series,36,5,2.0,caida_fps,turbina_maxima,33.0,1,C5
+1587,PS4,42,36,10.0,caida_fps,mecanico_rozamiento,42.4,0,C2
+1588,Xbox One,38,9,27.1,caida_fps,normal,52.0,1,C1
+1589,Xbox Series,21,6,69.9,caida_fps,turbina_maxima,37.7,1,C4
+1590,Xbox One,14,24,31.1,apagado_brusco,intermitente,40.4,0,C2
+1591,PS5,26,22,13.1,mensaje_sobrecalentamiento,normal,25.9,0,C5
+1592,PS4,54,19,22.4,apagado_brusco,turbina_maxima,43.2,1,C1
+1593,Xbox One,42,38,1.3,mensaje_sobrecalentamiento,normal,40.2,0,C2
+1594,PS4,29,32,14.5,caida_fps,mecanico_rozamiento,36.3,1,C3
+1595,Xbox One,49,27,24.6,caida_fps,turbina_maxima,49.8,1,C1
+1596,Xbox One,54,24,18.2,mensaje_sobrecalentamiento,turbina_maxima,33.7,1,C3
+1597,PS5,30,15,2.9,apagado_brusco,mecanico_rozamiento,29.5,0,C5
+1598,Switch,22,21,10.1,caida_fps,intermitente,47.2,1,C1
+1599,Xbox One,14,27,12.7,caida_fps,turbina_maxima,39.4,0,C5
+1600,Xbox One,28,1,80.7,ruido_alto,intermitente,44.0,1,C4
+1601,PS5,13,47,13.0,caida_fps,turbina_maxima,41.8,0,C2
+1602,Switch,25,0,8.0,apagado_brusco,normal,27.3,1,C5
+1603,PS5,36,14,33.4,mensaje_sobrecalentamiento,mecanico_rozamiento,43.6,0,C2
+1604,Xbox Series,28,29,33.0,ruido_alto,mecanico_rozamiento,44.5,1,C1
+1605,PS4,43,24,22.0,caida_fps,turbina_maxima,49.9,0,C1
+1606,Xbox One,25,14,45.9,caida_fps,normal,41.3,1,C4
+1607,PS5,50,29,53.4,apagado_brusco,mecanico_rozamiento,45.0,0,C1
+1608,PS4,37,26,26.7,ruido_alto,intermitente,45.6,1,C1
+1609,PS5,59,34,33.1,ruido_alto,mecanico_rozamiento,43.9,1,C2
+1610,Xbox Series,10,31,47.5,apagado_brusco,turbina_maxima,42.4,1,C4
+1611,Xbox One,41,34,16.2,caida_fps,intermitente,43.0,0,C1
+1612,PS5,41,18,67.8,mensaje_sobrecalentamiento,normal,41.7,0,C4
+1613,PS5,1,19,29.3,mensaje_sobrecalentamiento,normal,36.8,1,C2
+1614,Xbox Series,36,9,28.0,ruido_alto,mecanico_rozamiento,45.8,1,C1
+1615,Xbox Series,15,8,86.6,caida_fps,normal,39.6,1,C4
+1616,PS4,19,20,92.1,ruido_alto,mecanico_rozamiento,37.9,1,C4
+1617,Switch,6,28,30.3,apagado_brusco,intermitente,39.1,0,C2
+1618,Xbox One,48,14,44.4,caida_fps,mecanico_rozamiento,42.8,1,C1
+1619,Xbox Series,21,7,17.3,apagado_brusco,normal,26.8,0,C5
+1620,Switch,21,13,49.5,mensaje_sobrecalentamiento,mecanico_rozamiento,44.0,1,C4
+1621,Xbox One,26,27,47.4,caida_fps,turbina_maxima,42.3,0,C1
+1622,Switch,61,43,18.1,caida_fps,mecanico_rozamiento,41.1,0,C2
+1623,PS5,27,39,40.0,ruido_alto,mecanico_rozamiento,45.2,0,C2
+1624,PS5,6,18,71.2,ruido_alto,mecanico_rozamiento,40.4,1,C4
+1625,Xbox One,1,8,68.3,mensaje_sobrecalentamiento,normal,43.0,1,C4
+1626,Xbox One,35,17,52.2,caida_fps,mecanico_rozamiento,45.1,0,C1
+1627,Xbox One,40,37,21.9,mensaje_sobrecalentamiento,turbina_maxima,37.9,0,C2
+1628,PS5,20,20,24.4,mensaje_sobrecalentamiento,mecanico_rozamiento,37.4,1,C3
+1629,Switch,3,7,43.5,mensaje_sobrecalentamiento,mecanico_rozamiento,45.6,0,C1
+1630,PS5,24,0,57.0,caida_fps,intermitente,42.0,1,C4
+1631,Xbox Series,26,35,39.0,ruido_alto,turbina_maxima,45.2,0,C1
+1632,PS4,38,39,19.7,mensaje_sobrecalentamiento,mecanico_rozamiento,42.3,1,C2
+1633,PS5,10,25,22.0,mensaje_sobrecalentamiento,mecanico_rozamiento,39.7,1,C2
+1634,PS5,12,36,51.4,caida_fps,intermitente,46.3,0,C1
+1635,PS4,48,26,15.0,caida_fps,intermitente,35.0,0,C2
+1636,PS4,58,28,20.7,caida_fps,turbina_maxima,34.6,0,C2
+1637,PS5,10,20,87.8,ruido_alto,turbina_maxima,36.5,1,C4
+1638,Xbox Series,18,18,41.1,ruido_alto,normal,40.3,0,C1
+1639,Xbox One,12,14,108.6,caida_fps,turbina_maxima,36.9,1,C4
+1640,PS4,29,20,38.4,ruido_alto,turbina_maxima,52.7,1,C1
+1641,Xbox Series,21,26,12.7,ruido_alto,normal,40.1,0,C3
+1642,Switch,17,24,28.7,ruido_alto,intermitente,45.1,1,C1
+1643,PS4,10,8,41.7,caida_fps,turbina_maxima,49.5,1,C4
+1644,PS4,44,13,57.0,mensaje_sobrecalentamiento,turbina_maxima,41.8,1,C1
+1645,PS4,18,11,43.0,caida_fps,normal,43.1,0,C1
+1646,Xbox One,52,37,75.1,ruido_alto,normal,42.4,1,C1
+1647,PS4,41,16,42.6,caida_fps,turbina_maxima,41.0,1,C1
+1648,Xbox Series,27,24,17.0,mensaje_sobrecalentamiento,turbina_maxima,42.4,1,C2
+1649,PS4,23,29,25.7,caida_fps,turbina_maxima,53.6,0,C3
+1650,PS5,28,20,33.5,caida_fps,turbina_maxima,39.2,0,C1
+1651,Xbox Series,34,17,26.0,caida_fps,mecanico_rozamiento,38.9,1,C3
+1652,PS5,41,18,5.1,apagado_brusco,normal,34.2,0,C5
+1653,PS4,32,21,40.5,ruido_alto,mecanico_rozamiento,41.1,0,C1
+1654,Switch,14,23,10.0,mensaje_sobrecalentamiento,intermitente,43.8,0,C5
+1655,Switch,27,31,22.2,mensaje_sobrecalentamiento,turbina_maxima,37.3,0,C2
+1656,Xbox One,14,24,36.3,caida_fps,turbina_maxima,38.9,1,C1
+1657,Switch,45,26,3.6,caida_fps,turbina_maxima,46.0,0,C3
+1658,Xbox One,52,28,40.7,ruido_alto,turbina_maxima,41.9,1,C1
+1659,PS4,35,20,40.9,caida_fps,mecanico_rozamiento,37.8,0,C1
+1660,Xbox One,35,20,23.7,mensaje_sobrecalentamiento,mecanico_rozamiento,41.6,0,C1
+1661,PS4,54,12,8.1,ruido_alto,mecanico_rozamiento,35.7,0,C3
+1662,PS4,23,25,48.8,ruido_alto,intermitente,42.5,0,C1
+1663,Xbox One,40,39,40.0,mensaje_sobrecalentamiento,turbina_maxima,38.3,1,C2
+1664,Switch,25,8,13.9,mensaje_sobrecalentamiento,mecanico_rozamiento,31.5,0,C3
+1665,PS4,36,20,30.0,caida_fps,mecanico_rozamiento,40.0,0,C1
+1666,Xbox One,35,17,0.5,ruido_alto,mecanico_rozamiento,38.1,1,C3
+1667,PS4,39,25,31.5,caida_fps,mecanico_rozamiento,36.6,0,C3
+1668,PS4,64,24,14.5,mensaje_sobrecalentamiento,intermitente,40.2,0,C3
+1669,Xbox One,43,9,19.3,apagado_brusco,normal,36.6,0,C5
+1670,PS4,57,26,13.0,apagado_brusco,mecanico_rozamiento,38.2,1,C3
+1671,Switch,43,26,12.8,mensaje_sobrecalentamiento,mecanico_rozamiento,37.7,0,C3
+1672,Switch,24,28,30.1,caida_fps,turbina_maxima,40.2,1,C2
+1673,Xbox Series,24,9,45.3,caida_fps,turbina_maxima,40.9,1,C4
+1674,Xbox One,26,16,93.9,caida_fps,turbina_maxima,47.4,1,C4
+1675,PS5,13,48,23.2,caida_fps,mecanico_rozamiento,35.9,1,C2
+1676,PS5,12,39,19.2,caida_fps,intermitente,47.1,0,C2
+1677,Xbox One,1,26,30.4,caida_fps,turbina_maxima,44.1,0,C1
+1678,Xbox Series,20,19,19.2,ruido_alto,intermitente,39.9,0,C3
+1679,PS5,26,20,102.7,mensaje_sobrecalentamiento,turbina_maxima,46.7,1,C4
+1680,Xbox Series,21,25,11.8,ruido_alto,turbina_maxima,36.2,1,C3
+1681,Xbox Series,22,6,29.6,caida_fps,mecanico_rozamiento,34.3,1,C3
+1682,Xbox Series,23,16,63.7,ruido_alto,turbina_maxima,36.3,1,C4
+1683,Xbox Series,29,24,48.0,ruido_alto,mecanico_rozamiento,40.5,0,C1
+1684,Xbox Series,37,43,31.5,mensaje_sobrecalentamiento,turbina_maxima,38.1,1,C2
+1685,Xbox Series,22,34,41.1,ruido_alto,turbina_maxima,23.8,0,C2
+1686,PS4,43,36,17.2,ruido_alto,turbina_maxima,45.1,1,C1
+1687,Xbox Series,39,23,10.4,mensaje_sobrecalentamiento,normal,39.2,0,C2
+1688,Xbox One,63,9,30.6,ruido_alto,mecanico_rozamiento,38.5,0,C3
+1689,PS4,40,3,13.8,mensaje_sobrecalentamiento,turbina_maxima,42.3,0,C3
+1690,Xbox Series,38,22,2.5,caida_fps,intermitente,32.1,0,C5
+1691,PS5,54,17,23.8,mensaje_sobrecalentamiento,turbina_maxima,34.6,0,C3
+1692,Xbox Series,1,18,31.2,mensaje_sobrecalentamiento,turbina_maxima,48.5,1,C1
+1693,Xbox One,7,26,45.4,ruido_alto,mecanico_rozamiento,40.9,1,C1
+1694,PS5,54,19,46.4,caida_fps,mecanico_rozamiento,48.5,0,C1
+1695,PS4,21,24,28.3,mensaje_sobrecalentamiento,intermitente,28.4,0,C3
+1696,PS4,42,27,37.5,caida_fps,mecanico_rozamiento,38.2,1,C1
+1697,PS5,7,29,37.3,caida_fps,normal,43.5,0,C1
+1698,PS4,1,8,73.7,caida_fps,normal,42.3,1,C4
+1699,Xbox One,56,60,30.9,mensaje_sobrecalentamiento,normal,44.7,1,C2
+1700,PS5,30,21,75.4,ruido_alto,turbina_maxima,41.8,1,C4
+1701,PS4,62,16,5.1,mensaje_sobrecalentamiento,mecanico_rozamiento,38.2,1,C3
+1702,PS5,2,15,30.2,ruido_alto,turbina_maxima,44.9,1,C1
+1703,Switch,14,22,17.9,ruido_alto,turbina_maxima,33.7,1,C2
+1704,Xbox One,56,35,27.7,mensaje_sobrecalentamiento,intermitente,43.5,0,C2
+1705,Xbox One,27,21,30.6,mensaje_sobrecalentamiento,turbina_maxima,37.7,1,C1
+1706,Xbox One,37,5,12.7,mensaje_sobrecalentamiento,intermitente,36.5,0,C3
+1707,PS5,1,14,93.3,ruido_alto,turbina_maxima,38.7,1,C4
+1708,PS4,1,15,26.2,mensaje_sobrecalentamiento,turbina_maxima,45.6,1,C1
+1709,Switch,2,14,47.9,caida_fps,normal,42.9,0,C1
+1710,PS5,43,34,27.4,mensaje_sobrecalentamiento,turbina_maxima,39.7,1,C2
+1711,Switch,7,13,48.4,caida_fps,mecanico_rozamiento,36.4,0,C1
+1712,Xbox One,17,4,29.9,ruido_alto,mecanico_rozamiento,39.3,1,C1
+1713,PS5,1,29,47.9,ruido_alto,mecanico_rozamiento,48.5,1,C1
+1714,PS5,55,32,40.4,caida_fps,normal,44.2,0,C1
+1715,Xbox One,34,27,47.9,caida_fps,turbina_maxima,43.2,0,C1
+1716,Xbox One,47,24,63.2,ruido_alto,turbina_maxima,39.2,1,C1
+1717,Switch,24,0,51.7,ruido_alto,turbina_maxima,51.0,0,C1
+1718,Xbox Series,19,27,42.3,mensaje_sobrecalentamiento,mecanico_rozamiento,43.0,0,C1
+1719,Xbox One,15,1,47.5,caida_fps,intermitente,39.9,1,C4
+1720,Xbox Series,20,11,27.8,ruido_alto,normal,46.7,0,C1
+1721,PS5,24,28,38.1,ruido_alto,mecanico_rozamiento,37.8,1,C2
+1722,PS4,23,33,29.6,mensaje_sobrecalentamiento,turbina_maxima,38.2,0,C2
+1723,Xbox Series,1,23,53.1,caida_fps,mecanico_rozamiento,51.5,1,C1
+1724,Xbox Series,30,17,5.9,mensaje_sobrecalentamiento,normal,41.4,1,C5
+1725,Xbox Series,17,16,37.2,ruido_alto,normal,42.4,1,C1
+1726,Xbox One,12,15,39.1,ruido_alto,intermitente,45.1,0,C1
+1727,Switch,17,28,12.2,apagado_brusco,normal,31.0,0,C5
+1728,PS4,20,20,22.8,ruido_alto,mecanico_rozamiento,35.1,1,C3
+1729,Xbox One,45,35,23.9,caida_fps,turbina_maxima,41.7,0,C1
+1730,Switch,22,4,45.6,caida_fps,turbina_maxima,38.7,1,C4
+1731,PS4,21,25,40.6,ruido_alto,normal,43.5,1,C1
+1732,Xbox One,56,16,40.3,caida_fps,turbina_maxima,46.7,1,C1
+1733,Xbox Series,5,23,65.5,caida_fps,normal,49.1,0,C1
+1734,PS4,44,21,14.7,caida_fps,mecanico_rozamiento,45.3,1,C1
+1735,Xbox One,37,21,35.8,mensaje_sobrecalentamiento,intermitente,41.4,0,C1
+1736,Switch,2,38,10.8,ruido_alto,turbina_maxima,39.1,1,C2
+1737,PS4,66,44,25.9,caida_fps,turbina_maxima,40.0,0,C3
+1738,Switch,30,19,34.1,mensaje_sobrecalentamiento,turbina_maxima,39.9,1,C1
+1739,PS4,13,34,35.0,caida_fps,turbina_maxima,44.0,0,C1
+1740,Xbox One,31,23,11.2,ruido_alto,turbina_maxima,50.9,0,C1
+1741,Xbox Series,40,28,39.6,mensaje_sobrecalentamiento,normal,50.6,1,C1
+1742,Xbox Series,25,14,35.3,caida_fps,intermitente,52.3,0,C1
+1743,Xbox One,44,18,34.0,mensaje_sobrecalentamiento,mecanico_rozamiento,41.6,0,C1
+1744,PS4,42,22,53.4,mensaje_sobrecalentamiento,mecanico_rozamiento,54.1,0,C1
+1745,Switch,25,14,32.7,mensaje_sobrecalentamiento,turbina_maxima,43.3,1,C3
+1746,PS4,34,26,30.9,ruido_alto,intermitente,32.1,1,C3
+1747,PS5,42,12,43.4,mensaje_sobrecalentamiento,turbina_maxima,43.2,0,C1
+1748,Xbox One,67,22,15.2,ruido_alto,mecanico_rozamiento,36.6,0,C3
+1749,Xbox Series,16,30,30.4,ruido_alto,mecanico_rozamiento,41.1,1,C1
+1750,Switch,11,8,0.5,caida_fps,mecanico_rozamiento,33.2,1,C3
+1751,Xbox One,38,11,47.0,caida_fps,mecanico_rozamiento,42.7,0,C3
+1752,PS5,23,5,38.1,mensaje_sobrecalentamiento,turbina_maxima,47.9,0,C1
+1753,Xbox One,49,40,14.8,ruido_alto,turbina_maxima,38.0,0,C2
+1754,Xbox Series,21,15,75.2,caida_fps,intermitente,44.1,1,C4
+1755,PS4,4,13,66.6,caida_fps,turbina_maxima,39.9,1,C4
+1756,PS4,51,24,21.3,caida_fps,mecanico_rozamiento,43.3,1,C3
+1757,Xbox One,60,16,33.6,caida_fps,normal,40.4,1,C1
+1758,PS4,32,19,33.6,ruido_alto,mecanico_rozamiento,41.1,0,C1
+1759,Xbox One,35,36,19.3,caida_fps,turbina_maxima,38.3,1,C2
+1760,PS4,40,34,44.5,ruido_alto,turbina_maxima,39.6,0,C2
+1761,Xbox Series,40,21,9.8,apagado_brusco,normal,45.3,1,C5
+1762,Xbox One,8,30,43.6,ruido_alto,turbina_maxima,45.3,0,C3
+1763,PS5,1,5,49.1,mensaje_sobrecalentamiento,intermitente,41.2,1,C4
+1764,PS4,35,22,1.8,mensaje_sobrecalentamiento,normal,40.8,1,C5
+1765,Switch,32,0,89.0,mensaje_sobrecalentamiento,turbina_maxima,37.5,1,C4
+1766,Xbox One,30,44,33.8,apagado_brusco,normal,41.4,1,C2
+1767,PS4,40,15,26.1,apagado_brusco,normal,39.0,1,C3
+1768,Xbox One,46,13,43.9,caida_fps,mecanico_rozamiento,42.3,1,C1
+1769,PS5,36,44,29.2,mensaje_sobrecalentamiento,turbina_maxima,42.4,0,C2
+1770,Xbox Series,15,0,19.4,mensaje_sobrecalentamiento,intermitente,43.2,1,C3
+1771,Xbox Series,39,13,11.5,ruido_alto,normal,40.9,1,C5
+1772,PS5,48,20,29.2,caida_fps,turbina_maxima,47.3,0,C1
+1773,Xbox Series,9,25,51.7,ruido_alto,normal,45.8,1,C1
+1774,Xbox One,39,37,23.3,ruido_alto,turbina_maxima,46.6,0,C1
+1775,PS5,24,3,69.5,caida_fps,intermitente,40.1,1,C4
+1776,Xbox Series,43,37,11.6,apagado_brusco,intermitente,33.3,1,C2
+1777,PS4,21,30,27.5,caida_fps,normal,36.7,0,C2
+1778,PS4,52,15,1.5,apagado_brusco,normal,29.5,0,C5
+1779,Switch,10,26,23.2,ruido_alto,mecanico_rozamiento,35.8,0,C3
+1780,Xbox One,14,20,71.7,ruido_alto,turbina_maxima,51.5,1,C4
+1781,Xbox One,52,13,13.2,apagado_brusco,normal,35.4,0,C5
+1782,PS5,19,9,41.3,caida_fps,mecanico_rozamiento,39.4,0,C1
+1783,PS5,25,25,29.5,ruido_alto,normal,46.4,1,C1
+1784,Xbox One,27,14,25.1,mensaje_sobrecalentamiento,mecanico_rozamiento,35.0,0,C3
+1785,Switch,1,29,35.6,ruido_alto,mecanico_rozamiento,45.0,1,C1
+1786,Xbox One,26,34,39.1,caida_fps,normal,41.2,0,C2
+1787,Switch,40,17,22.0,mensaje_sobrecalentamiento,turbina_maxima,38.7,0,C3
+1788,PS5,28,34,42.1,caida_fps,intermitente,49.0,0,C1
+1789,PS5,12,16,62.3,ruido_alto,mecanico_rozamiento,43.8,0,C1
+1790,Switch,27,9,45.5,ruido_alto,turbina_maxima,38.7,0,C1
+1791,Xbox One,32,26,20.5,ruido_alto,mecanico_rozamiento,39.1,0,C3
+1792,Xbox One,46,40,29.2,apagado_brusco,mecanico_rozamiento,41.9,0,C2
+1793,PS4,29,30,36.7,apagado_brusco,mecanico_rozamiento,42.5,0,C1
+1794,Xbox Series,50,19,46.6,caida_fps,normal,42.4,1,C1
+1795,Xbox One,37,25,12.9,mensaje_sobrecalentamiento,turbina_maxima,39.5,0,C5
+1796,Xbox One,1,23,82.6,mensaje_sobrecalentamiento,turbina_maxima,49.3,1,C4
+1797,PS4,49,15,36.5,ruido_alto,turbina_maxima,43.0,1,C1
+1798,Xbox One,49,15,50.6,caida_fps,mecanico_rozamiento,47.7,1,C1
+1799,Xbox Series,19,28,36.9,ruido_alto,turbina_maxima,44.3,0,C1
+1800,Xbox Series,42,23,37.8,caida_fps,intermitente,46.1,0,C1
+1801,PS4,19,25,10.4,ruido_alto,mecanico_rozamiento,29.6,0,C3
+1802,Xbox One,9,15,54.6,caida_fps,turbina_maxima,40.4,0,C4
+1803,PS4,27,33,11.4,ruido_alto,normal,42.2,0,C1
+1804,Switch,14,26,18.0,ruido_alto,turbina_maxima,37.0,1,C3
+1805,Switch,21,31,13.8,apagado_brusco,turbina_maxima,37.9,0,C5
+1806,Xbox Series,27,0,11.4,apagado_brusco,intermitente,37.6,0,C5
+1807,PS4,49,30,35.2,caida_fps,normal,43.6,0,C1
+1808,Xbox One,29,0,109.6,mensaje_sobrecalentamiento,turbina_maxima,39.1,1,C4
+1809,PS5,30,12,39.4,ruido_alto,mecanico_rozamiento,39.2,0,C1
+1810,Xbox One,34,9,102.4,caida_fps,mecanico_rozamiento,38.4,1,C4
+1811,Xbox Series,40,16,35.2,ruido_alto,turbina_maxima,45.7,1,C1
+1812,PS4,21,14,23.1,caida_fps,mecanico_rozamiento,31.8,0,C3
+1813,Xbox One,36,2,77.8,caida_fps,turbina_maxima,43.8,1,C4
+1814,Xbox Series,27,6,91.4,caida_fps,turbina_maxima,37.2,1,C4
+1815,PS5,19,8,24.6,caida_fps,intermitente,42.3,0,C2
+1816,Switch,10,14,26.1,mensaje_sobrecalentamiento,intermitente,40.1,1,C2
+1817,Xbox Series,45,0,43.4,ruido_alto,intermitente,45.1,1,C1
+1818,Xbox One,66,23,9.9,caida_fps,intermitente,35.0,0,C3
+1819,Xbox One,28,36,36.9,caida_fps,intermitente,51.5,1,C1
+1820,Switch,17,19,26.6,ruido_alto,turbina_maxima,41.4,0,C1
+1821,Xbox One,62,29,20.7,ruido_alto,intermitente,37.8,0,C3
+1822,Xbox Series,36,15,24.2,caida_fps,intermitente,34.4,1,C3
+1823,Xbox Series,25,26,28.2,ruido_alto,mecanico_rozamiento,27.6,1,C3
+1824,PS5,17,31,20.4,ruido_alto,intermitente,40.7,0,C2
+1825,Xbox Series,31,27,19.2,ruido_alto,intermitente,50.9,1,C1
+1826,PS5,20,34,7.3,apagado_brusco,turbina_maxima,35.8,0,C5
+1827,Xbox One,9,22,49.0,ruido_alto,mecanico_rozamiento,44.5,0,C1
+1828,Xbox One,29,14,87.9,mensaje_sobrecalentamiento,turbina_maxima,46.1,1,C1
+1829,Xbox Series,50,17,3.9,caida_fps,normal,37.7,1,C5
+1830,Xbox Series,28,25,10.5,ruido_alto,mecanico_rozamiento,34.6,1,C3
+1831,Switch,4,24,14.4,caida_fps,turbina_maxima,43.5,1,C1
+1832,Switch,43,36,29.6,apagado_brusco,normal,33.1,1,C2
+1833,PS4,21,16,8.5,ruido_alto,mecanico_rozamiento,39.7,0,C3
+1834,PS5,29,14,134.7,caida_fps,intermitente,45.3,1,C4
+1835,Xbox Series,26,11,32.2,caida_fps,normal,42.7,0,C4
+1836,Xbox One,1,21,20.9,ruido_alto,normal,48.8,0,C1
+1837,PS4,40,32,35.4,caida_fps,turbina_maxima,46.2,1,C2
+1838,Xbox Series,11,21,16.2,caida_fps,mecanico_rozamiento,51.0,0,C1
+1839,Xbox One,30,23,53.4,caida_fps,intermitente,44.3,0,C1
+1840,PS4,24,9,50.6,mensaje_sobrecalentamiento,normal,45.7,1,C4
+1841,Xbox One,25,26,10.9,apagado_brusco,normal,37.3,0,C5
+1842,PS4,38,13,24.1,apagado_brusco,turbina_maxima,32.5,0,C5
+1843,PS5,12,11,52.7,caida_fps,turbina_maxima,44.9,1,C4
+1844,PS4,30,15,31.4,ruido_alto,mecanico_rozamiento,42.8,1,C3
+1845,Xbox One,1,11,38.0,mensaje_sobrecalentamiento,intermitente,43.3,1,C3
+1846,Xbox Series,29,24,34.2,caida_fps,intermitente,41.4,1,C1
+1847,PS5,20,4,86.1,caida_fps,turbina_maxima,43.8,1,C4
+1848,Xbox One,32,32,26.1,caida_fps,turbina_maxima,42.2,0,C2
+1849,PS5,47,14,9.3,apagado_brusco,turbina_maxima,39.0,0,C5
+1850,Xbox Series,9,27,44.2,mensaje_sobrecalentamiento,turbina_maxima,42.3,0,C1
+1851,Switch,24,15,32.5,caida_fps,turbina_maxima,45.6,0,C2
+1852,Switch,25,3,9.0,mensaje_sobrecalentamiento,normal,37.4,0,C5
+1853,Switch,32,1,28.3,ruido_alto,intermitente,39.3,0,C3
+1854,Xbox Series,19,17,120.5,ruido_alto,intermitente,42.2,1,C4
+1855,PS4,41,4,30.6,caida_fps,mecanico_rozamiento,39.0,0,C3
+1856,PS5,26,25,8.8,ruido_alto,mecanico_rozamiento,35.1,0,C2
+1857,Xbox One,46,26,34.6,caida_fps,normal,43.0,1,C2
+1858,Xbox Series,45,29,18.6,caida_fps,mecanico_rozamiento,33.5,0,C3
+1859,PS4,48,15,25.2,caida_fps,turbina_maxima,32.8,0,C3
+1860,PS5,31,26,26.3,mensaje_sobrecalentamiento,mecanico_rozamiento,44.5,1,C2
+1861,Xbox One,30,54,31.3,mensaje_sobrecalentamiento,normal,41.7,0,C2
+1862,Switch,16,22,46.9,ruido_alto,mecanico_rozamiento,43.9,0,C1
+1863,PS4,23,8,3.1,apagado_brusco,turbina_maxima,37.3,0,C5
+1864,Xbox One,34,19,39.1,caida_fps,mecanico_rozamiento,44.8,1,C1
+1865,PS4,20,17,50.7,mensaje_sobrecalentamiento,intermitente,40.1,1,C1
+1866,Xbox One,54,29,24.3,mensaje_sobrecalentamiento,intermitente,38.3,1,C2
+1867,Switch,16,6,34.4,caida_fps,turbina_maxima,44.2,0,C1
+1868,Xbox One,45,5,31.0,caida_fps,turbina_maxima,47.0,0,C1
+1869,Xbox One,1,11,68.0,caida_fps,turbina_maxima,41.9,1,C4
+1870,PS4,53,4,51.0,ruido_alto,mecanico_rozamiento,46.5,0,C1
+1871,Xbox One,13,5,7.3,mensaje_sobrecalentamiento,turbina_maxima,40.9,1,C5
+1872,PS4,61,29,21.9,caida_fps,mecanico_rozamiento,34.7,1,C3
+1873,Xbox Series,37,21,51.4,caida_fps,normal,46.3,1,C1
+1874,PS5,9,14,51.8,ruido_alto,turbina_maxima,38.5,0,C1
+1875,Xbox One,30,16,29.0,caida_fps,intermitente,40.3,0,C1
+1876,PS4,64,1,32.7,caida_fps,turbina_maxima,41.3,0,C3
+1877,Xbox One,40,29,33.7,ruido_alto,turbina_maxima,48.4,0,C1
+1878,PS4,12,19,64.1,apagado_brusco,normal,50.3,1,C1
+1879,Xbox Series,28,26,30.6,mensaje_sobrecalentamiento,mecanico_rozamiento,44.4,0,C1
+1880,PS4,11,9,58.1,ruido_alto,turbina_maxima,36.0,1,C4
+1881,Xbox One,12,10,32.4,ruido_alto,normal,44.4,1,C1
+1882,Xbox Series,43,11,22.9,caida_fps,turbina_maxima,35.2,1,C3
+1883,PS4,52,28,40.3,caida_fps,turbina_maxima,42.5,1,C1
+1884,PS4,16,16,37.2,caida_fps,turbina_maxima,43.7,0,C1
+1885,Switch,10,4,67.2,mensaje_sobrecalentamiento,turbina_maxima,50.3,1,C4
+1886,Xbox One,37,15,58.7,ruido_alto,turbina_maxima,41.1,0,C5
+1887,Switch,10,22,42.0,ruido_alto,normal,49.5,1,C1
+1888,PS4,42,27,13.1,ruido_alto,intermitente,45.1,0,C1
+1889,PS5,25,19,34.2,caida_fps,normal,40.2,0,C1
+1890,PS4,56,38,21.7,mensaje_sobrecalentamiento,mecanico_rozamiento,38.4,1,C2
+1891,Xbox Series,27,7,43.7,ruido_alto,turbina_maxima,47.5,1,C4
+1892,Switch,27,9,38.2,caida_fps,turbina_maxima,42.3,1,C2
+1893,Xbox One,50,20,0.5,mensaje_sobrecalentamiento,normal,42.8,0,C3
+1894,PS5,44,6,5.1,ruido_alto,mecanico_rozamiento,39.1,1,C3
+1895,PS5,18,30,37.4,ruido_alto,mecanico_rozamiento,40.7,1,C1
+1896,PS5,39,25,50.6,caida_fps,normal,48.4,1,C1
+1897,Xbox Series,37,11,19.3,mensaje_sobrecalentamiento,mecanico_rozamiento,42.5,0,C3
+1898,Xbox One,33,20,11.7,apagado_brusco,turbina_maxima,39.6,0,C2
+1899,Xbox Series,48,33,2.8,caida_fps,normal,43.4,0,C5
+1900,Switch,20,0,81.9,ruido_alto,turbina_maxima,44.7,1,C4
+1901,PS4,45,19,13.0,caida_fps,mecanico_rozamiento,38.8,1,C4
+1902,Xbox One,27,7,71.1,caida_fps,turbina_maxima,40.2,1,C4
+1903,PS4,5,27,32.3,apagado_brusco,intermitente,45.0,0,C1
+1904,PS5,25,5,63.8,caida_fps,turbina_maxima,43.9,1,C1
+1905,Xbox Series,5,14,24.0,ruido_alto,turbina_maxima,41.9,0,C1
+1906,PS4,32,1,78.1,ruido_alto,turbina_maxima,41.3,1,C4
+1907,Switch,50,1,19.6,caida_fps,normal,31.9,0,C5
+1908,Xbox One,1,6,51.1,ruido_alto,normal,36.8,1,C4
+1909,Xbox One,30,43,31.1,ruido_alto,turbina_maxima,37.5,0,C2
+1910,PS5,27,26,41.5,ruido_alto,normal,37.0,1,C4
+1911,PS4,29,25,35.4,mensaje_sobrecalentamiento,turbina_maxima,37.7,0,C2
+1912,PS5,52,16,19.0,ruido_alto,mecanico_rozamiento,42.6,0,C3
+1913,PS4,35,0,6.4,apagado_brusco,turbina_maxima,33.6,0,C4
+1914,Xbox Series,42,61,10.6,mensaje_sobrecalentamiento,normal,42.8,1,C2
+1915,Switch,1,23,11.8,caida_fps,mecanico_rozamiento,47.0,0,C1
+1916,PS4,14,17,17.8,caida_fps,mecanico_rozamiento,35.7,0,C3
+1917,PS5,19,16,40.9,caida_fps,turbina_maxima,35.0,1,C2
+1918,Xbox One,11,10,58.3,ruido_alto,turbina_maxima,38.3,1,C4
+1919,Xbox One,42,21,51.4,caida_fps,turbina_maxima,49.6,1,C1
+1920,Switch,23,9,37.1,caida_fps,turbina_maxima,43.4,1,C1
+1921,Xbox One,14,25,39.6,ruido_alto,intermitente,43.7,0,C1
+1922,PS4,42,35,21.1,caida_fps,mecanico_rozamiento,43.7,0,C2
+1923,Xbox One,43,23,51.6,ruido_alto,intermitente,46.1,1,C1
+1924,Xbox One,33,27,28.9,mensaje_sobrecalentamiento,mecanico_rozamiento,44.3,1,C1
+1925,Xbox One,21,25,22.0,mensaje_sobrecalentamiento,turbina_maxima,44.8,0,C1
+1926,PS5,23,22,10.5,mensaje_sobrecalentamiento,intermitente,40.5,1,C2
+1927,Switch,41,12,17.3,caida_fps,mecanico_rozamiento,36.7,1,C3
+1928,Xbox Series,63,8,1.3,apagado_brusco,normal,40.0,0,C3
+1929,Xbox One,42,30,23.4,mensaje_sobrecalentamiento,mecanico_rozamiento,40.1,0,C1
+1930,PS5,24,22,9.7,mensaje_sobrecalentamiento,turbina_maxima,39.1,1,C2
+1931,PS5,34,0,22.3,ruido_alto,mecanico_rozamiento,32.1,0,C3
+1932,PS5,49,31,18.8,ruido_alto,mecanico_rozamiento,40.3,1,C3
+1933,Xbox One,66,14,27.5,caida_fps,intermitente,30.5,0,C3
+1934,PS4,71,15,35.3,caida_fps,turbina_maxima,44.6,0,C1
+1935,PS4,54,7,0.8,ruido_alto,turbina_maxima,37.5,1,C3
+1936,Xbox One,2,21,82.8,caida_fps,turbina_maxima,41.0,1,C4
+1937,PS4,17,17,10.8,apagado_brusco,normal,44.3,0,C5
+1938,Xbox One,53,14,44.2,mensaje_sobrecalentamiento,normal,38.3,1,C1
+1939,Xbox One,20,26,20.7,ruido_alto,mecanico_rozamiento,39.0,0,C3
+1940,Switch,14,28,31.6,ruido_alto,turbina_maxima,46.5,1,C1
+1941,PS4,29,48,32.4,caida_fps,turbina_maxima,39.7,0,C2
+1942,Switch,23,32,21.1,caida_fps,intermitente,39.1,1,C1
+1943,PS4,11,7,80.4,ruido_alto,turbina_maxima,43.2,1,C4
+1944,PS5,31,18,39.1,ruido_alto,mecanico_rozamiento,41.9,0,C1
+1945,Xbox Series,21,21,51.0,caida_fps,turbina_maxima,42.8,0,C1
+1946,Xbox One,51,7,19.4,caida_fps,mecanico_rozamiento,35.7,0,C3
+1947,Xbox Series,40,21,17.1,caida_fps,normal,42.9,1,C1
+1948,Xbox Series,24,27,37.3,mensaje_sobrecalentamiento,turbina_maxima,45.5,0,C1
+1949,Xbox One,21,13,8.5,apagado_brusco,intermitente,38.3,0,C5
+1950,Xbox One,82,4,12.3,caida_fps,normal,31.9,0,C3
+1951,Xbox Series,35,15,59.8,caida_fps,intermitente,39.7,1,C4
+1952,PS4,32,19,21.5,mensaje_sobrecalentamiento,mecanico_rozamiento,38.6,0,C3
+1953,Xbox One,28,15,14.3,caida_fps,intermitente,28.5,1,C3
+1954,PS4,29,13,38.6,ruido_alto,mecanico_rozamiento,46.7,0,C1
+1955,PS4,29,35,39.0,mensaje_sobrecalentamiento,normal,37.7,0,C2
+1956,Xbox One,30,34,7.4,mensaje_sobrecalentamiento,intermitente,45.7,1,C2
+1957,Switch,22,41,14.7,mensaje_sobrecalentamiento,mecanico_rozamiento,38.7,0,C2
+1958,Switch,30,30,18.7,apagado_brusco,mecanico_rozamiento,42.2,1,C1
+1959,Xbox One,40,14,17.6,ruido_alto,mecanico_rozamiento,38.2,1,C3
+1960,Switch,54,11,13.5,apagado_brusco,intermitente,29.5,1,C5
+1961,PS4,30,27,33.5,mensaje_sobrecalentamiento,mecanico_rozamiento,44.0,1,C1
+1962,PS4,38,32,31.2,ruido_alto,normal,41.9,0,C2
+1963,PS4,30,3,10.9,apagado_brusco,intermitente,31.0,0,C5
+1964,PS4,29,27,93.6,caida_fps,turbina_maxima,47.6,1,C4
+1965,Xbox Series,59,40,30.1,mensaje_sobrecalentamiento,turbina_maxima,47.2,0,C2
+1966,PS4,44,25,35.5,mensaje_sobrecalentamiento,mecanico_rozamiento,45.0,0,C1
+1967,Xbox One,36,47,35.0,caida_fps,intermitente,38.0,1,C2
+1968,PS5,22,29,39.9,ruido_alto,mecanico_rozamiento,49.0,1,C1
+1969,Xbox One,22,16,31.4,caida_fps,mecanico_rozamiento,40.6,0,C2
+1970,Xbox One,4,9,50.9,caida_fps,normal,42.8,1,C4
+1971,Xbox Series,34,17,87.5,mensaje_sobrecalentamiento,turbina_maxima,41.3,1,C4
+1972,Xbox Series,42,12,40.9,ruido_alto,turbina_maxima,52.8,1,C1
+1973,Xbox One,30,36,36.8,caida_fps,intermitente,35.4,0,C2
+1974,PS5,46,38,11.5,caida_fps,turbina_maxima,43.4,1,C2
+1975,Xbox One,38,31,56.3,ruido_alto,mecanico_rozamiento,44.2,1,C1
+1976,Xbox One,45,12,11.6,apagado_brusco,normal,37.1,0,C5
+1977,PS4,50,19,56.1,mensaje_sobrecalentamiento,mecanico_rozamiento,46.4,1,C1
+1978,Xbox Series,49,8,0.5,caida_fps,turbina_maxima,33.9,0,C5
+1979,Xbox One,20,12,61.1,mensaje_sobrecalentamiento,turbina_maxima,41.5,1,C4
+1980,PS5,49,21,36.9,caida_fps,normal,48.1,0,C1
+1981,Xbox One,45,25,74.9,mensaje_sobrecalentamiento,turbina_maxima,47.6,1,C4
+1982,Xbox One,53,23,15.4,caida_fps,mecanico_rozamiento,41.9,0,C2
+1983,Xbox Series,21,35,26.3,caida_fps,turbina_maxima,39.7,0,C2
+1984,PS5,22,12,84.0,mensaje_sobrecalentamiento,turbina_maxima,46.5,0,C4
+1985,Switch,6,16,107.2,caida_fps,normal,46.8,1,C4
+1986,PS4,39,27,23.2,mensaje_sobrecalentamiento,mecanico_rozamiento,58.0,0,C1
+1987,Xbox Series,11,32,35.0,caida_fps,intermitente,43.4,0,C1
+1988,Switch,22,22,30.2,caida_fps,turbina_maxima,38.8,0,C2
+1989,Switch,13,6,54.0,ruido_alto,normal,37.7,1,C4
+1990,PS4,70,31,26.1,caida_fps,mecanico_rozamiento,35.8,0,C3
+1991,PS5,26,39,10.4,caida_fps,mecanico_rozamiento,39.7,0,C3
+1992,Switch,36,24,8.8,apagado_brusco,turbina_maxima,36.9,0,C5
+1993,PS5,3,5,68.2,mensaje_sobrecalentamiento,turbina_maxima,43.9,1,C4
+1994,PS5,29,29,20.4,mensaje_sobrecalentamiento,intermitente,42.1,0,C2
+1995,PS4,35,16,55.9,caida_fps,turbina_maxima,43.4,0,C1
+1996,Switch,35,24,24.0,caida_fps,normal,40.3,0,C2
+1997,Switch,43,14,10.3,apagado_brusco,normal,34.3,0,C5
+1998,Xbox One,46,22,27.6,ruido_alto,turbina_maxima,41.8,0,C2
+1999,PS4,17,0,44.1,caida_fps,normal,44.0,1,C4
+2000,PS4,20,16,26.5,mensaje_sobrecalentamiento,turbina_maxima,38.0,1,C4
